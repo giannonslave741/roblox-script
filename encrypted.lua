@@ -1,3 +1,12373 @@
--- This file was protected using Luraph Obfuscator v14.9 [https://lura.ph/]
+-- ============================================================
+-- SCRIPT HUB N - Blox Fruits hub (logic Banana Cat + UI make by N)
+-- Tab Information: cap do / beli / fragments / quest / dao / mirage / kitsune /...
+-- Tab Farming     : Farm Levels (Normal) | Farm Nearest | Farm Material | Auto Mastery (chon dao, khong quest)
+-- Tab Auto Farm   : Kill Mob / Kill Boss / Summon Bosses / Fishing / Chest / Berry / Observation / Devil Fruit (BananaCat)
+-- APIs            : _G.AutoFarmNM {Start, Stop, Mode ("Normal"|"Nearest"|"Material"|"Mastery"), Config, Status}
+--                    _G.FlySystem {To, Move, Cancel, Stop, SetSpeed, IsFlying}
+--                    _G.KillMob / KillBoss / AutoKillBoss / AutoFishing / AutoChest / AutoBerry / FarmObservation / DevilFruit
+-- ============================================================
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
 
-return({Iv=function(w,w,g,m,l,e)e=(0B0010001__10);if not(w<=0B111011)then if w==0X5E then g=m[0x32]();else g=m[0X30]();end;elseif m[39]==l then else g=m[0B110001]();end;return e,g;end,E=function(...)(...)[...]=nil;end,tz=function(w,w,g,m,l)w=((l-g)/8);m=0b10__0100;return w,m;end,pp=bit32.lshift,fz=function(w,w,g)w=(g[0x46a4]);return w;end,x=function(w,w)(w)[0X025]=(4503599627370496);(w)[0X26]=(nil);w[0B1001__11]=(nil);(w)[0X28]=(nil);w[0X2__9]=nil;end,b='\114\ea\z  d\x69\x332',ez=function(w,w,g)if g then return-1,w;end;w=0X72;return nil,w;end,wz=function(w,g)local m,l,e,h=0X5D;while true do l,m,h,e=w:qz(h,m,g);if l==46751 then continue;else if l==-2 then return-0x02,e;end;end;end;return nil;end,W=function(w,w,g)(w)[26]=g.readstring;end,A=function(w,w)(w)[0xA]=nil;(w)[11]=nil;w[0B1100]=nil;(w)[0x0D]=(nil);(w)[0b001110]=(nil);end,sz=function(w,g,m,l)local e,h=0B11111;repeat if e==0X1f then h,e=w:ez(e,m);if h~=-0X1 then else return-0B1;end;else if e==114 then g[0B101__100]=(-l);break;end;end;until false;return nil;end,oz=function(w,w,g,m)g=m[0B110](w);return g;end,K=function(w,g)(g)[0X20]=type;g[0b100001]=w.z;end,Tz=function(w)return-0X00dE;end,hz=function(w,w,g,m)g[0X2]=m;w=(49);return w;end,iv=function(w,g,m,l,e)local h=(0x43);repeat if h~=0b1000110 then h,g=w:Iv(l,g,m,e,h);else break;end;until false;return g;end,l=function(w,w,g)w=g[30588];return w;end,Vz=function(w,g,m,l,e,h)if g==0B110010 then e=w:Fz(e,h);return 0X1c5d,e;else if g~=0X85 then elseif not(h[0x17][e])then local g,i;for F=0B10,0Xe2,0X4D do if F==0B0010 then g=w:Jz(e,g);continue;elseif F==0b1001111 then i={[0X1]=e%0x04,[0b11__]=g-g%0x1__};continue;elseif F==0B10011100 then(h[0X17])[e]=(i);break;end;end;m[l]=(i);else m[l]=h[0B10111][e];end;end;return nil,e;end,w=nil,dv=function(w,g)g=w.f;return g;end,bz=function(w,g,m,l)(m)[0B101010]=(nil);(m)[0X2b]=nil;m[44]=nil;m[0X2D]=(nil);g=27;repeat if g==0X3e then(m)[0B100111_]=(function()local e,h;e,h=w:B(m);if e~=-2 then else return h;end;end);if not(not l[0x777C])then g=w:l(g,l);else g=-0X58Ddb284+(w.ap((w.Qp(l[0X60cd]))+w.g[0x9]-g,(l[6506])));l[0X777c]=(g);end;continue;elseif g==0X52 then(m)[0X2C]=function()local e=m[0Xe](m[0B1__1111],m[0x3]);m[0X3]=m[0x3]+0x4;return e;end;if not l[25712]then g=w:Xz(g,l);else g=l[25712];end;elseif g==0X20 then m[0x2__B]=w.w;if not(not l[6670])then g=w:vz(g,l);else l[0X5A15]=-0X751D7a9+(((w.Op(l[0X7085]))<=w.g[0X8]and w.g[0B010]or w.g[0B1__10])+l[2092]-w.g[0X3]);g=-3990290613+(w.Op((w.Ep(l[27988]-l[30883],w.g[0x7],l[3703]))+l[0x6D54]));(l)[0x1a0E]=(g);end;continue;elseif g==0x1B then(m)[0X26]=4294967296;if not(not l[20538])then g=l[0X503a];else(l)[8785]=(0x0018+((w._p((w.qp(l[0X19_6A],(g)))-l[0X1189]))+l[26011]));g=-4294967007+((w.Op(l[0X60cd]+l[0X196a_]))-l[31169]-l[0X7085]);(l)[20538]=(g);end;continue;elseif g==0X9 then(m)[0X2_D]=function()local e,h;e,h=w:Yz(m);if e~=-2 then else return h;end;end;break;else if g~=0X00_5_ then else m[0B101000]=coroutine.wrap;m[0X2__9]=function(...)return(...)[...];end;m[42]=(function()local e=m[0X10](m[0X1f__],m[0X3]);for h=0b1110110,0xdE,0x2F_ do if h==165 then return(w:gz(e));else if h~=0X76 then else m[0X3]=(m[0x3]+0X4);end;end;end;end);if not(not l[0x6CAB])then g=(l[0x6caB]);else g=-0X1460+(w.pp((w.Op((w.wp(l[24126],l[3016]))))+l[0X2820],(l[0x1189])));(l)[0X6Cab]=g;end;end;end;until false;m[0X2e]=function()local e,h,i,F=0,(0x60);repeat i,F,e,h=w:az(m,F,e,h);if i==10444 then break;end;until false;return e;end;m[47]=(nil);m[0B1__10000]=nil;g=(87);while true do if g>0B10010__10 then m[0X2f]=(function()local e,h;e,h=w:wz(m);if e~=-0b10 then else return h;end;end);if not(not l[11535])then g=(l[11535]);else g=w:Qz(l,g);end;else if g<0B1010111 then(m)[0b0110000]=(function()local w=m[0x11](m[0X1f],m[0B1_1]);m[0X3]=m[0B11_]+0x4;return w;end);break;end;end;end;m[0X31]=(function()local w,l=(0B11000);while true do if w==0x17 then(m)[3]=(m[3]+0X8);return l;else if w==24 then w=23;l=m[18](m[0X1F],m[0X3]);continue;end;end;end;end);m[0X32]=nil;(m)[0X33]=(nil);return g;end,rp=bit32.lrotate,B=function(w,w)local g;for m=0X2_4,0X10D,116 do if m==0X98 then return-0X2,g;else if m~=0X24 then else g=w[0B101_1](w[0X01f],w[0x3]);w[3]=(w[0b11]+0x02);end;end;end;return nil;end,h=function(w,g,m,l,e)if m==105 then(g)[0X9]=(l.readu8);return 32319,m;else g[0X5]=w.p;if not(not e[6506])then m=(e[0X196a]);else m=(235369625+((w.rp((w.ap(w.g[0B101]+w.g[8],(0B01))),(20)))-w.g[8]));e[0x19__6_A]=(m);end;return 0XDE60,m;end;return nil,m;end,Xp=function(w,g,m)local l,e;if m>33 then l,m,e=w:lv(g,m);if l==41552 then return 2464,m;else if l==-0X2 then return-2,m,e;end;end;else if m<74 then if not(159)then else return-0B1,m;end;return 0x3D2,m;end;end;return nil,m;end,qp=bit32.rrotate,mv=function(w,g,m)m=0X5a+(((w.bp((w.rp(g[31436],(g[0x6CaB]))),g[0X60__Cd],g[0X6_Cab]))<=w.g[0x3]and g[0X2E__E1]or g[1446])-g[3703]);g[0X61__1F]=(m);return m;end,az=function(w,g,m,l,e)if e~=0B1100000 then repeat local h;m,l,h=w:rz(g,h,m,l);until h<128;return 0x028cc,m,l,e;else m=(1);e=(0X3f);end;return nil,m,l,e;end,kv=function(w,g,m,l)if not(m>0b1010100)then if m==0x51 then(l[0b1])[0XC]=l[48];if not g[0X611f]then m=w:mv(g,m);else m=g[0X611__F];end;else m=w:tv(g,m,l);end;elseif not(m<=0X70)then(l[0b1])[0X4]=w.E;if not g[0x3Bf2__]then m=-3541162598+((w.Op((w.pp((w.rp(g[0X006470],(g[18084]))),(g[0X1189])))))-w.g[0X8]);g[15346]=(m);else m=g[15346];end;return 0X47C4,m;else(l[0X1])[0x9]=(l[35]);l[0B1][0x1__2]=l[0X2C];return 0XA9B9,m;end;return nil,m;end,F=bit32.bor,Nz=function(w,g,m,l,e,h,i,F,p,I)local L;for O=0X1,e do local e;for r=0b110010_,0X85,0X53 do L,e=w:Vz(r,g,O,e,F);if L==7261 then continue;end;end;end;p=nil;i=nil;I=nil;m=nil;h=(nil);l=nil;return i,p,I,m,h,l;end,rz=function(w,g,m,l,e)m=nil;for h=0b1101110,372,0b1010101 do if h>0X118 then l*=0X80;break;elseif h<365 and h>0XC3 then e=w:Ez(e,l,m);continue;else if h<0XC3 then else if not(h<0X118 and h>110)then else m=g[0X23]();end;end;end;end;return l,e,m;end,cv=function(w,w,g,m)w[m]=g[0X038]();end,o=coroutine,i=bit32,Jz=function(w,w,g)g=w/4;return g;end,Y=function(w)local g=w[0];return function()local w=377523;local m=g[1][g[3]];w=w*m;m=6148478;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=144883;m=g[1][g[3]];w=w*m;m=8770963;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=727967;m=g[1][g[3]];w=w*m;m=13309784;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=984065;m=g[1][g[3]];w=w*m;m=980929;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=176129;m=g[1][g[3]];w=w*m;m=8159189;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=840175;m=g[1][g[3]];w=w*m;m=1219627;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=821715;m=g[1][g[3]];w=w*m;m=226244;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=1028919;m=g[1][g[3]];w=w*m;m=1428264;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=440651;m=g[1][g[3]];w=w*m;m=6674984;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=906565;m=g[1][g[3]];w=w*m;m=15383710;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=600327;m=g[1][g[3]];w=w*m;m=16671122;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=863865;m=g[1][g[3]];w=w*m;m=4827444;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=417377;m=g[1][g[3]];w=w*m;m=2467322;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=691723;m=g[1][g[3]];w=w*m;m=2204899;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=255637;m=g[1][g[3]];w=w*m;m=10229392;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=19407;m=g[1][g[3]];w=w*m;m=6594576;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=897051;m=g[1][g[3]];w=w*m;m=3613717;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=151167;m=g[1][g[3]];w=w*m;m=1934009;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=219065;m=g[1][g[3]];w=w*m;m=3914631;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=17437;m=g[1][g[3]];w=w*m;m=2521435;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=410353;m=g[1][g[3]];w=w*m;m=10334796;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=388797;m=g[1][g[3]];w=w*m;m=2985366;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=887055;m=g[1][g[3]];w=w*m;m=13525024;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=918207;m=g[1][g[3]];w=w*m;m=496829;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=284679;m=g[1][g[3]];w=w*m;m=2392177;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=806251;m=g[1][g[3]];w=w*m;m=16641236;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=227801;m=g[1][g[3]];w=w*m;m=12216310;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;w=528455;m=g[1][g[3]];w=w*m;m=10910891;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;end;end,p=string.byte,z=table.create,av=function(w,w,g)w=g[0X2d];return w;end,ev=function(w,g,m)m[0X7acC]=876796167+((w.bp(w.g[8]+m[0x118__9]))+m[9810]-w.g[5]);g=-9+((((w.rp(m[21016],(m[0X46A4])))<=m[0X3B76]and m[0x3CFF__]or g)~=w.g[0X2]and m[0Xe77]or w.g[0b1_1_0])+m[3703]);(m)[12001]=g;return g;end,y=function(w,g)g[0X24]=(function()local m,l;m,l=w:j(g);if m~=-0B10 then else return l;end;end);end,Zv=function(w,g,m,l,e,h)local i,F;if not(m<=94)then if m<=0X0098 then for p=0Xc,0X2D,0X21 do if p>0B1100 then else if not(p<0X2D)then else if not(m>97)then l=w:Lv(g,l);else l=w:Hv(m,l,g);end;continue;end;end;end;else if not(m<=0x99)then i,l,F=w:Nv(h,m,g,l);if i==-2 then return-0X2,l,F;else if i~=-0B1 then else return-0b1,l;end;end;else l=w.H;end;end;else local h=(0X62);repeat if h<0x62_ then break;else if h>0B101__1001 then h=(0b10110__01);if m<=0B110011 then local h=(0B1011011);repeat if h==0b1011011 then h=(126);if g[0X2__5_]~=g[0x1]then if m>23 then local h=0B101011;while true do if h<0B101011 then break;else if not(h>0xE)then else h,l=w:ov(h,g,m,l);end;end;end;else l=w:zv(l,g);end;end;continue;else break;end;until false;else l=w:iv(l,g,m,e);end;continue;end;end;until false;end;return 17526,l;end,Q=string,pz=function(w,w,g)return w-g[0x0_1d];end,Tv=function(w,g,m,l,e,h,i)local F;if not(i<0X74)then if l then for l=0x47,0B11101001,0b101__011 do F=w:hv(e,h,l);if F==0x870C then break;else if F==7201 then continue;end;end;end;end;g=h[e[0b101110]()];(e)[0x7]=(nil);return g,33668,i;else for l=1,m,0X1 do w:cv(h,e,l);end;i=(0B101001);end;return g,nil,i;end,Lz=function(w,g,m,l,e,h)l=(nil);g=88;while true do if g==0X57 then if h[0X2D]~=h[0Xc]then else h[15]=0B10100110;end;break;else if g~=0X58 then else l=({nil,w.w,w.w,nil,nil,w.w,nil,w.w,w.w,w.w,nil});g=0X57;end;end;end;l[0B11]=h[0X2E]();l[0XA]=h[0X2E]();m=h[46]();e=h[0X021](m);l[0x1]=(e);return l,m,g,e;end,Vv=function(w,g,m,l,e,h)local i,F;if e<0X8__d then if m[0X3__8]==m[0X1D]then while-m[0B101010]do return-2,l,m[0x1];end;return-0X1,l;elseif g==m[0X19]then i,F=w:Fv(m);if i==-2 then return-2,l,F;end;elseif h==0xf6 then if m[0B1]==m[0x2d]then if not(-m[0B101001])then else return-0x2,l,m[0B100111];end;if 0X2B then local g=(0B101001);while true do if g~=0B101001 then m[0x2E]=(m[0X24]);break;else g=116;(m)[0X25],m[50]=m[0X029],(m[1]);continue;end;end;end;end;l=(-m[35]());else if m[0XF]~=m[0B11110]then l=w:Jv(l,m);end;end;return 18813,l;else if e>125 then end;end;return nil,l;end,ap=bit32.rshift,Qz=function(w,g,m)m=-126710529+(w.rp((w.g[0B1_10]<g[0X2251]and g[27819]or w.g[4])+g[26011]-g[0x3c87],(g[0x1189])));g[11535]=(m);return m;end,tv=function(w,g,m,l)(l[0X1])[0b1_0011]=w.i.countlz;if not(not g[0X02E97])then m=g[0X2E9__7];else m=(-0X2C+((w.pp(w.g[0X06]-g[10272]-g[0X5e3_e],(g[0X777C])))>g[0X1189]and g[15222]or g[0X7c5D]));g[11927]=m;end;return m;end,_p=bit32.countlz,Fv=function(w,w)if not(w[0B1__10000])then else return-2,w[0X0038]~=-0x9E;end;return nil;end,kz=function(w,g,m,l,e,h,i,F,p,I,L,O,r,Z,U)e=0x0036;while true do if e==0X1__d then e=(0X58);F=Z%8;g=i%0x8;else if e==0X36 then U=r%0X8;e=0X1d;elseif e==0X057 then O=(Z-F)/0x8;break;else if e~=0b1011000 then else e,h=w:Gz(r,h,e,U);continue;end;end;end;end;m=nil;l=nil;e=0X19;repeat if not(e<=0B11001)then if e~=0X33 then l=(0B11100_110);e=(0X033);else w:mz(L,I,p);break;end;else m,e=w:tz(m,g,e,i);end;until false;return l,g,U,m,e,F,h,O;end,Mz=function(w,w,g,m,l,e)if m>312 then(e)[w+0X2]=(l);return 0X8DBE;else(e)[w+1]=g;return 55813;end;return nil;end,q="crea\u{74}e",Bz=function(w,w,g)g[36]=w;end,Jv=function(w,w,g)w=g[0X24]();return w;end,_=table.move,r=unpack,Yp=function(w,g,m,l,e)local h,i;if not(m>=0x9)then l=({});if g[56]~=l then else local F=74;repeat h,F,i=w:Xp(g,F);if h==978 then break;elseif h==0X9a0 then continue;else if h==-0X002 then return-0X2,l,m,i;else if h~=-1 then else return-0X1_,l,m;end;end;end;until false;end;if not(not e[0X3BED])then m=w:vp(m,e);else m=-0B1000__101+(w.Ep((w.bp(e[0X67A5],e[9810]))+e[0X33__F4]+e[0X3C87],m));e[0x3Bed]=(m);end;else(g[1])[0Xf]=(g[0X31]);return 34328,l,m;end;return nil,l,m;end,xz=function(w,w,g,m)m[0B1010__11][w+0X1]=(g);end,vz=function(w,w,g)w=(g[0x1a0E]);return w;end,nz=function(w,w,g,m,l)l=(nil);w=(nil);m=(nil);g=(nil);return w,m,l,g;end,zz=function(w,g,m,l,e)if e<0x1E1 and e>239 then l[3]=l[0x3]+m;elseif e>118 and e<360 then if l[0x2a_]~=l[15]then w:dz(m,l,g);end;return 44537,g;else if e<0Xe__f then g=w:oz(m,g,l);return 0XaDf9,g;else if not(e>360)then else return-0x2,g,g;end;end;end;return nil,g;end,Rv=function(w,g,m,l,e,h,i)local F,p;i=nil;m=(0B1001);repeat if m>0B1_001 and m<0b00100_110 then m=(38);(h)[10]=(g);continue;elseif m<0X54 and m>0X2__6 then i=h[0X2E]()-0x17__60a;break;elseif m>0B001001101__ then m,g=w:uv(h,g,m);continue;else if m>35 and m<0X4_d then for I=1,e do local L,O;for r=0X5,338,0X6f do if r>0X74 then if not(r>=0x00152)then continue;else if not(g)then(h[0X7])[I]=(L);else h[0X7][I]={L,(h[32](L))};end;end;else if r==0X5 then O=h[0b100011]();else F,L,p=w:Zv(h,O,L,g,e);if F==17526 then continue;elseif F==-0X2 then return-0X2,g,l,m,i,p;elseif F==-0B1 then return-0b1,g,l,m,i;end;end;end;end;end;m=77;continue;else if not(m<0X23)then else if h[0X1e]~=h[0x0f]then h[0X7]=h[0B100__0_01](e);end;m=84;continue;end;end;end;until false;l=h[0X21](i);m=(53);repeat if m==0X35 then F,m=w:Uv(h,m);if F==0X2__D1e_ then continue;else if F==-0X1 then return-0x1,g,l,m,i;end;end;else if m~=16 then else if h[47]~=h[0x25]then else for w=0B10_0__000,212,0b100011_1 do if w==0X20 then while g do return-2,g,l,m,i,h[0B100000];end;else return-0B1,g,l,m,i;end;end;end;break;end;end;until false;return nil,g,l,m,i;end,Fz=function(w,w,g)w=g[0B101110]();return w;end,sv=function(w,g,m,l)(m[0X1])[13]=w;if not(not l[27305])then g=(l[0X6Aa9]);else g=(-3076261833+(w.Op((w.pp(w.g[0B111]-l[30883]-l[11927],(l[0x5A15]))))));l[0X6aA9]=(g);end;return g;end,Cz=function(w,g,m)m=0X1A;if g[0x8]==g[0X16]then return-0x2,m,(w:Tz());end;return nil,m;end,D=function(w,g,m,l)repeat if l==0B1100 then m[0X1F]=m[30]([=[LPH#!!LfE4#:h39J[VDC,5uK,;U`(X>>5[G;E;V3\pjo$SquC1B@L31DM\l1Cc2^1G^fr1IO#:1J'Ap1DVcW1J9NK1ESCY1G:P41BB:G1LDpK1B93;1K6/P1J9MM1D;Q<1DDW(1FY*k1IEra1E\J21BK?e1F+ba?;E@BG\'VWD08Tq1NI&91E&&'1D2K+1DhoM1E82&#%!]JBl\<:C,9L?@P^)%Fu*/T?8G&,=Yio2;)880*A^5B!#JWk1B@IU1FFu*1EePK1D)Ee1C#^71Li4)1GUae1F=nJ1C>o]1MAQQ1NP?_1I!ZU1BfQ?1Scf`1NP>m1NG8q1BB9i1D_ii1N>3C@Kg'f1,F#d2D[BMEd%dqF_,Z/#$s2BATD3U#$uCh@;p+,kne,F?3fO3D09_#1NI&9>K.J,MVTa`1J'A)?3Kt0DIHEI1Mq&@h-r0&6l-$e1D9,)icZ-9d2+^_1BG15h<Qjn&7,Qt6Zcm<Ecc2;Dbt7gF*);6(BH&B#LNbm@)4f=EInu[CGPt1(Bghq3>H1ZDdirX@:a7n9]e-K5!T)J'$h+*1Gps@.i0!^3o(>ih0q-]!8RnY.#g:oN`(KrOu#>E?3)G0Aor.u<#8k#D'3D'FCB9&ASbga+EM6>CL_:!-So:Eh#T(_^G?+#!st#)(B?6*8doTO@UT@F(H4-k/NAOWrgq^X;@Hk:AT`!(F$Xnh(Lq?.*E@?rI,0`;QC/NiX%WQI(I"k!3A?ZL/DZ:AC^+2LAnbq"H'9%dXqr*?h(Q]qe_N8f1Uo4D,,Z4c9c"'>h$hTAKGO^#1Dar/%kJOgb83?'1B7\+<<QV51Mpho9[=N#'Gi]=1C[K7@K^#'1NIDYF9Go'1M(NN(9&+`@i#+M?8ugh@;TW]h.U;?$PrtV?4+W4Bjl2g!L)>]M??3$bOV1aZ20"fiFNgJ#@9QnFCSl_h(j"hM_bDoBQFJd?Z^=,p1&,aROK$WbnglU1EAti35HCpX%WKt(Hndu&@r(k@081==P^:/s8W-!Bg)W*93rDo>8K7,(BSNK$Mj<d/Jf0Y1C)C#J*e&TKGQE-h'5G>#[ROF6$-[.@r?R51C$;'Q=UkYX;=Bd(Dot6+UL3@!G_uXD$4/F1MCl=1WD4L?6:u`F(K@rh.:GG#$qK$BQRZZK\]$O1U/_=#K>LY(BFWo34jVWATJ8dFCf<2@UX@e!VU)@$XT\dE--1mG&h.m1M('1h&\B-$=3pd@rl?PASuC(X%[VF(I'CL!!:SoF\!BVDf0!#AOp?GBQS'!E-#_]<-_ng(M.Q25$Dno(C/pT%E1i-s4q9C!AiO6KnX.U!USVQ"^[ZSCh7=+EU"?Np_OZ.(C$ND4a512(BU8c4h*;mBL<#2AS5mhAqLn1[G<>q!I<K&-,U?3B*;N@h-tMJp(mcQ?4Z9/AS>%<@V''mC`mA5@<,gkBcq\AATAo7EbTZ9D]iS%F\EoqE$0:3AoqHtF)>r9Ceu6,ATM9kAT2Q1+CQC1E,]r@+EVXBCL_(#?7p>2F`'VRATUL\<E2_0obThm(H2R%!!pFJKJSfJL3I&BBaA#JEaa-4h.Lb:/DUEM#M7c4X;@uph'>:4GS^DQ(CID`.=aS^Bi>.@fh>t'(Hrjr?PhM_P8=]b1B@IV2hi,$NSOSE?4%JLEAJnj!#H#!(C1!@0Wu/E4YqOC1B^;*1N,'E?Ap[oBgbr)n/!is(E%9U,>8!`D),B51Z'uS7L!1aARoUq"e4=gh#Y7G,M`CRL3OL8aql0>1HILE"rH*#n2$%[XtqUb"t"g9!?p8)s/"lp:^LG>6$.0d@r?R5hq%!-6jI$5EccA6*o2*[8I/W(Bl$.X1N[MGC^XQ?A7]XmDJ<]o!FB;J9Rnp25<HKi(BFTn+g:(aV&A)*DUB7a"C=-bFCAj,OroJr@g-0bATMd+!OAI:(O\(>"TXY=B/=cg^)$cUh$'Rtn_F4!(BuYr*E[X7#[RrrF*(u+CL^dpXX_d9!G<3[$MGZ7Jl<3s5mUdAH!to5(N*#i=h\'\?3(&^6X)\V(DJZ24bMAgj;==%e(GNBR,%aW1WhKX([Uje%Alk6ATJ,`@<?R4c/!/FNPQD7W>@.?(E$$(<XW*.?3/L1D..&[#5[.eF(l"gCh7=+Cgpg`lDte5!F?FH?T/dE,;T=>&2RHF(BQ)B%dH2b\QGL@Qdllq#$rk[@:O8$"rD)l1DHF(#+"(j(C)bP)Z=RV$slgfFD5/b6ZR*7A8GsnASqTV!uB^:(B^Pj"81^%1BI1)DGq?$"W&1Q(G,iX&\Z2b5o9PW1B7o\VB?\ab82i"(GD2^+fY:%>u(hEJZoplJenQ1?5NmdFCdr]Ble2hDJs62F[L%B6"P4[AP?TSBQRm)B.`$X\E+MU#@7B:A79%i1GUb/$P>JZ6,3B(7l*BT2@OdG(On4O2,5Gr?XF%EARo[m!Kl2_DfZ+hARfb'E?\<tF9l1iEccA@h.LV>*SgiR]X\g])D`^79t@SH\@38$!VQhdU)-6S?3&KVBl\D&3-AeSh$3u:#$q>^@<+h)"(#PU??0snFCf(iDe<m$h#ShXO#$j*(BH\T"e256=r5RBMEF@5hlT%&+1l_5h*<b#&)@H@C_'hQCij`,A7]XmDJ<]oF;JJ!(F2-u%;/Sl)YPEm?B[/FFCdrMCh[QMDImj!?3),'F`1apH?++F-1N`Pk]-!l8HW9`CDT9Xh(Pg[3u7rC1GIBr#2.fE7OI76@g66aFCAa$,:/4YoG<0)(BdZ`1#Hr1!69[-##lBuDDN!^:E_q="!cVSKGOgc1E'pu?4&KhFCf(m@<QU4F(KK1>r.g'"^DQS1IEqu5n@;+F(Jj!6[<]oB5V-k&mf*[BQRZZDaQoJDfTr;Bl?ga58SEZ(B=n1mU-#`4nZ#q9=l!$-l2l@4!)2<[J6!Z5OU2l!!!!m1F+b@?<8q<FC@QDA8b1N#$u+W@r>^bIMZg31D4sFX.'o3#@9!jDJjA[(Na.u!">SlBeu\Dl\Y]Z!>F91SF`Hk)Vl200c'pZ(Dk8%'$NC5?3`pTCgg?J$!q1cDJjA[ATVEn(G7LS!%iYYDFk+?DIIX.S_[jeFugE?"(!$[h.CJE#[RNrASkjnFCAj,#<5?mKGt^-[PK0FQmf3U!!!fAMDG85*1b'+Es#a""^YY\@;KLc,g.!LRPPe3?3>Q1#o>r0?6Z;.E+O%l2&@u'(Ehk1!/Xi_Ci]Ya^@S-:"kMKD?%#?^h3]u3%pfD3l`mb^NpF$WTS;]lh5m:8@M]%R?5t94G\'VXFDaZlEb/lp1BMIM!P7+8RCG<p!Nt5n$!qp69QXi9FD#K&F9Go`(Me)#!!`:6F(ktfDeronATDp7!FD9P(qLMc'/L6$)7/'61Pdh*h2jF03Sba$1LDp=6kWi#CiFH0BNKIf@75!EAS5FgaDMf)Sej*^h&n^2B/9X-(BPQ3!.B:]\RsP3h5V8JbnhNq(Fbbh/L0Zdi>7M1h$]0ME\dapCdSA41M(HB#0o;m33E>?3o*$bUGito$!o""@psD"@prhX8L7&GFu);p1W0m]Ad2RD@;U%'6?O)dkSFegh'@EU0J`t6ge3/61P7Io(\BM$*U"IW-oq`B.4\pT$4T%#%13nWS/20D1D"fb#'&IUF(ktfDerp"ATDp7F^bP]Eb/ip(BNpZ#R2QA1BI+'.8UgU^G@6"ARksNh/[(=TefFbeJG2@1Dp-Y8I/XSF`^Q'?>jOgEc5FoBlnK9#[V([z$ig8-Ao8#`Ec5i+Bl%3pS)%Y%F9Z%VDe3m5?D')dDJs"h1N[&8?BI#GDJsV&AR]M!h/tMo0O=s/iJ*$EL>f@jLP4X$iN\*qbZV6+K7r3=iMD7eK]0+hW.j2giOt!)L#J)G[t`kDBO_0OJ/<67(DV!C*j6A6/U\!C1Z^DTFBqRRX5-!;h9e"\7Pb8W1G`#eASqWW#@;LsEa`p)1NRDA"!HEp@rMTX?>OFd@;frhEccA51M:T>(L8heBEH9j(E``b$muL@@<)QYFCf*/1#:;7ES2-0OV\]Nh&!FR4Ym*U7UT(0.doG]Q/3iD<8Be$@R_.=`A8$QE,u1h(N+G*:]cddf/ki+PIhV_GS^qQ(HDks!-uqaU0X]6i):El:GVtQ\0D:rXO7n&%,E4^(I'\V4qAK,E^g@A@9.5`?=e7qDKTOsDeX<'1X.^n>$`#=Cbn$C1BT)^1F=nf!)sbeDr!6#!O:G__qel[!>O>riS>;+;[6V0AnH1!6eu<ie,'p_#PK+n""V,&!!!f8Go$G]?54U:FCdrSB5V-W:NUJcEcj`eD;AcH!Q<ds1B[m;2Ye-q&i2JH@r#'\,;'d%#$qQ>ATMp$$2/I]'&D\+h7PNF!)*Eq9Kmt,=b$JPFE7XmF*2S59I*gu4obQ_DJ9;]FE1r6#Tap$e1VU<//JLjh'-HXOr"91?5'(tD.-0B+86R_Or"B.1Ce,I^=3r=$=3i+F`_2-CghL+%GbT<(Jlmm!*1m3BRcQh"I@jD$99aUo,ebKZe]F=`E*iVQJImF"A7JN&`%C^"I7dH1BU>,h-i+F$=3sW;flS@Bm+N.9&4&g(K<0k#R2MS?3*+C@;J:;@8:lb],,$q(Ce'B!m%GA);R,*(Q(!L:g'#f^TIZr(X+]4%\5otDFFh;GuSX'PVZli(Bt?)2["'dN*UlKh:=A)CDR%k?5)ObEc5"c@;p:'"^YbMCgggP(DS`;*SP[k#8b]B(D6rWB#%m25?CJo1QO<q:^CC%FD5f7(N+/*-d%*4lGYk%>6A1cp>'"AAcuEF1LtB;F9Pu$ASbga(BfWO*qYMj(BKZS3HTcl+u9?XE^g=@@8:ZX[23Ck1DMZ3E!0Jd?>F%ZDKShaG&h.mh.:)1L"ug,1P%=_70Hqb(N";43^*@kE_M7GEkN9`$XOuYEcQ;4CijQ+(M.Ju-J5F;AS2EXDJs$,DIIX.&mfX$:ip8=FD5f7:Mt)bEcj`eQ/-"p1GU`f">ekGF%HXDG&h.mN88Mc2WPYTL#"XKG6qRVF),f7ARf.f(BdCe1fha6_jEY)Esl;)De!m#@<?R.!#K`p1D%>+OhMXFkqaM+h#ZTmUDF*I(C#!D-1FfsAOdYFDIHLdFDbZ&F[L%B6"P4[AP?TSBQRm)Ji"klE<6pf()HsE9JYaV59Kq+?qE!f#%l[IjM[i1D$=5LBOc-mJ9Cu1%Z(uO$sj/KD00?%FCB9&ASbga(BbW3&hZ@tK\[b,`/GK9;DSC1h#U7+"^VC"D09_bR@6fj`SE_G?:$FNDfTY!ATV@&h#d0'Ou!+b?3(5cBl\D'1Nd8NMM<oBhEQTEATJ2bG&VSGAT_ftAPN_ADH1e'AQEneEc6&0?3]uVATMu"FCA^#);Q*;T,/n'?93;.Df0"e1RKt?@g?=EFDc5>+l.H\!=7Kch#fpuCbl)g(]Hgi!!C`7hd)lk!]8^J68P5i2dkne#OU=nol'mIhDH)]W\YkY1BHn!d.A-\"^XEOF^eomh4?E8\N9gel3\Vhh*:;&$!mWOATD9ZF[p=\=TMiCQ4QAElo3!jh*a%`!#Ge-(B=I93ITiA(BK0E52mZRVMP'b(I9i$5:=Qn<u3;A(H.&G!$fr)g/"CY`Np@9F>FT)h#_$@#@7FcDJjT;1M:T>N6rH<HS[+&KGP.T1HYJX=(N2s6esf=O?na-j>2L#-)oT7"QS;cDJ95[PS\7M?6D!d@:aH`1H9Mf!p&1U1BL\7^G6V](c)ju2R7HAAHcBaEc5u=J,fRC9op/e"^X9`D..HSAH`l]%:0#:Eaa&g:i^,hAU.^#j9?E@J))*="MrmqSpAp(<X2q:DffK#]/)6`)<qbLH_qSp$5X4Xh3&<L#$qJ7BkVR.Go(R7?3$PE@qKTeD/sQ4H>.2(]AaW<D\jV%1B7TPaH[R7Yno-/?>Q9aE,T4hB"8_'"Z%$N"N5?tKKL%NdbPAB!=7KbF;Lo4(KYu=!LiE#h$6."/MdDjD_m/)?3A(#Ch7Yl(Na.u,]"l$1BH7dc@Zq(/2KC+h$:1?"C;4/ATW3,A8)T]Bln6(G\)/4FEM))^)(g.1F5k&lTg?+)`u+eoE2WRh*8aVcPHgd(DDYU1#>2_9tu])EAn[\#MghsVM,fj8f&uo1Fq.d(H=5B&:qtc7,;]9IX2e5_\WeP1Br]M-efHs,SrU>(C_:/!'>5F"&L!S(E#"_'L`ll9A;EB!WLn<?enmA]i5dN!qn=*AGU`k1M&@C1P%>VVhc-mr"hO&?5Pa@G@>Lr1N[2L(WmP0E>L2M(BAa40EUhE4r:CY(DFKg!2qHQK&*pQal#5e/.J4:hq^NbG6D4T1N6cC!6Z0e-o1i0&d@X='cdDW_l4Ls#K-TE#QOjE&--qi!!.Tb!M0=B'bC?Fj8]4:!!%!B!)OC9!*Bs9!!/Zn?kiYA#S$iB!!E9u=;;)A?kiYA!M3[!",m3[!!!"=^b>a!#Im/+#KI%1cj\Q--s0RSIL+#.$hsbt!#Gq93#)Dn!M27N6qBQC$MXb6fN&6tcjB1F#_6"cJ:7K+TF^5q$)eXIj<4LW'bC?JSp16[qu?]tDuakZ!-hj!!,rYQ!!/[1E<2:('bC?FSp16[G^'2hGQ9-F]Dt;iBE3#T=9oB::]LUu!*ESV!!%"d!,rYa!!/[1@o@7G!-&\Q!"T&0E<EQJ'`\46So=[KP5kR`!!%!>!-f4i!!/[9Zr2,K!UB^d!!!"=_uKcJ0E?(o!!/-9E<1Xk!L$=[!!!%\!!%"cBP8+\=9oB::]LUu!*ESV!)OC9!*Bs9!!/Zn?kiYA#S$iB!!E9u=;;)A?kiYA!M3[!'`\46!j_l?-u]0+(]\ef&--YaGQ;t'!!!%k!Itmb%KHN["9<BHGRCq\J-tL"S-auY#P\Q*!JgmR"FpU<\6'')cjQc\$eTn=%tFeuO9r--AHfjQ'bC@QJ,fV#!!/Yl!-)6D(k<"0'o2mA%KHNc"9<ZP!f?sX-ia6e0E;-C!'gV35TH+M#KK(0!&+C<0EUP`!KR8_",d-Z!!!"=L]N;H#S$h8GYeA?G[Dk<E<DC)E=)[G%fcS0'aOd>'bC?NSe(l5!!!!"!#QOf!!!97`s;rg!!#7h!"]kF!!/Z&5R5=H+TMcJ!Rh;W!!!%\:]PKV!'gV36k8E_%_)V>i)UhafEon0%_,UJ$1ItgkQAnT(CK@-a']4(:]N`c"8X/@!!`K3$k<CO_WV74"KVS*(cVM850j4A3!#.$crrsWhuU=m!OtE+%"JlXTE1F+FU?t7#bVXbL`R&I"6`Pg$hsau&&8[:J2dS"6OWYk#(QpQ!NQ@U&$Q6$i)gMWQjUn;!jI+\$a9Yfp^Q^/OC_f%!"S/oV_A*brr>;@+DCg,!,!]>!-&,AOZ5>hYUDI3"mB+l"i(.pfE..#n9S1Dn-dSO%bPn1#KR)$fETD<U^j=/E!;=(!Ls7BJ-qAt"Sb=h#3Z,M%.F:u=:D-)%aYXJfR=+A%%pu:O:J3*AHq&s6IuOb-ioGY!-)fT!LH>B"cj3[!'!LT82pSXa:,"8"sMk7%DW:[!MKhPJ-*eO%HokX#D`J4Vu`i!IKm:m$2=Yea;5)si!@s<$F"(N%Zh+?2uj4UpE0H*hZ,o!0PLM8$a9s$L_7^A#7fZ4$\0#f!L+Cf!!!u-/-#r)!#P]U+92G-!'h@p5U#kM43'#T,QIg0*s_jdrt%-q&3pL(8-fF?E<5A*B)jmk,<-#1CB-*H)mB<^^iC"5EH;+$!<<-#_P.'srs/T,s8W-!#RCD0q?I!*klR^`!J4JV!O`$/#Qqs$!!/>bB`K',B*]%KE@_(i6\cKYh[fcQ+94Y?!!$X[!!%",!-&()(_mS^!,!,k!MUtJ&-)`lrt$<&(]ZfB!!$XK!-&&+OWZKq!%8rj5E?p#TJ1'[NYf2FfGW<B,6PF]!oOiUQsCE1BGTeCfGCb7WW^BIfE@!2BG%`^MuXgD+96B^cN%T#!KeKW!Jhj@a:I345mWhb!OrW<aEe;WfE\nm#FKWB"S`#5kQ-bd!MjB>n,^T9+9@u=$g7Z]O9Fc7WsuiT^]iWs=:EOXkRXUO$cmc#&$Q/7O9YIrAIQoo1%u!)!!$^5!!%!_YQuZX1C^8l#KHq>(]fa9=p_\U#-\<)i'@g.O9*E.$a=pb$h+RtW!Ior*XV$?#D`b<!Mg48$FgA?!LsDap^N<%%+moQ!O)j.$HN7K!gj:MJ-D<BILFd3"S`2*J/8a#^^R^Z%esT;5S]=s/Y<RS!!1LT$35'4!O;q1!L<kWb'=,aV$*@kPQ1g'&--\R&.fKT&-->S&1n`SOUrVT&.fBR"igY<=ot?.#Cm3Oa?^$oYRAM\$/g+:#ETI`L^U_8*X9sn"J?!U!Mg($$/c&u!Ls1pL^`2Q^gKM4Wt*2\YRQs#=:9oh$a:&laF4PZL]dDU%?MA."gA'T&.FA+&-->S&1p0IOUrt>&.fBR"igY<E<N';U(@k9&-^)TJ6E)[J.@qP"gC8p"fMR^n-\Z2FUR[I"m?<_a;tfK#-]3O&&84AS3R7>%$2#$LdMC1cjuKNfE&#]%.G);YQXGtIKc)@$buu1YSRJ!Vul_r!Vg43!+uiS!(IM"!JM?j$Lf0PcjI!FJ0YsA0EU_Ii!ZJ#=9ZJL$h+;Gn9tCgcifF2#ga@q"-<i1p]nlOJI8mr!K\E)!MftY#OhkhOE1`lQjTbu"+W94$D7QY#5A4d"8E#'",Hu0#hTK_+9UP(W."o;!rN$'&@_^[W$`4FB,D0p(^J(]!!iUf&--AT&-->C#KJ2'E<EQJ&1=pe&.el)`rVnG'*&RI"1/%>!!!"=li7T+&--\N!!$X;&.htE!!$XC!-&+J!+uj&/N^^,3!nJ%!&t"A!-&%(>>d-TE<3]P8.Yb$/-#agCB+?S!!iRE&-)`r#QSK;!TRu-!-'Lh!+ui[/KCB"(c]hY(`3:9`rVnO!TX4a!"]-M&.fBd`t/5`!"^^q!-&'m!MVP5!"]=SqZ&Sh&--\N&-->S&1nHcOUrDN_>k,J!!%!>!-&&25Q]7SKdZp$!!A>a!&,-1klHJt#(Sr?a9nS.Qm='aJ.B?u#I#$N#LEOVTFR>kILUf<!mhFmfG>$bp]>sP"L)GA!"8i]E<<`PE@_(iC_-jP)ZTo6!"]-M!!!iL!!!ib+92s%#T+*f+92CS!r2kN!"8i=E<Cgn%Gq]s/b]f.&-7n)!MU,:$317M!"ApJV#c/OWWBO/_h80o!Mf\t"f)-<5QNG)E<O2[%fcS0KeNK,$*\[U!MftAJ5?QNkQjlh;Z_^[i%PVU"/%dZ#4MePn-SkE=:X6i%tG(]^jZa^TE46\\6'ORAId?!'EAZ"`(0lJY5t$m"/Go.#VZ6u0E;)1$7GmD!!!%\!!%!i!!/Pp5SrSp-dNV0+92C,!!!%[!-&(1!"T&0!JMp%)K.#9N[Ol5j8]/\hZ.Wu!Ke3X!$dgI7?8:":]P20Y5i2H!Kg2+=qD6A%)<+PTKr^:YQ^s-#+0]<".0Vg^]EA9*XJ\G!MBYd!MfeDQj!1d:]['p6NNif^i0aeYQ:d+kQoN:#)H@b$,?muVukn+(CTF2#f$Y[OC\aV-P-gk!Vf!RYZVt8O;cI]+5hP]+2ASX*j>[*!-&,A!KVO\E>efWR7p-O!$[a1\H.C\#DZ+X!UC"0!"aJo!-&%p5Quok5+aM/cStni-icL;!Lb/3(Pig!!!V!VW<%]L#)?"UHN4<i:]LK8!V$2E#T>?mE<27'Kh)1D8-,+Z#T<fkE<2L.Kh)1Da9%2!U^l;dQis&_9aAH7Y60Rd!h`Hn4Ti2b#/C>&"Lp/t"S`DHTF/bBi-o&Ap^Z3j"iqJbAHB"XRK*SK^Ar6SRT2Ts!J:@Q:]LK8"+^K,#TA1hE<<0@"og7VkVrQ-"40FE5Q;1Cn-.HF=9dsn!K[\Nn9tJ\\-.m$".0l/5R3?8+TO1r!!`Sk"U*fh!NH:Z!O`#\!!C*\!-&&+!-&\QHQW?ZEEiJl.0'>J#F>]%&.f*Q!!iR;#S7$$TL971rrM<l$g:V"$EselfF%CUIKA(.%aYOO\/,\F(Y93)>Q=ah$31'G']8t2piR1i'*&j[B-8<>+?$\/+<U]I!$DpT(]\PL!'iLC!,!]&OWY%p>Q>lImhc%E+94Yl-idls!!$XS!!%!Omf7>W!KdpU#T^AcL^4$D4UJ>$&\&F?pc].kW#FRq%+%-Y!-'1_+;4`'!,!,kQR<mu!K$k'!"&^Gp_b(Rli7.)!!%!>-m061fL,ju&.IJ!J-h#W(_5a2"J?.,QrjO=\.+6)O?e7!(CJLq%F>4PJ7T.^#KJM'bQ%W.huI`t!tgV6"M>cM!m`)6E<Md3,:HdsKE*F`5QGd,!MqLMQU!eY3&h`U2ul392uiqJ!!Dja!-&(1:+upnCG5`B,:HbM9E5.?-o_3HT+[243)2F:3(c.a!-*&[E<=&Y2%V_I3Nk[J!&+C<CB+>C@K6CJY;cN%!!#8%Y94f-+=/-pE<2j8&B@$9+92C,#QQ7mCB-%'%(H:W!Mg'q%epLS!N?<sn-57>$IC1+1b]?"#KHn-O=gs?Vuja8kQ.RjTF0T\&$QlQ%Yt5VQjeLIIL#'D$2=_?kSFN?p^N#a$i"9AV#nt&U&[.RcN%qc3$g6[V#nt&]Dsnl+96B^+9@f7-l!!f6k@'e#FGb+%>Z8@(^Amu$`FBaJ62m"YR8GZ%%r%M%/:7pn-+miAIJ8Ch`)"b!!#8@!-&&:#Sd=>!M0Ps'`\46Se(l5`u"dW!!#7h2umq*cN0[];E+XXUAt=h!!%!?cN%r03$g6[!(JpJ!(JpJ5R5=X!m_\`dJs84#lnrG&Hr7:"2`A!E<>2$0EI470ISV$!%7l7!&,-!!-&$u!LGJg'bC?n"jf4_TE47Ea<V;t%d5kZa9L!.=:+0n$`FH[J:7pJn-\q$#iHL/AI&\=k<KQF0E=?V!!!E-2umq*5QEYY!'iQJ!"8i],qq"@E@LrB2$c/A#6-pg!&+C<0IQo0!%7l7-ic^bQN.Eo-m^8e0GP-!!-*&[#Sd=>&/>HN6k>(j"/lV&^fC]\p]uBS%a\;eIL`kY!N6M'\/,FL2?+d)-jTf<&-*g_+>>2YQT+t&!!#8+!-&$t"gA<;!$..E$35'm!n%8Q!TF13!O`#\_XRZ,"M=^:U]:C7-ie5f!!"kffDnAh4Vl*F5M#pd-m34(-idl[)m:V;=q$Jm$K)B?cp7ebci]@;#N0n:&%E"op]A6R*XBaq$D7X&!Mg7Qp^b^g-iohC#f$kqW""8EWs[blO:A]#=:am*!mh@KfR<sjYR&S["n3<;ALIhoU]:js-ie5f!'gdM6ji-3#NuDccrNQ\Vut*H#iJej$/c&Mp^_n((CZr;h`(Z#-icL9",%ft!*^9WE<>b4B+PUS2$b$!5OT]poDekV-ie5fNrWf0!Kec`'*&jt!'.eBQQQQJ!!#8'-ie6:-idm.'!EZ2=osd6#ab_8pd#8&QibVB#1.YsFT^P-#hTWSclNY;^]r^'n,]<ii!-+d-iohC#f$qSn.(OIWrhJg\-])7=95W:#j;DQY^Qe,J-!Ff#acD1!oO?oTE]pX"Vg/8#2g-(n2^j-QiuUU*7/F/$.p)^!f-lY#)F1ZL`V'W+WS!)&ca#0!!!"=&c_nB!%7heV^MOX!eUgc!-&>G&2+S3!*^!G!-'gq!L3Wj!#`NO37e.E!!m9=!-&'l2TGjh9)q4D)^k]+!!!%\!-&$l[Kcd:_?@FQ!OdF[!J1?P!!C*f!-&(9E<;(!QlWsB"Ge0@!+u9SHPce5!V?@7!%7he&bd+U&-7n)!,!DkOVf"?cla/+$IDr^$IAh;"Ge`tY^-D-kQK6<#j?C?#f$b.W!o=?U^E1ba:G3MS-4?O%aZ$nW'^s6^^H5/Vu`q+W!TC*%%(-*%Y+eWTF'8"(BN.k%_)Y/W+?L\!'QAI6AGPTT*T-20PLM#!Uq//n-HfgM%A5VQknld9GmOA)pf8.!K[`b,QJL6NsG`*(]Zf4cN%T+!Ke3aEA@M2.0'>JE=)[OE<H7A!"Gh+22;0G#RG,EfL,i*Y77uN$\28;"iq&/n,]1aIL4X7!S@ah^_[NCB,D0dSe(l%!"],2`t/dq(]Zf@!!$XS$NP/b"JuD(R0A<KJcVkQoDuB$X8i@>!!%!>!-&.S5Xh;!B-9G>5W6(O+@#sipf[g9!r*</fES!7H3pMQ$]#%d#2"'C#J^\NJ-+XMU]ZthTFT$DS.)=s!e<N:YX8T8O9Wc1ciL0JW!T+%$]%mi#1s:PO:8(:(CJdt%)<7LLh.$g!'QYS0L.%#5X5<^!&;MA!-&%p!L3Wr%HeQ.cQE3Q&-t&n-m1/c!'h0hKMiomE=)[IB+R<.2)%Q$BKuOt7/&Y@qu?^^!!%!?J-[S(U'gB'J-3"V^^37-O9_Eh#Q^Ftk^>]-p]?N]huSuL%*0h(cj,(<=:D,6%%%3[d!c"_a9:uA".0l5&$Q.l!k<Jda@Qp37R-q["HPMBKE)!;0E?(oTKj.j$6$,e%"JWQOC8aRi!c8!fE%<DW#Y"3kQ.Y"kSqke&"m54#I"ToO<!HbK`fs4(pHg;!J_8Kb5`1-!!%!>!-&%g5To5D'c6oNfE^=o3!"R7!It@3!Up,c%`e_(\-B`i2@bfY&"j.%!LNr0"Fpp-!J1L=$b-_GOB;e0a9\^S"e^;H5W\'f9/%1_EH;+23Zp*V"SW0%!$F6,!&t"D!-&&2OZ5DJpD>jj-icLc.$l;0!-&VO,<,_hU&YM_"9<ECo*>?sKE)+k!!%!Brs1%R!KdX5U'M#1!!UCDaBAnKciKd@$^a3e#G;.NkQ9[gFUQ7k$+LDJL`QYccj9+Aa8r(F^]N^)#Q^Ft#(R*Va9'FMWsa^ja:+.2=:CPu"gA0/R!o1rYRdB2!N6eF%-Ro:#RpK>#QSK;#V@4'OU*Q-"98].#RCEM"igY<#SR1<!+u9;/MaL8E<H7I#Vr"P#RCHn`rVn?!k846a:,:V5lp0[n.2HO"7UUB%+kj4i!eOd*XhHC"S`;M!Mg7Q$.oa/!LsA`kR6#K$+N>,#LEX9%aY6W!iQLB^^7eYIKZ#J#ETCFn.uAWTFCT&%B*hA!+u9;/L\@>#U/XB#RCHn`rVn?'*&"9B)i2CEARXqB)i2;,PMHD6C.s0#Q^%n!MTi*]Dr,Un,RG/0,)t[LBo!Krs11c!KdX3U'M#1!!UCD!!j5<#QSiO`rVn?$EsL6n-mrQ5m3hdYR&$P!MF`B&"j3\^^6r^*Xfac\-DFVhuTV^fELI@#Q^G(#J^JHa9fXLWr^iWTEh+j=:(W,$A]&1n9tPn"kZ?OkQf0FAHgum!!ieuhZs3p!!k.g!!%!O#RD(D#QSK;#V@BiOU+D-ZN(73!!%!>!-&((1'[d`0GY-$_TXDZ!i,euPQ1]'&--\O!'h3Q,7"='$32]FQO!S2#QR+B&-rNe&/,$D!-&VO5T5[h-P-gh&)\b3n0epBfH#JY'Yo)/!n\0ZO9LG+'c>R9($HF3YZD^8!#gY6)X%3\!-&DI%'Thq!"#S_(^MPj`rK``!Ke39!q6a<i!@,%5mlf^!g!Q;J9ha9L^*>T#M=/%%)<;(a9qDXU]KZ`L^(WqS-"3M"J?S4"mA<=%Hn8R!h]Rp%_)b"L]tk%IL(`7#Oi+_i"l^(J-N4^#,l)<!-&\QE<27'E@Lqg!'-qW2O>7p`uo'r-trZ*B`KmNECp3b#65,3$3UnKi;a>n_uKnV5QGd)4l7VP=p`gu#LF".a?^0CJ-,KR&#ada%JUD-YQBW'*Wpon"o&>L!Mg%[%*/d;!Ls\In-f"V#KT7="eZ9k!e:<P"IKD'p]uCPILM#6!K[AUJ/8^2&.IIu`sJ\U+DCgCB`L!1$K*ll^^&L[<\_o0"LnMhYZM+&i!n<E$cmc*"0`;l5RDrW5QGFN/!hVKE<48`EBF4$"4meYcNlcA&4d'2:^@-3!-eK7!-eK/E<1^mEB=.#PlMX$T-++7-icL=!'is05TINm!OMh,LF<.B`rJ@@!Kf&]#P]Dq^^Ql(<]0%@#(Q`aE**/1#FH"b^^/kI(B_GS(dJ>)$31'=++O?2^g@c%#.Hi25QF%L!&+CB$_KZtO8rtpGo2>@(76)GQnT$.p^"A9Vu`=mkQgSnciKOATF&+;&V+I,"8ES'(!$E7(WZcI'7^+7#Uo`R5THseB)k0s5QT%.!$1eY!-&'l^'+KAWWCKMJcW:\"2aF+E<Gh5B,D`k+</o4(a&jAV]ZWQ!KdX-B-8<&!lP'=!$D8]+<UYs!$8$ckZSF_O9DKb"P?!H#P\GkTE_'8FUmmL"fMXhkT0iA&+E[/"L%p&!Per5n/qb%6NXb%%Zh+_!NQ=$"P<ajfN83JciL'G$BT]?!MBOni!f)kAIIu8&,6Cn\3L_sfF?1L(>o<5&+Bb<fFOo?2&hV^$()Wect"0,!L*Qf+<UZ(&42^2kZS:[a8s'c#5CIh$2=kckR3JuFTSKK$g7]^clN5'Qji`rVu`\&TEh\'+9@u?!RLr<$Fio"!NQ6O"h4ibfN8F;J-u&P"1Wdc%^6!'a9n:NAIa4u)?0cB&-7n)OVen\3WKut&:ab#i-$07.0'>g+=btK+<U]I\68sDO:Si/#Ok"e!RM=TVuqj%FUm=9%Yt>1clN5/cj7DfhuTV[YQj;#+9@uC"/$*RkQKg2Wrqi#TEF*Q=9e6rpfI]U$(u_V(CSkD&*O7K5\1(S!+uicE<5&!!$&HJ#QOj=!!!9>)up7I(aoB(+=I5&/-$#MpBUb=&-+s6!'ha;5TGOrB+Q0cEC0^+!V69k!#>QS".BB"VHO%hWWMDd[K1s\"2js9E<Cjo#b5Q.!!!%\!-&G.!JhHi!"+Zb!!%!q!&t]ABE3#Z!KRNI$+'[4-ia6e!"&!i!-&4UjAJ5C!UKdp!fR,!4kCoTE<=>a'bC?F2(2QT=TAF%"loYcVbdA5-icL?!!"kn!-&)<+Q!3U5X5<7)?;`H$&ek(^EWc0#J:$?TKiKs%e)jl,R=_7!f./mi"uTqa:#ck%JX$2%);q3L]tkK(C]4&&*OGs87`3sE<G8%=94ch!MBEM!!"la+FaEJ!-&>G!,!-6!-&>GJdT:iO;Gt=5R-r`$B+rbH2mqb!NQ3?LEchM!K7!\:hfuM!$Sfr!-&=h!L3X%6*DC2pAb1Y0IR20!'iQ*#R'l%"SVmUU]<Xc-ie5i:]P,6!'gXi!-)`RV^G#+&'#eD=BGPgY;;du5\U3`E<;(!.R66!E=)\*B,F_NE=)[G!os=]"5Elr0:sIcE<2L.2*bOL6qCtk#iGuM"NViJ!jDjt8-mQZkZA>)!O,B$fFP38(BsRE"5"'ufOYT'$ijB52-;7,;CDMF])Vlu5QGd*2ukfQ!'g^[!J^]3)?9b&\2XJ.$`HH(<X6Zi!K[fDi)gA;&%HQgi!S[s(BVqkPQ2$RMu[i&,6<;r6N@Fr!Jg_q!KR;p"fq\(s"FFmpAdH@0PLM&(!%*9i#VT"QO\f]L^_o:D[4&_*gdqG!L3k>(l/[s!N7!:ckhKTYQ:.#^_<@L%=gJT!-'gq!&["iE<Yt7!ItLW!%<UI!-&)+5X`@`!oj7\!!!"=\0qV3%a[TG!m_4X%=g]ETND\k=9\1'$a=;nfG=\C2&JRc#KJe(pAb1Y!*BL0L]DF:lQH6/'&Q4\f2)H4!!#7cl2Yg=,6<;r\c=A'lMto+cQc6gECp34TEt8l!io<%E<D^2J-*mo7@,5"E<=nq!G<n_g&M/H!!%!>?jHo05QcdT(@Q2BVg&2,BE19uL^G:*5Qp6N^B'DrQiKB'5QRJX!P8=35QCe(!!IpP!-&&+,6<=:>Q=rj!K[;$!'g[R6jT_V#G;0t"ILGG(haBJ%>YLUcr^_/ck#%A"0d4_#2fftp^DZhAIZuroDeob!!%!?!!!N05QGd\5QR32!-(%"5SF,7!-'dp!@`dBZ2ao]=9*=A!'ip?!,!unHXHl-"JPl="8`(<k9C"XE@Lqm2%V_I2$cGI2(2Q,"M+R5UAt:6?iY0JL]B:\!&["B2)kVu!h')h!!!"=S,`O"-ie5f!!"lA?iY0k?iXh!%*'`'fNK[_i"+0B$BRO_&"!Tpp^EO9FUc\-#*9;XfH('t%_u`]#LELI!iQLBLgU7R6P&Yp%"JE3!NQ]t!q6GVLfaoOJ-F:-#G?MP#ET1@cjTUb^h#2."53_Yo)Jc15QGd)!!$XS_Z4Z`,6<l.UB!!O!!%!CBE/PCpd>M2^C7=S!iT-(!gjJeVua,)ILc,Y#3Z<Ei"lmm-3%ogYBU%4BE1:#!'28'#lnsd_V>+k!Q4s?+=I50-ia6)#S6u*!!B;q!-&%X<<rZP!pfn*+1M;jR"#^8?oTPD"eQ&+0K9*0!"`Nt&--\Q!MoslfEh73QiWugQi`'O(]gTD$'5=pL]XM'n2(sccip$O%#?ME$BPAZ"LnK1%&a6Kp]J;K=:!Oc#l"[]i-kj>a9(9*%ephN$LeO]!!e<k&--]"!!/>b5R5=H!m_th.KBH6&-r8Ue,TJ++96B^+9@fG!-&\Q!LFWGEC'XJ?n`u/"eQ&+W%\7KU^HSt^]N-hW<o4.%?MD-&'u_D1`->Y"eQ1d&2"Cd%`et'$.&^N$_Rp<kR?qt=9joq"L&<mOF@;9i!nTP"kXV$&"j6%!!U/L#QSj4T)kZ7-j%]u!!.^P!-&%?<=f5XU*p9c&-\[,T)kZ?HRM2a!Q+mk!m^jd!")^3#lnsD!!if0%L`IO"2a1-E<=Vi".'i)LDVuV!'gek-n$&XYXAiFk5gYT"iplc"8E,Z?ml&LJ3+"WciT::!T7&^#Nu2=i!@DQ(Ce_!$FgJ*"gDQG8I!O$"98M=-ia6e2ST5]-ioGY=pC&g"5jL4O?j&+\./3A#dAU^#l"\(i!S[j*W`JN#iGm%!Mg1g!ltH4!LsDI^^HMX!n]jE"Gd5C%DW"F#H/#\TE0RFIL+:+"GdSUckd&Y3"<(q-jB*O[fC%h!Kect!Rq)t!%7he#VZ6k-u8lrKE*]Q0E?(ofI.C5Ig!h$#`oJY\0;QAW"n5%#4Q1)&\o+Un-u%)KHH9X!"[]_!!k"R&--\Q!!/>b5RYUL2!5t]K)bm:rr@$>+DCfbOWYm@J/BC0$fFDV)s7UUa9pR#=9@[j$A\i3^jZO`Qk&Ti$^__2!+u9[!-*;b+7KKe-lSINLF<f9#\a8V!,!u6OXMaKgAiW&&--\N-jTpa#Qt)D!ll-33&!;t!&+G?!!%!GXoNGt^An67_uKo+!-&(&$-3>CMuZWu!-&(O1BdG+"SXk]Y<W@L!!#7d!-(ZE!f>\4lf8%cY9Q:5l]_AeO8s8$2$VD7h[5_NfDn/eO:%WeYU.Tr5SDZUk6e^!!!#8KE<<)o$BP5f!iGT\!goJXkPtU&kQ"Zh2$D82n-AF_p]*/P1BrU>#Nu-n[m0pp!!#7e!-&^K!S7[G!!:4[!-'E?"L&3r!!!!V!"%jl!-(W45S3ZT^?bh"a8g2\!h@I@/WTq#EC9X(!jmU\5QNbB!M8'H$+KtT.&8!d-Edc<h[5/q,mo_<$BPUV!NH4)$BPUVa;P0LTF-b^QiJuM1BNmMO2M#(!!%!?KMi/5PQ1cn!-&'q5R5%hrIb.Nn,RG/2$D84^BsZ8p]rY\0+%C[PQ2#g!-&(b$%N>L$(q8U!!"lQ!,)\+!Ln`B_uKdW!!%"6!-(fIIgP$5F2S&$ZiC)G!-&%X!j;rm$BP:g"lBZK!!:4[E<5q.a:Z/e"KYT0EE]^L'Sg?%pM^BoGR-).#VuVX"SVqIL]@]:!!/)\E@/$mkR"a!Nrb=K[gDggkQ!j^!"8i6$0V]JbQ%W#!-&(#$(qV"$@i+6#VuOK$@iJ6!"$_"E<;J[UoXOrp],:82$VD6mg=RFL^5d?2$UPta9n"/!!"k_!-'-?GQ8&s7g[fJ$/c(F#Vu_3IgO0rf*T58!!#7bE<4h$4feV`!MBF4#W"*Z05prb(Vb23oDf.Q!-&(<$-4af!#hA-!-)86$/dQ,!'?EFE<28nY6j+eJ,hh>1BNmMJ-pf4$2?.\EAWUSYR7$'!!"kZ$D:N%EG1jBorJ,n!!%!>!,)[p!f?7D$*XDL!KSeu7YCaAJXc^[,7390X8iq.!-&(F"SW2C#g`i5!&Xr4!iQCWZiC(`!-&%s<BphFPQ5NqVuUfX1Bt;jVurt(YS]"q1BXNWYQM*8!OscbEE\S,$+Ks8^]4D,TJK(EcO%Z!!!#7d+Fa^%!S<P9%*non]N#9rU]:In!-&%$<=-`j!!8JaE<2X.Nrn5>!!#86!-&(A!lU#t"g@uH#W!7*"c*>d5QfXl!'gUhEB)GJ%fcS0[B'?.j8a0$!I"Qtqu@&]!-&(N!r!#Z$0V@S!&Xu-$J,UR$.o5C!K[W_$2=VsJ,jfo1C)55fA$?3L]DDq2$BQZ$A\Z^J,fVA2%#-HK(K$C!!%!?E<4hd$@i*VS,a[]!-&%sEI*9<5SlZcK_tfM^]8?U1BGN&$-3FG!'gUhIgN=ZV[9RM$(s'W#EK1qYQDla2$VD6ORrMQg]2<q+f>A'MuZ*D!!%",!*9KR!Rlu-!pBW(!'h^j%`\Y?!&+[7!r)eS!KOem$1Iq7!&Y+V$E+:+U]:BP!-&'m$%N>L$(q8U!&XlBBF1%+(7Y@)$0VA/?pkLG$(qFZcip'f(^fI0%%%'OpfI^pp]p9s%etJ["c*3#$Lg:sk[b.;QO3-gn-CfO0+%+Sg].Z-!-&%9!RD)1$0V@S!&Y(U!k/L*$1J3Vcn>^p<seX._uL'!j8a1;,<u=2li7se!-&(%1Of_8$*X`/a;P/qmg5oo!!#7eE<3#^cj5F-O8q-@2$)>8pB[,d!!k@]!*9G^"OIF1S,`OHp],:r1B[X`cO,1.!!k@c+Fa^]"OIJ=$1IpP#Vu_c$1J8j!"%:2E<5I6TVMPfn,RG02$D82fE_0OJ,hG.1GkF(0Ur+K"7-#-$)g0L!UIZ(_uKdW!-&(!5QU;[!%[dg!-(3h!M9\&YR-sY)?\k'$)dpH!'ireE>>8LcOS/!$)dk5!JSGlMuWit!-&(?!KX#VY<W)-!!#8!E<;H-h^XQb$/bh>!hnr\MuWit!-&(0)8HBrkS(a4#6afC#1*hS!K@BS"K3?f!M^IX:\5-Q/,phZ!RCTChuEas^`\+55R5%1MhD'1QiM+-QO9AmTF.%e5QnP'!"+ef$CCf%$&CBU$BPUV$CCjmEAss!!k$5P5QM(]!K-LL"g@uH=>'g85Q[9;YcIg)ciA%d$:;K6bQ&H<YQ/Z;2$V,.L^CQk!!"kZ!M0V-`sKN]$(*LM!j;pOe,TJ6huIaJ6k?d6!iQ-MkZ.nCW!A+[%bOkg$c!1\O:R.r(D$!9$+LA!!K[WW$@k'r!'i92$igV'n-S:Y!!"k_E<2Sg!jgqf5QNC]EHh<\k6\p(YQ-okPT^#57mI-Wqu?^^YQ/ZH2$VD6L^CQk!!"kZ!M0V-LV*Te!!%!?!!!N0E<3h5[gJ2sO9dWD0+*dJ#2]c<O<k6q5E#RL!!!"=PQ1[o!-&%`1KOpfW!]a7$E,Tb#L<a]TE#6RTE&%#1BdFZS`BbVkQ#T'0+$hK$1J8R#W!%\<sddbJ-k-6kQ!IH1Bd.QkR$GY$.pm;BF3SsJ-k-6kQ!IH1D'!]O-BVM!!%!>E<3/Zg^30E!!/,g!kX*c!!!"=$*XC?kX5c6a:7>D$J6U.$]kD!n,^$9=9Q\Q!U'f>pjNS>\-(Xi%%nCA&'t^:\-[[s2$A^A$+Ks8^]4D,QnpB%cO%Z!!!#7d+Fa^%!QPMFj8]0F!-&%/5QeJ\#dXL2oDel2L]DEP2$nd>O9q!K!!"kW!,)[p5QnP]Yab[nKE,un,<u9e]Ds+a+96CmJ,tQ.!lmP3U]:B[cN%rd'NICK!jB6:MuWit!-&%;<Bq_:!!9@B!-&.J!"T&0"SW5L$.oM>#VuVX"SW5\S,`gN!-&%h<Bq)0!!0+4E<5k,pBen@!UL.S!QTin/r'FHN/Ub%L9pp]kQ#T'2$oo^^^9K1p]*/X1D-Mk$0V?pbQ%WE!-&%n,="TFj8]J[!-&%4#F>bL$.oM>^b6#HcO&M9!!k@cE<3543!8(=kPtT?4Jr>b#3Q*X"5jG@fDl<[2$;b=Vt9rhk5]K'#9S^K)".d0W!>><Va9bX$)e(=3k$p6!"#S/E<2B,(X)jZ$@i+r#Vu_3<se?rVt9rhciA%e1BYr0$.'!Oa;P5k0"_/cZiC)G!!%"2E<2VhpBZi\Qj>JN1BdFX"SY.ebQ%W.!-&%l!eH:1$0VA/!LYh+quA#2YQ/YdTJIYrNsW#s!lu8^#1*[\]Dqph!-&&41G9)sbQ%s*!-&$i(68d[$0V@S!'g\U+TMi$!!1!e!-&LU#KI15$@i+A[Y,e(a/f7B]DupP$blb:!"%QaE<4/QYR-Bk!!"kZ$'89i!T]IF$.&Zl!'gY,"/cIX$/beK!'gU@+TMhq\,ihp1Bu/3$,?k?!&Xn8SdE14$-3)I!'gY4!MI@2p](;6W<%\TSt#c_KE,un,796HZiC2`!-&%;!Ug?!YR-sY)?d5M$*XKP!&Xu-!Ug?)^^6Yi2$A^A$,?N@a8c745Qf=='D)8)$2=L?!'g_6#KI1%$A\[I#VuS7!UbU@$((^4!'g_F!Vcto$BRM@pf93.p]RN#!K^Cd%?LUpkQcom(C8(b$)dm?!'gYT+TMh9!!/jR!-'9s,="SKMuXCg!-&(%$Fgej!P,"+!LMjI,.%>i$D/P.E<ML+J-h;;QiJuM2$CDq$(q7u!!!%[!*9JgE<qa.L^L?d!!"kZ$F!Y5EE\k4KF+j_!KR9ICW$2Q0U)QWVu\QDJueqYciA%d1BdFYTY(71!!%!?!-'d$/C+Xd$/beKciA:j6k$"#".0VWi$8WeTFI7r$D84A"5!gVfF<X=^j[+,\.=r/$0W0/$a:##!!1/PE<<5CYNu5h!!%!>E<;MlpBd2eTEm=V1BdFYpBdc(!!k@`!KIJjU!s&Bn,RG01BYAu$/bdhZiC)-kQ#U)2$D82BF"#,#P\9V#W!";<sRph,Fe`6!&ssu"ip_&!NGtsXm?%-!<qWfMuX0_!-&(:<Br7A_uO64!-&%`k5p_B$@kGe!SN\;B>adia8nYpKTlHDciA%e2$VD6Y6ih]$(s'U"GdBBKE)!05QGdL!'g\UE=da&hZM(&$/bghE<G2#9&osPeVjKJ!?Ut9_uL+b!-&(5$IB*h355KU(WQm@$IAc<VuR5+2%%\;VRum/YQ/YD1FC][a9f?^^]64r2$UPsYR/AN^]64u!-eJM1IhbmcO%r(!!k@c+Fa^-EH(7EJ-s'la8e()2$s$b!"-LAj8]1)!-&(B"0VulVa(5I!!#7eE<4D8"ID@R_Z0[%pAf17<=.S&$ij/[U]:C7huIaT5R6`aTF&+.hZ8fGf*\`%TE%5-!"8i7$D7`noDekK!-&(-"Q0<RQkd\k@NU+-$&T#XhuO"Z&V9uhhuEas!!/Yt!j;poci=&2!$HatE<6!EVg"("!'gPg!-(6IY6"!c!'gQPE<2&p#d=:/f0B=;!!#7eE<;BscO-lV!!k@c+Fa`c!f?gT]DqqOmf7>.<=/.G!!0HkE<1m6i!8->30[DL!Q`1ZgAh4nn,RG42$D82i!9#WJ,hG-1C]r^GGG3E$)diD!'gRoE=]DV!PkK2pd.0"f(8qKp],:72$oo^^^>SlL]B:=1C)55J&D<m:P8^f5QN($!P4Kq&&J<d..8BG!KNZMp](;6!!$[=E<3S6IfYo:MuX,>!-&(2KaNV9O93N)1BdFZ"cknS]Dqps!-&'kGQ8),cO,a6!!k@c+Fa^m#07,G$@i+6!&Xtj!Jd0F_uKdW!-&%o1KOp>J-q)<$@jc:#L<a5p](RU!!$(,E<5LGa:uYpS*X,]^uPIr^]8?T1BNUD$-3FG!'gUhIgN=Z(5)Z1^]4@S!!/Yt!j;pOYQ+Yg!$Hat!-(BE!f$%A$IAcm!&Xu=$FgGq$K(nA!&Y+F<sm:S@*ATN$-3*d!'gY4IgN=ZT*__E$(s'VE?tG^^^$J3<SUR\!V)BS$.o5t!&Y(e46Hq.$.o5ChuJ!%5V0q^VW7^WpAf16UfBZ!9#L]9l\kg`!BfNGRfEbnS,dOB"m5r@!"$FA!-*GZbZ-ner1!b.PQ5\(%G(XC!",(oE<;#Na9f'N\,\Aj2$A^A$+Ks8!!!%k!-&(P#M0:?kR!n<5Qf==$.&YPZiD4u!-&%SKaIMS!!9D+!M0Vmp^,RQ5QEYJ!'gSBE<1^mhZ<3Hp]rZ&1BdFQhZA<6L]B[p1BdFRmCWE)!!%!>p](g)2$oo^[gIWcJ-[q40+*4:$A]#X#Vu_3<seX%H_^WA0:r5aS5floZiC-4Y5iPMbZ-nkg].BL!-&&8V^"Gnf&Qf`!!%!>E<5M"lj:0%!!/-/!g`HYZiC)G!-&&2hZ9(F$-3,bE<O_jpAp?UQj>JN1BdFQ!nT[CX8i5c!-&(/EGX,)h[-4]YQ-oj1BrU@$*X`'a;P)7+liV)]DqqOZiG)-,<u<cli7ao\,^LpO:$LEO>$V75S;TT!"+5V$2=K/!&Y+6!W:.A_uKdWQiM+=2$D84O9qQ[VuS[]1BuG;$((\us$-Qc!!#7c!-&R=,="\N]DsJ.!!%"Y!-'*^<sd4RZ)dp*Mu[hu!ACp-PQ2$J!-&(*"SW5LQTtg4!!#7eE<2ljf*SAU2j=Y4!K?@FQFm3;!<M?aq<S)HJ,jQi2$K'KO:$dD&%G"4,WH;/$MXki-l<2N#07)F\,lA,IL2AJ$]kdQQkp%TO9>7\!k;eH#O`"]$@iC<ckm602%"j?^pF(A!!%!>!KIAgpBJ,-^^)_!1BdFVpBJ\Ecj2E11BdFV!p;fSfDkn:!!/)aEB($"!fVd4huP`kqLehToDik3/;F8F!"#S)!-)l2IgN=Z"S;[:ZiC)G!-&%@#,hlr$&AR=!*]f'"NLkJQiI+O!!$(-!-(cX)6aS6kRi>W3s=IIYQ,@#YTSE%1BWsM$*X`/a;PcEY6h-/!!#7g!-&.##G;Bj$(q8U!!"kf!LjCoNKaDCoDik3!>pkkMuX43PQ5\C#N#R^qZ&k^p],:@2$8pH$2=K#huEeL;$m"(O$GD.!!#7d!-*2["SW.O#D`XA#VuVX"SW._f0BTt!!#7g!KIDP1P>`.$.&Zl!&Y(U$)e0_$/be@#W"Su!hQb!$JGK"5QN:BE=^Lu5S1+!!%t'IE<6*`LC16c$E,`^"SW85$GZp'#VuVX!VZrB$IAc<!'i?t#NlHH$HN34JCG_B9p>VZ$/bf'a@$((cjT%C",J3,!U(!fJ-Y9T=95W6$J5RHaF4?/p]C4#%)<Yg%/:6m$0Yc.#W!Kn2'<4pfEq<Qn,P<P!-eJME>%=4!g3N`$*XDLQnnfa[gB8F!lu8\#-S?3dJs84]Dup_#hK*/!"$^IE<57(MhD'1cN%qd<=4fr!!/JbO8s8>2$nd>O9q9S!!"kX!,)\#!LL.n$)diD!'gV;#1*[\$+KsmQnnbuTUYugVuUf<R5E+o!!`H(!-&kI$-3:'!"+K+E<2$r^Brfu!!#7gE<45C%fcS0\-])6Nrb=K$+KsO$+KtK#VuVX"SW5<$-3B.!'il3"7HQC$.o5Ca8eIqoH=2@$.o9k!'g[Z$/c-"(QSTYBF3Ss''oSuQTtOj!!#7fE<5Cti!PhOTE$hS5V\l<rsG\)YQ-p*5Q]7=7-"=J$0VA/^b6#XcO'(I!!k@c!*9Kb!P,iCg].=o!-&%%!"T&05QnhenVdGJ^Ar6S<=,TJ!!0$o!-&<t$G[")$GZX!!&Y+6$0V`;$GZX!!!%6D!-'1+!g<H]$+KtT!K[Ye$Fi(1!'iR-$igX5W!]0t!!"k`!-'%7$%N>D$((]M!&XhfBF0b#na$5U2umq!#W!41!ODV'kj/:hs!'c0E?bGjEH;*[i!P8?O8q-B2$s$bpBm8f!!k@`E<4UKa9g2nfDmc52$A^A$.o4XhuEeL1BFB[$0V\g!'gUhIgOI%kI^d;huI`t1I@-'hZ;pH!!kA%!-&M/#2ffLL]@E45QGI(!'gY4E<;:'r!IrS!KR;:g8k8S^]8?T1BRR[!P^l*]DqpsoDikC2=CS$!"&-]!-(iRa8tbJ#/;Ah!Vi_r>LWXmV]uMhke$mW!!%!>!JL^8KE)+J!-&&*6h^rJ!"%QaE<;!($+Ks8^]4D,1BYr0$-3FG!'gUh!enPm&AJ3bN)^22MuWnM^]8@(2$Cu-p^5(Bci>p0QO9AmfEpaB$OWg>^]4_G!$HauE<3f'QO;(>cj2E/0+-&5#2]cdcm9%GY6rV`ciL-J>H@f3$'5.,!&XtjBF0Ip!WPCb_uKd&!-&$s!g08Y#2]E#J0bPQY6odeJ,uYOrsF8`!lu8\E=[p,c\qi(n,RG/2$D84mg8ah$)fWj"h+hhn,N_M!!$(,E<2-mTF0<OhuGV@1BP#mi!SBJ$E,Tb#L<b@li7;I!-&$r#07,7$.o58!K[WW$@jGK!'h%/(5E6Q+92C,p^-F05R`tc#NPjb$-3*d#VuVX5R!K>[u::e!!%!>!-*"k!K-qSe,TgE!-&&55R5%h3rAsXS,`P/VuUfS5QTIC[gB8=$(s'Y#4Dl&!!:4[E<2j4%fcS0U%A<bYQ/YDO(5O'j8]/\!-&&>IgO0rT*`:U!!#7eE<2j,KF350!!/-VE>$\"V[:]M$(s'T#,_dS!!:4[E<5%Z$*XC0$*YP%Qnnf!Y6hE>!lu8\E=@d+cjAn9n,P<N1D-Mk\-_p9kQ!IH!"8i6$0V]2g&M+1!!%!SE<3r+#Oh]nmm$kS!!#7dE<54o5So"P!%@:\E<:lRJ1-'N-MJ_lEAHk\Y6jCm$.(IT1KOnPkR$_a$0X#KEG!Dp5UXJM!$ert!-'?m#."W?!!!%\!-&>+R:(\5!'RLdE<4ec[%%*r!!%!>!JLa!T0NFn!!#7d!-'BV#1*\?$.o58!K[WW$1J&kp],O=5Xi-gcO,1&!!k@c+Fa^]#1*\?KE)!0!-&&,"OIDC#P\9V!&Y#F6.ZBmn,N_M!!$(*!-*ML"g87%n,gZL2$oo^[gDg0!!k@^E<2KgB"S*D$.&Zl!&Y(5#-S?c$.oM>W%SJ0%/^)3$*XDL!&Xu%"GdAo\,ZLd!!/Yt!NugFa9e4i5Q\+q$*XC0irC3OU&]0C!<V]oj8]ME!-&$mEIXJYkR*COQiJuG2%#-Hh[6"V!!#8/E<3ticO.Gf$E,`_!RprH$*XDL!'gY4"RcZ,$,?O+!'g[r+TMhQmfD7/UfBZ7X8i<S5QGde!'h7MEI,7t5X`Wm!%P?U!-&aj"S`5;!!DEd!*9N+"SW8%$Esdl!'gVK!KXSf#gWKjYKU!3Cto!k0'!"Pa?gi<Vka;!!!%!>a8c_N2$V,.\-^L^!!"k_!-&g<"4%:X!!:4[E<1s@i!J<A$)fK`#L<_?ci=>-!$HatE<2MucO,1&!!k@c+Fa^]"K)RaPQ1\K!-&%2SdF<T$0V?i!'gUhIgOI%_3=pBTE&s41BdFT".qgali7#N!-&&$"SW7jQiICJ!J"Sc!P&%-$/bf'!LX/`qu@Ma!-&%M5QS9o!#rZtE<3oB]A,XOmfAgW&)7-d.>InCXAoR_\a0;q!!%!>!-'ci<Brjj!!19-E<5p;cO'@H!!k@c+Fa^U#JUS\KE)!;!!%"2!*9Kj"SW5d$/c(F!'g^k!W&kt!!!"=5RDsM!'g^s!P/+.$.&Zl!&Xo+#-S?c$.oM>W%SJ0Y6j+n!!k@b!*9KR!LM"1$+KtTNrceuqu?]te,XJb7+VI7quAt_oDil"T-HTocccAVT)`j3<=7(X!!1m!!-)fH!"T&0#07+T$+Ksm!&Xn8E=ML>J-hSCTE$hU2$^o'$((\mpHS^l!!#7g!-'*l;@8Kcli7'<T)`k8<=-GGj8^:>fDonu!J]YA#_rGKE=0>YrnIJRhZ.WsS5hfWU]:G9!-&%F!j;p7YR-sY)@-9K$*XKP!'gb'!O&!nS,`P/!-&%N"OIJ-$/be@!&Y&/#1j1FS,`gN!!%!B!*9Eh"OID;#Oh^N!&Xnp7.1BUkPtTJ!!$(*E<:[G%fcS0Y6hE5\,\bs5UcX=mg6c0YQ-okRNVY;cj/bTn,P<K2$Bi_f*D'N!!k@o!-&%&#Oi"\#abTL#W"mC<sXT^&b5o%$*XDLNram'q>^Kr!!%!PE<32s!L`!K,**s6EC#6X5S;`N!%`mME<2_s$.o4X$.o5Z!&Y#.4O4>l$.o5CVuV&B2$qnA+H$4"$*XDLG,uhe$/f@$!&"!jE<5HkpBlEN!lu8]E=1J$`sJsM$(s'U!QYT:$fD&]%Y+fJQib?'OAe@SW!T[7$`H2o&)[nYQjrgF=:DD8n,\nq$fHID&"!^6L^1^3AHBj^$*XYr!&Xu%"GdAooDekK!-&%B<BphF!!/;5E<2?k5U!T:!#5$)!-'4T!I#3QZiCER!!%!H!-&SAhuVEI7)pMYE?2UjZ&CpJhZ9,G#f6QH$*XDLa;P9Wcj?oX\,\Aj1BX6UX8iR"nc3ZJ!Bo$L("rXQ#e0kS#VuVX"SW2;#fm9-#VuVX5X^r(iIh12!!%!>!-''UEFZ?U56QcB"Gd=>fIm?j-J(Kbqu?^^cN%r^<=,T4!!3,L!-'*\"n)eS(4lfJLjKJZ\=<O+!!%!>!*9KZE?hdi$.&YPqu?_1!-&&..@1?kPQ1\KfDoo22$nd>cjAV1kQ!IG1BdFY"IfAs$*XDL!&Xu%"GdAo\,ZLd!!/YtE>+Q:P+2LPVZ:];<=.jrS,`YCQiM,;1BdFXcj69MVuS[X2$*IXk6S9l!!k@^!*9H!"OIFI#cI_\!&Xh>!f%&cTE#6RTE&%!1BdFX#)>GLoDekV!-&%M"SW5L$.oM>#VuVX#JUT'S,`OS!-&%5<Brt(qu@E.!-&%p$%N><$'5-E!&Xl*BF0IpJ-h#3O8q-E2$;23#4_`o!!!"=^H_c0!!#7gE<4qOcO-$>!!k@c+Fa`KE?sTF#`&H\h`q0C!!#7f!-'!3"IBG1a9eLq5Qf==$*XC0$)etr!'g^k!T!AJ$/bf'!'ijE"J6"a$.o5C&tC*FE<r$6QO2:EfEa8<?O<qCoDf2r!-&&.!j;rm$BP:g's@t+hu^t<5QRbh-%l6u);bF6oMl4=dG+_6TE&s41Bb/fJ,u;K5^4p_!'g\e!TT+=J&D>,T-FZp*TI,)VuQg;!!$(,!-&XiIgOI%#D)pu'ZU2n8$l8]E?g&85TlBn!M.//E>e?JO?'*:"ns5KEH0b6%fcS0pBfIPi!;+A5Qd>Z^l/6n!!%!>e5?VBe,TO+NrX/\<=."\!!/A'!-&p0EAss!^Bq+E$(s'Y#/:JKYQDla2$VD6L^CQk!!"kZ!M0V-+H-:##d=;K!&Xo+2+S"_?O4FIYQ+qb5QFjk!'gS:E?g\Jk6^&H!!#7dE<42"S-e*R!!/.)EF@i-LI(h<$,?QIE=DF=5)]IA!!!"=$((]'!&Xu%$'5IdTE"sL!!/Yt$%N>\$*XCe#Vu_3IgMJBcj?'^!!"k\E<3)8#3Z$e!Jpi2Ka.#H!!0>*!JLaQbQ%^lJ,jQu2$oo_[gIokL^5d<0+*LBqu@&uYQ/ZWO"0,qbQ%VD!-&&0<=.T-dJsT2bQ)W,,71;<_uKh)!-&%u"SW&G"P<u9#VuVX"SW&Wj8]HAciA&E2$V,.L^D]6!!"kZ!M0VMPah^R!!%!>!-&25BF9Oqn-X[G#-^K'<W^#Q"cs2gn5otkfF>n)"iu,s(Cu%@]Dr)eaoHDla!3hh,HLkS)V4t/kEJt3/!9l5"ePd7jAcN-9_8;i!!!"=$.o4g#VuVX#2]a&qu?^^!-&%V$G["1U]:BP`rL)`<=/.F!!2i<!-'*m$2=_^p^-^AWWK@1p^-]r)?ZlDS,`W3kQ#TZ1BdFY^BsB8p]*P[5RP74cO,1&!!#7d!-)bl!m_4@$D7Aa!'hNj#KI1M$CCfYOSg7%cN;,f!QYKJ!J^l7ciM2m1BN=4ciMK!!*ClTE<3-$kQ]oE$0WZA!j;po$0VDi"TJelkQ8gD2$oo^[gDO(n-CfO0+%+SMuX1:UB#:.LEf&',5_En$0VA/!&Xf8"IKMbn,NGG!!/Yt.A$qA$0V@ScN"@ROU:4Qn-S:Z2$VD6QjNNfJ,hG42$rIRoV;He\,^LL2$A^A$+Ks8^]4D,1BN=<KE)=OTE&s_1BdFWpBRW&!!k@`!KIDh:n.Lc$D7B=!&XqA#_38\$D7AV!"]VW!-(Qj$1J8R--lUR(:OX$$A\[I!'gh1n/NPNpBgU$J,hhu1C)55$0V?pM?"cK\,^Lm5R5%2^^?_7rrJi$^^%ma^]BQ)YR8/Q$.pm<E@TZB!J.TXhuQ#s=d/mm$0VA/KPUtQWk8=:!!%!>!!!N0!-'-W#Cm2l#+,Fe%#>7@p^>/%#[V`\!k/6(&*O%E&$QIm!oQTdkZA+p^^'?6#)I^:%YtCPfE?^@AHop[$@iWEpb)u)J-Om;$@jE0!j;r]$@i/WE>#SX#D)pU"K2<?#VuOSK`nU[O92B^U^l;i\-;X.2\"[J$buh"#[S#1"SWDY%`e[$$]km\Qik\P=:3[e"7QT+!.G6q$HNFekQ\O5AHeG/pB88k!!k@`!KI<("Kt&jg].=>!!%"UE<4(lU^Eap!KR8\[F>0V]DupP,<u:RoDg##Z2elK!=#/%P5kp1ciA&51HVcFciVN!#KT+7"31Yn&YB=ba?KpV^B`*j!!kAK!-)>X$BPS(0E2'7.'EuN$BP6QJ,fuX2%#EP/#rXM"G-Vna8lmf"c<9d#4qn8.ISKHE=0&Q!LfMY5QM^_EG1"*Ok]p:a8g2\2$C,i=TAF%_uL+b!-&%#"6^'T$1IpP!&Y)8(Uj_G$0V@S!!!E-N)BuGRfEKQciA%g1BjreL]ZcG^]C59%`hHI#KQqF*s^/+&-o-f#)E;8%_r[K\-1_M=:"C#$0VZAfR=4$=:;&9cjoge1Ba$LT*O!Scj2EB?O+XW_Z0qo!!%!?p](g)5QTICIEVZk-Dpi`Uf@`ZOoPO6KE,us,<u:^RfFu=YQ/Ye2$D83a9]9U^]64s5RrPT,GG/<$,?O\TJHV@Y6i8V!!#7c+Fa^%!RcW$"1S>N#W"`l"SW#6"3:a(#VuVX!O1&RQ)jt*,71:LMuX(^!-&&+,Ng2T!"$^IE<5+dk6^&H;4ItU!-(%""SW7jQiICJ5T!o:!'gRg!Q9Wk$GZX]!&Y(U!ga88$HNK/QnJff8t5kgQTtOj!!#8PL]DEg5R5UA8-t@XQiI+D=TO3_BF0b#*m4N`$.o5t!KSJZ"3LTD9&otlcpB)J'!hQE/'e38"lrZK!JS/d$@i+r#Vu_3IgP<=/D:(H$*XDLQnnijLC(0k!lu8b!NW:%$GZX]^^)_t0+,2r#2]ct\0VKlZ`F-6fDoml#W!8'#N,pH$0V@H!'gV3!m_2B$2=Kc!'gV3!m_4(oDekVVuUgI2$V,.\-]A>\,\Ai1C'6Q\-]YN!LPMH#L<^lVuR)Z!$HatE<2--W!T[.\,\Aj2$K'JpBeV8^^)_"0+#E#$+L/K^]8TZ1C)545D0"B$&AS$!&Y(5"i(G+L]@E45QGI(!'g[rEFe\A!SF1J5QO9nE=[[%5U>n#!"%g5!-'fhE>7a>5S(1$!#k#FE<1j]J1-T]!m`(uE>Zgu5QR2O!PI2fE@9K@Y6hE5$(s'T"kO'bVuk$Y5R%/o):AKb$*XDL!&Xu-!k/KG^^6Yi2$A^A$,?N@a8c745Q\+q0&cj2X8i6?!-&%M"0VjS"OIE1\1[up5X.L7A:sp_$Fg(U!&Y+F#L<amVuR)ZW$$Qs2$VD78ur!mJ,fRhaT7)##Nn>Q_Z0[%VuUf?$6>06M?$K6!!%!G!,)[h5R-+2Q`L/e^]8?T1I@-/$-3FG!'gY4IgN=Z,bb8](9.@S5QMG"!JJAkci=&cJH:H-!Ui8TbQ%W.a8g3]2$D82i!7U/fDmc51ITOo#KQlN#KQmH&2OfO"OID#PQ1\@rr@$c]N%3(MuWmPL]DEaLbjMfTsOe+O8s8$2$nd>W!Sgk!!"kY!,)\#$%N>D$((]M!&XhnBF0b#`e4<lYQ/YD1Ba$N$*X`'a;P,hcj?oX\,\Aj2$A^A$+Ks8^]4D,1Ba$N$-3F?!'gUhIgN=Z:C46J$+Kt#!'h<d"P3sq$*XCp#D+*!#1*\?$1IpP!&Xkg$.oRZ$1IpP!!%6D!-&IR!"T&0#07+T$+Ksm!&Xn8EDrq=cj/b7n,P<K2$(Jt^BaN6!!k@`!-'6a!N67m!LNn`E!VPE#*9)BTJ6qtYRL:2"HZ^d$ciO6YR'HA(C[eW!gj1J#\=F35R6I;:qQc.$1Iq7!&XlB$0V]j$@i+6#VuLj%N#NABUf&>Y<W)-!!#8!!-&4d)o!T8j8_FG!-&%<!M9S+O$Et,!!#7c!-&4T&dk!+g&Nk5VuUfp2$qV9;oAY9DYsKShuQ'/T_&3j`rL)[OU9YF!"%9YE<4MScj0%?p]*/S2$UPqLBrD1!!k@cE<2WcJ-i.S"b8BD"kX-3!iQ)V!MTmV$&BIkW*fpfT*^;TL]O=i"nM^#$0VA/a;P**V"=Wg!!%!>E<2os#ESoc!T='5E>4$*Y6q3.Vu`n"mg?!#!lu8_EB25C5V)R/!N":GE=Ub(T?I98!!%!>!*9K*6jfSP".07rYZ:mfTEh+j#gcZ\#5AGM+9[4DYSRSt&X*1t&bl?Gi$'&[p`JDr+,G4`!"T&0;@27]]Drq`a8g3b2$V,.T*`jEfEa8R!&Yl*$+L<"$.o58huJ!%1C)54$-3)PS,a[]!-&$u$%N><$'5-E!&Xf8BF0Ip#Nn>P]Dqps!-&%-Ka$*/Qp;eq$E-?""HNl9Qj/pY=:V8?"lKQ_"Rpk2(D#/+UAt\C!!%![!*9N;!k/NH$Fg?tO=psN%/U#3$bua^Qt7>#i""raTE1Go!O7S"$ND>9E?M%W2kg9Ph`q0]!!#7b!-'*l5QRUd!!pmq!-']]!J_!.O9qR9U^tNSYQga$9aB#M!oO.$J5ZQZJ-jR,#,"*b#l"ptJ-":W=9u,<YRh><$^cAD%Hn20a:>EjAIOY0U]:daU&]16!CNJ6?L.YW#Oh_5!&Xo+"Ln^3#_2n4#VuRd<sS3p+1hLQ$1Iq7p],O=5WldfcO,1&!!k@cE<2*ta9fofci>p-2$:>p\-^dfci>p0!-eJM'<__p$/beK!'g\-!Q*=d$bl[]nl6"S$1\'6#N#N$D!Y.eEFo%JPR=o#!!/-ZE<j\f^Bq[U$(s'Y#N,p0kR%#P<W]H/"NUW%n5p*lJ.K-j\0-5((C[MQYQ+c]!$Hat!-(-F$BPUVi!P8nU]cJTTE<aHW<&(gTF-b]-j$=N#LEh1cnl)kYQitq!gkSF%#=r:&'t?T%"JP\TED\@=:*mi"4.MH\:+^^W!(0N"dg)6!ltk]O9(GSWWK@2O:%'M)D[?\KE)(p!!%!r5QD;p!'gXQEAlPO=L8&.&AJ3bUf@`B!eLCrW/L^r,739/RK*ATg]2=Q,7:YAli7U+!-&%g*RGmYQk[n7"pKek$*YKG!&Xu%"GdAo\,ZLd!!/Yt!j;pGa9e4i5Q\+q$*XC0KE*-E!!%!>!M0VUY6jCm!!#7c+Fa^EEH/nsL\(QH!!%!>!M0VUY6jCm!!#7c+Fa^E!M,/L2kL(iXAoSZ*om;&$BP7-!KS7Q)l!B5#JpI\5QM.G!PJ=1bQ%W_YQ/ZX1Btl+$*X`'a;P-#NsW#l\,\c!!'h>,#)<N#$*XCp/u'Qi%A+!K%-R[V!MfpM$IB(JTJm(b^^f!%$E.8?#)<_>%"JA/#P\JTYRT5%=:"[&$A]1BaF4<^cjco`OAH_qAI4/'$IB(R\/GFp`sU0#$E,`^ECGfd$*XC0\,ZQ!1BtT#rs?IH\-Oko!-eJM!RJ[a$EsMM#VuVX#)EVr\.&.#<X.^n"3:f4i)g#icj$]T%G6+2#hTZl!",Y@E<2lRV[:uUhuH"D1BYAua9gc1$+MVp"OIJ5$0V@H!&Y)(E?<g6Ns^[Cp]*Q#PT^#5h[6k+!!#8;$CDe]#N,r^$E*q^!'gV3!Q!Ok$Fg(Uhba`B\-g"oa8e(#2%#EPf":t_YQ/YD1BYr0W!T[6"5#75E?aHD+o20="5j0!#W"2r5Qq*P,cgtG$2=L?n1P+;cO'@Q!!k@c!*9KjE<O,YpB7DpW!G0\0*IXFY<W3B!!#7d!-&O<!"T&0Qsp$qTF$tl!!"k]!-)5=$/c5^!$@OP!-''[$(qU'$*XCe!&XeE#NlE'lMq2H!!%!f!-&Xa!jE$1$EsLf!&Y)X$D7a9$0VDV$igX5"1nO5!!!"=WrN,1!!%!s!-)$*!Kj_hJ_U6F!@R=:S,`oC!-&%b4SK/<$&AVYBF01h#3S5OPQ1\Kk5]KH<=-GA!!/Y/E<3tY7]ZRi$'5.,!&Y(5!ItKDO8o8<!!$[=!-&O.R:6"Y!%Z@r!-*>7#1*^E$D7AV#W!j+#.P#=$EsLf!&Y(=GQ8)LcO-lV!!k@c+Fa`c!O&:!$,?O\QnnijY6i8V!!#7c+Fa^%#HnH<$+Kt#!'gY<#*0)+$*XCp4b=gW1HG2K02QTn#+%Rde,TJ6VuUg`2$D83TEqb%\,\Ag1BP;sT$.0?!!%!>TE#K&2$oo_[gK&6W!G0\0++WbiW'=QO8s851BrUAU]:^W!-&%9!NZ+u$E*rE!&XiQX9t=3"m5jdX&TJA%-%=IZePP#,71RTe,V&7!-&%e-,20n!"$^I!-'!Q"GdB"^]4?l!!/Yt"4%:pYQ+Yg!$Hat!-(`W!l,)G#e0jl#W"Bb<sY`)pB[\t!!k@`!-(-4"OIF1#`o$D!&Xo3+eK%-L]@]:!!$(+!-'XX;@1tU!!.c6!-&4=$%N>L$(q8U!&Y%TBF1%+cj?'>!!"kZ!-(-6$.oRZ$1IpPp],O=#W"sW#L<a-kPtlE!$Hat!-(]fE=9&PfF?1-p]6!R"gAOC+9Tt-\6&s^^]ol2%*3l&"gA<sQiump2$qnA$(q7u!oX06E@T*2&GJEiK)bm:fDonR5R++ma9gc)kQ!IE1C'6QkR$GY$,A2##F>bd$1J3V^b6#`cO'@Q!!k@c!-&+h$)h.R!$\$[!-'F0"ciuJ$1Ip[!&Y(U!ga5g$2=c^kV!8;<sjHa$@iC<pb)sK(m4k*"g@uH#W!Wr"P<m^"gE5)#Vu\RE=f,Ma?8Vc1;m0!EA<+HLC'mZYQ-oi1BP#l$*X`/a;RC+*Ld$1(W-5m5QN[=EC,9X$((\m])Vh4YQ/Z+1BW[E$*X`/a;P2:'oW+o$)diD!K[W7$.(W?!!%6DoMQ"B2l$FMQiI,+!!/Pr.\@'@VuR)Z@0)&hEINiHTF%h&\,\Ak1Ge2#$,?NH!!!%hE<33&cjH-?!!"k_!JUrS(rH]Z!L!kX\-]YFVZDkcL^D-h"7S\[!j;jU5R>G3#ZqOt#D`f(TF?@"(BVYa$.&pu!'hT\%KHgF:]LJ<$(qU/!&Y(eEC\dacO$fU!!k@c+Fa]bJ78KY*Q.pa$-3*d!'gY4IgN=Zh[-5(!!#7fE<3#.YRuKf*p4aTE@Sg*5Xa3(!'n_-!-'0W!Ns'8Juerl!>WWU_>jqa!!%!]+Fa^]/B8(Tg&M+<J,jR?2$UPtfF!E7J,hG5!-eJNEB9Qhi!Rg2fDmc52%%,+O:'nG!!"k`!*9NSE>nEKi"E'j&B?"%EEUKc#KQlFs$-Qc!!#7dE<3>'f,V@%$Fg+"E>ZOma9J7:1?2@@EBUr7$.&YP!.CY6!-&7m!"T&01G9'=$*X`/a;PecV[9R/\,\bu5QfUE8q[0E2Tl)?5QNagEC@YD"d/ic$&AS$!&Y(5!gj:UL]@E45QGI(!'gSbEB<prTED\(J,uGQkQ.=\"/%R\?4VQ'h[T&\fE$L)a8q)*%EK@o#/CYOi!u\fIL=.!#-\?ZW##i/L^)30%B*h?!JgcLf0Bm#!!#82E<3\)!P+^#V]uM`1%G;L\'+hl!A"0N"M=_"$*XDL!&Xu%"GdAo\,ZLd!!/YtE?+$>pBU0f5R9.K!'gY$!JQI4!O)QD!'gV3"kNdbg].U9!-&%B#LEe@$1IpP#W"K]GQ8'650O!,$)diD!'gU@EGU:.cj?oV\,\Aj1Bb/n$,?k?!&Xn8E@RaaPR6gZ!!/,uE=]Y]cO,1&!!k@c+Fa^]E@ffDX9nY%!!/.*E@KTAO:%W\!!"kY$D:N%EBU<%.>%U#1%,*^?-H;6E?31%7/&qH_Z0[%p],:\5R,O@f*[$.L]B[D!'hV5+TMiDJ,u=U5R5mJLC/h;O8qO*5R%/p!"+5V!J.$i's@Y:h`qH'!!#7d!-(BL$+L;?+4gOT%Nl(f\7+/(!!/8i<BpWSb5cpcVZ:]W<=.S"!!0C$E<2E-#5eH$$@i+r!&Xn`J6;jPUZ;C^kQ#T'1BdFTpB9skp]rYY1BdFTpB?'QL^5d>1BdFUpB?Wa5R9.K!'g_f!N2Ff$*XDLTJHZLY6hE>!lu8b#1!USWW3#a\,^LhV]2iF^^\'[H5PQN#OiFp!&Xo+"1SU2#_2n4#W!n/<sS3p"Qr#MoDekV!-&%))V6F=S,beT!!%!C!-&1;$1Kp5!",VK!-&jO!q6HI#N,S>#VuV8<sR(P=O[<N"g@uH#W!%d"R$#n"gD)^#VuUu"RlT!nc2cFQiM+,2$nd>cj??FVuS[[1BdFY$((\uKE)!R!-&%2$%N><$'5-E!&XemBF0Ip5VGA&)pA9^$2=L?!'i-6!MBYL#.O]0"IKOHn.*Mu?4"+LcOT^U\,h*bfE\nj$,@Aa"Rlobi!&mXIL1N4$fDPoYSRCthuq+1%>\R"IgP<=cjAnY!!"k\!-'pG"OID;#Oh^N!&Xe='!DQ8kPtlE5QFjj!'ir=E@U#LpBe>0^^)_!5R"V':@%r\$)diD!&Y(U"h4lC$+Ksm#VuMME?iX,5XsH-!"6Od!-'osR;M"M!#j_q!-(?d!l,)g#hT,7!&Xh>#f$`(#hT,7!!%6D!-&Y4$GZl'^^@k'WWK@2^^@jX)?Se'X8i=C!!%"*!-&R/U^Xa]O:?^@2Zg2c!QY;O#[RW&"Qp,R$EsP]!LO:gW!)<$=9n%!&*O.PLjf_fYQWko$HO"d"3:n,O:93A0*?_,[m0u(!!#7cE<2*L%>"Q[$*XDLTJH]-k6\@!!lu8]#07+T$+Ksm!&Xn8!OBoLa9hoe-0HKZE<X8\cjA&!fDmc51BE7;$/c,_!&Xn8E?9`4Y6i8Ma9XR&0+#]+$.'!_#W!4iEGW8fY6i8M\,\cU\fh%[p^+H"Nrb=KrsFQ@p]*Pe!"8i6$2=hJMZ<`7ciA&@a;SCm0t[Jf#`&J#!&Xo+"4.=8#abTL!'h3Y<sXT^[+#'U_Z4ZW,73!9j8^CeciA'%2$oo_QO;@FfEa870+->=$K)8i!'g\-<sm:S0[p(&)7olg^]=K!-c,ii"h4PP!K[W7$ICSq!Mg3e$/bm#J2\!pYRdZ5^^+6OJ-WOnJ-h#4(^,p$\.#<4$BS?u!iQ:<YR7mh(BU6;"6^!2^h!hV!"%!QP5kRk!!%!g5QD;p!'gUXEBf$T%fcS0.>e**#`&J#!&Xo+"+UZ=#abTL#VuVHEC[&0cjA&!fDmc31Et]_fEp19$)fK`,2W^baoD]'YQ/Yo5W>SJ!",A!V`gh!<=.S,RK+jr!!%!F!-)GC!K>M.$.&ZlTJHY1pBf1Q!lu8kEC/.Tmg7nPkQ!jP1BP#lkR$GY$.(=3E<Y\/%fcS0pBm8fi!;+A5S3YrU&4ljM?%Vs!@s4"UAtUV!!%!s!-(6O"SW"K",I4=#VuVX!'h&[!JuI0$)diD!LXF\li7gQ!!%!qoLK=Nb5_R#VZ:]TjAeGKgAh85VuUfOU^uAecj\P-2\"[O%A3a;QsKrhpBd2n\,h*`n.1le%tGK#$E+05p]HU[ILheN$Fg=kkSFGjkRZ#L%]EqA"IBGA!!:4[!-'[0!m_4X$Fg($!'gV3QlILS"RH*q$((^4!&Xo+#P\Uu$)dh]!'hLL<sb5o+Gp.!n,NH.5QFjj!!#8#E<2KO5Ul.%!N*M0E=nrGLC1Nk$E,`]!LCY(5\C(:!M$5k!L2(6$.&ZlTJH_c[gCCf!lu8_#1*\'$.o58TJH_cL^DuG!!"kZ!-'=F#07+T$+Ksm!&Xn8SdDn,$,?NAQnnr%.?jf=$*XDL!&Xu-1N*T0$,?k7!&Xn8SdE14]Dqp4!-&%4#knMHj8_FGciA&s2$VD6`sLAu$(*LQ"GdBBhuEa7!!/Yt!j;poci=&2!$Hat!-(Tq"SW5,$+L6s#VuVX"SW5<pHT!?!!#7c!-*"S#1j+D#NuFLLbB"["kQ!Aj8]0F\,^Li2$oo_[gKnN^^)^t0+,K%$HNR1#Vu_3EB1r;J-hSCTE$hU2$&L>$((\mq>^M/5QGd\!'g[ZEFG(3i#:bY52oQKE@R1Qf*UX@$0X0%$0VTNkR$H!WWK@1!"%ii!-'^aE=q425X2g[!$@OP!-'d#,<ua=quB*f!!%"8!JLcOpHSc,!!#8PE<2KgW"HcE9u9m:E?ip4K*mtG!!/,uE<b_/i!Q+WVuS[[5Q]7=cO-lV\,\bq5Q]7=cO.Gf!!#7c!-)f0EF6oia9\RA"4nb(ED`e;J-h#3O8q-E2$37R$&AQ]T0NBi!!#7n!-'dBE<hC%EB=.#W!RtSL]B:7!&[:RKaEh@L]N&-!-eJMBF01h!n.,L$.o5t!&Y(5$*X`okPtT?!!/Pq<sdLZ;3V%\$.&ZlQnncPIgOI.ciV9,2$V,.L^D]6!!"kZ!M0VMXIK7j!!%!>!-*.W#1!VN$@i+A!'ge0!fm\E$BPNL#VuOc1N*Vf$D7]]Lbf9kQjTJm$CG3.!lkY@!""H;!-&P7)W-"6MuZ*DJ,jR2Oos&GkRP*'0+$hKhuF)9huIEs5Qq)ncO&e8!!#8L!-&,5!fmYlVuk$Y5Q^rl&tAq%SWj+oP6pFR$BP5gLbf+9!J1:X$*XDL!'gY$#LEde$,?Nu#W!'jGQ8&[\-])6!!"k_!-(L+$D7^P$.o58!&Y+^"cs(a]Dqph!!%!r!-&)2<seX%5iVhE]DqqO!-&%&EB*7a4h:Un#`&J#!&Xo+!k8Mt#abTL#Vu^H<sXT^#.HhtKE)!;!!%!D!*9K25QeJ\5Crk8B9WC9[j)69NKaDFlMto*!=.L63m7Rh$2=L?#VuVX5S"1Z%uL>e#2]E#kTpQ!Y6jD!kQ.[bY6jD!!lu8^EI>D!-OmB^!"%QaE<1XW`sCT'!!#7h!*9HQ5SVg8RBuqoa8g2\2$VD6LC)<-fEa8h2$:>p266cX$.&ZlTJHVh^Br6n!lu8\EHpOE5RORm!&(f+!-&j51KOnXn-Sjq$1KSS"NLiDdJs84!!%"-!-)i)#)<NS$/beK6B!&f2U;HG!ltX'(bYs+Rf^Y2j8]/\!!%!Y!-'Ko#N$qu!"$FA!-'s`*InfR&$Q)+!riSBa9eLq5Q\+q$*XC0$*YP%TJHem7gZC+!!:4[E<2^(cjBIIJ,hG01BPT(J-pf4$+MVq!lkY(p](RU!!$(,!-'j^$(qX($EsLf#VuOk$EslA\-el^1C)556J;DF4b<ZRY9O@pEg-P/g].=ohuIaD1DA(@fEpIA$+MVp#3Q<.U&Y0YYQ/YQ2$VD6L^CQk!!"kZ!M0V-[gBhM$(s'X"4%:pYQ+Yg!$HatE<2!ak6]K8cj2E00+#,p$-3Fo!&Xu-#.Oud$.o58!&Y(mE<WoR$/d02!%ci(!-)uE$E+<1YR6IF#W#Nh$E+<9YR7<^1C)55$D7A)oDekm!-&%$"SW7b$CD)T!'gYT*p3m'$E*qi!'g_V+TMk:$.'%VTJHe-NsX/>!lu8aE=0>Y!LrEU!Tt[m!JI6K#IjbR#VuVX"SW/:O$Et,!!#7eE<2)a%fcS05X.L6BuBuO$E*rE#VuOk$E+<1h[6#0,mpRTP5krge,XJO!?7Y0+N+7FMZ<`sp],:u0+%+S#2]aVn0JD1Y6j\)n,]NjY6j\)!lu8a!L*-U$1Iq7!LYp;qu@&DhuIao5WSQFB']KtOoPK%^]8?U1Btl+$-3FG!'gUhIgN=ZV[9:E!!#7b!-'$Z$FgG)RfEFGL]DE(2$qV:!"+5V$A\\,#VuY1EGE,d,)ZF$$IAcmcj2F/0+,c-$IB.$#Vu_3<sl_C-bKEZ]DqqO!-&%&#0.&.$0V@S!&Xu-4PpJ7$.o5C!K[W__uKo6fDon#2$oo_Y6s1f$Eu<5#L<b@fDl15!!$(-!-('3<sb5o#M23@]DqpsfDomm1C9*Ki!J<IkQ!IF5Q]7<^BsB0p]*QG5Q]7<cO,1&!!#8O!-(Vi,=#GFg].VhRK.=h,73:%_uL_-VuUg\5QgH][gB8=$(s'X!M9\&!!:4[!-&\E"SW5D$.&r6#VuVX"j[M-U&Y0Y5QGe$R/s#*!&!^@E<2/ccWd1F!'gQ8!-(Np"OIF1#`o$D!&Xe-"LeZ(L]@]:L]CK^1BdFX(t&BiDi=[9k^*A].?"6./,'$`?M%5_E?im3W'g:Z/"0HEEA#Z>hZ])A!!k@^E<1]nk6^&H!!#7c!-)k/,<uUJZiE=WVuUg<5R+t0*NB)>$.&Zl!&Y(5!iH@W$.oM>W%SJ0$.&YYirB'mciA&:?O+XW#LE_.#VuUU24"R##LE`4fO"m)`s9rr!!k@r!-'![1KOnXn-Sjq$1KSS#L<_OkPtlE!!$(,!-&2."4mkC$1Ip[!'hFR!lkWB$0V@S'C$_@$CD1)$Fg'n!&Y+F#L<amVuR)Z!$Hau!-*/"5DO4%!".'R!-&\3$BPSH--lUR+/]I=$E*qi!'ir5EBp<"J-h;;QiJuM!&[:RBF0b#=kiuW"5j0!#VuVX"SW#^n,N_M!!/)^"SW#nY<W@L!!#7dE<1mnQO2jUkQisG0+$hK$1J8R!!kA^E<2TbcjB1Ap]*/S1I[W:p^-^$$)fK`EGg^8O9p^CL]O:Qp^4eF%a[-:#`&h\[h&gO\,h*]J-2_N#J_/W"o&+cfEoW$IKGT9%@@@pO;A5ecifF="3>$Z$G["aa9n:f#W#Nh$G["i!"-Lp!-'1Z(>fG>nc32-k5]KU<=.ReZN)D<!!%">!-&d+$ChF,!!!%\!-&4=Vu`6t#+m+HEB]9\!"&E#L]@IQ2$\X=p^3)_!!"k_!-)')#1*\'$.o58!&Xqi#F>bTaoD]'!!%"+!M0V5Y6i8M!!#7c+Fa^%E=Ch,G8-8AgAjJ>\,^LXO9s8;i%p]#1H^F!!"%!X$)dh4!&Y)0E@6tN5XjQ1!#5?2!-(f@#`&f>huEa7kQ-DEfH';b!!/8i<Vm*D!!!%\!-'ld!K-qk#bVHZ!&Xo+2/ii"cNp`T!!kA5!*9H!5V0r@=Gm.ZL]@Ep!!$(-E<2DbpBdbuYR!#f5QT1;cO%)]^]6V[5QeJ%!"#k0a!L'qOU9YF!"%9Y!-),I-MK`X!"#S)!-(>p$%N?/$.o58#W![^$.oR:!"#SW!,)\c!JR<L)#F;Qmir1D%e9T%<Up-0a8n!H0Y7;k$0VA/!'gUhIgOI%*LZsN$*XDL!&Xu%#NuK(O9CA-,Qro+"o&GgfGG+^kR5`A#gcZ`"h4olL^2:U(BUfAd!,f""mBM%SdDn,$,?NATJH\:Y6i8V!!#7c!-(EF!J^ucYR-[Qa;Q]<T*_Ft!!#7d!-''S!j;poci=&2!$Hat!-'uWE@?_FT*iX>6G!R.EE_E'a;:`S!h30rEB;8C#_2mT5QChF!'iQbED?<1mqTK8!'gQ6!-&J=$igWjLC0+C$&CAB$BPUN!"+No!-&)"IgN=ZY6hEU\,\bp5RQZ\Y6huEYQ-olnf[u>!"&F#$@i,$#Vu_3IgP<=/D:(HU]:C7hZ.XV<=-_LPQ35`^]8?u2$A^A$,?N@a8c745Qf==C!6PWX8i6?\,^L_O9s8;i%p]#5X3R$!"%!P$.o4d!&Y(U$.'":$0V@H!'icp<sdLZcO&5(huH"D5Q]gL9UYq]/&D:+6a%_"E>[.)LDcEY$)e(^5.;Gs!"#S/!*9Jo"SW4qs$-iG!!#81!-)>N#L<Y-#LE`4fO"m)f*BY-!!k@^!-)l:1G9'm$0V\g!'gUhIgOI%#f?Wb$IAcm^`!:#"4I5W$(q9<!&Y#.$a9`s$^^sj$BPRmO:C\<?3Qu4f+%K\QiV^AkQ6PK#3Zm*=EkAG%Cck'W."coQiZsa$(r(F!q6]@!",B1!*9JoED;o&pBf1H$(s'X#M0:/!!:4[!-)$0SdDn,$,?NAQnnp?Y6i8V!!#7c+Fa^%E>c+`S-bP_!!/-SEBMAD!K*rY#k'!'E?Kl6rs@T`!!#7b!-(<9$-5&t!&FCN!-&a+#L<a=J,fj2J,iXX1BdFZpBl]^i!;+A5QTIC526,<pHS^u!!#7c!-*,Y$J5Zp355KU0_Yq<$J5>DYQ,(32%%tCQO;@FfEa870+->=ZiCH;!!%"b!-(;h^B&nM!'gPq!-&R>E=Cn.OpS>m!!/,bE>,,J+:6[#$/be@kX5ihYQM*4"L'-X(^lE*fO+cZ%^9%9%tG%T"fP7H:_s6/&%E#2fETu>!-eJM#L<_7a8cK%!$Hat!-&nA#1j0K$((uSi%GCu"Qr#Pb5_N-q>bM=!=#/n])W/Ye,XIjO!?n*,(oq*$BP7-!'ge0$0V_`$D7AV!'ge0+TMk2QiKdSQiL1o2$D84-jcOHj8]0;J,jS%0+%C\#2]a^pa$7AY6jt1p]7ArpBgU$!lu9?EF6lh!"&,pk;TFb<=-_I\c<k;VuUfQR=4-&!%@::!-&^J"Q'Na!'[.b!-'g3<BqJ[_uMBPn,RH:2$D82YQsq'J,hG/1BXN\#Oh^!OoPJ`5QGdh!'gSZEHIEFpB&\AfDn/W1BdFR!oO%a5QChF!!#8k!-(]4SdE14$-3)I!'gY4IgN=Z;pkXg$CCg5#VuOK$CD0fh[/d*,mp"D$CD0f!NH4)$CD0fa;P*:3:d+OZiC)G!-&$i,L8jE!".'R!-'-7".on8$*XCp"103O<smR[;:>LFa8c3[a<5s=1BdFYpBf1PfEa895Q\\,:=B1C$-3*d!'gY4IgN=Z^Bph]!!#7b!-&ak1N*TH$.'!Oa;P2Z<Up+k$0VA/\3pggcjfaX$J6U.&%E%pDunl6TNDAZcjcWN$LiKJ#`o8;^^6YMAIae0$1JAe!'ils$2=hZ"8;hXGQ8'F`sR=s!!#7e+Fa^]E<jYecp*9c7d<t\E<;$ug'Y%a!!/-&EAmFhcj?oV\,\Aj2$A^A$+Ks8!!!%k!-&s1EAlMN5XV.D!&BL5!-)?*$%N?W$@i+6#VuP&$@iJ6!"$.g!-'<:,=#_FbQ'BdhuIa@5R,O@Y6p?k$@joZ$BPJL!"+f6!-&,+"IBG!YR-sY)@,^;$*XKP!&Xu-"GdAo\,ZLd!!/YtEDZK3M@$Ke!!/-JEE]sS*%1de$.oRBi*Qep.`q_t$/bf'!LX@jdJs`sciA%n2$)&-cNVr$ci?<<!-eJI"SW)PhuF$=!!/)`EGi\p*%1de$CD0^!&Y#>!m_4H$E*qi!'iFAEA)qE$0V?h$/cqU!'i>qE@ffDkR"a!!!"k_!-&[1<Brd8OoPjCYQ/Yt2$D83:^FQ2#f$Et#W"L8!JA;j%?CL/'VeYnE>Pn\$A\Z^l2UfcO8s862$nd>QjK,[!!"kY!,)\#EF,[G54egT$.&Zl!KS)o&u#@+",Hqs#VuYAMZ<d>QiiEN1B`a@Qii]]TGT<a1BP;nTEChm!#R?k!-&7l);bbq!(2qW!-&Uh6,uEgquAt_!-&$l<se'j6gOdQ@C-#SO9#^g*L$O2$@i+r!&Xn`J6;jP;lTg)$&AS$^dJL=J,uSO%(IPh#f$`0cjfae=9HVM!lth<OF@W5"K4!bJ.9:1AIcK]$'5OF!&XnpBF0Ip'oDtk1Y2VHqc*sD1RnFukPtU&huHgb!'j$\ED2f$mg5omYQ-oh2$V,.L^CQk!!"kZ!-'-G$K)-4!'$;i!-(<q#1*\'$.o58!&Xn8SdF$L$/bdaQnnrmY6jD!!!#7c!-(oZ$)e!a!-Y_L!-'me1J\8.a9U&t#M<Ag#KR.[^H_cV!!#7f!-)cO$.plK!!fDH!-)D:+fAtS!"%Qa!-'-]#+u:,!!e<Jcm/h:YRA5J%+lC,$&AlNL]X5OIKY0)$,?nh\/,CCL^EPW%.Ig6"GdAo\,ZLd!!/Yt"-3c(a9eLq5Qf==$*XC0PQ2hU!!%"[!Lj2LmfVbRn-CfT1C)5.hui0K"7TY"#L<M9"7QRP#Vu_S"5j:F^]X(52$;b=MZ@,bhuh%$1BGf(ci`23!OscbEGDQT<sm"K$HNK/^b6&1`sTlp!!#7e!-)Ah1IhbU$*X`/a;P,Pmg5ooYQ-ok2$VD6L^CQk!!"kZ!-&8?$@iK!$HN3)!&Y)8GQ8)d2M(o/]DqqOX8m5Z63?Tu2u3M>oDel2!!%!?!JL]-#OaoTo)JbUX8m5OY9Q:5B>ad(])VhNfDonj5R"V'cjAV1kQ!IE2$q&)a9h>9p]*/X2$pc!:Ab(lJcGdj\,^MJ5RdAoV[C3>YQ-p9UEKUEpJ.1c!'gQ;!-'WL"SW5$$*X[k!'gaT0TQOM$,?O+!'h[aED"XZ$CEaP!%>EY!-&%X,<u:Al2WH7^]8@*5SVfV!"#k0L`Q(1!"8i6BF01hpB]CO5R9.M!!#8k!-'Qs#L<amVuR)ZQlpkc2%#-FpBf1H!!k@`!-&_&"GdB"^]4?l!!/Yt!j;pOYQ+Yg!$Hat!-&4,$K,6T!!2g=!-(!A!"T&05Qp785/I:"ci=&cA^aN`E<ahk8rEZL3NiF&41&!QEA$e^TFB<M$D/OMECPle$.o4X!$LnH!-&5.!-([4#,_^a#NuFL!&Xo+"cruY#P\9V#VukO<sRphpBTm^!!k@`!-&MF)W+3[gAjK*TE&tEO%lqfS,`Ni!!%"`!-)\2<sSL#f*D'Ncj2E3#m^53$,?Um!LsI`#P\GsJ:.`cJ-PcUp]6NZ\-BGQ#d>-O"Lnof#S3S1^jZFE3!#*ITF9BgAHVE2"n2urBLr<IE?'l:T-E%j$)dk/E>m:+cO%Ym!!#7d+Fa^%"htABirB'ETE&sF2$/R?$)dh(LB%@E#=./X*QJJbW!>-Q[hQR`$)e(aE?)=cV[9:%YQ-oj1C&[A$*X`/a;P*"2Y-nML]@Ep#.$i*E>k8Gmj,aM$1L84EC/+S$Fg'9$+Kt:!K[Yu$HO4E!'iR-$igXE/$f3UJ,fRhklHJEJ-h#4O8q-E!&Yl*BF0IpJ-h#3!!"k_!-'u]1Hu2M$*X`/a;P-[a9f'P!!"k\!-'BV,=!`2l2V!cn,RG_1BdFY#5:@gZ2akiL]DEE#8)b%)i,%"QsC<Nmg7>^$(s'Z"HNl9!!:4[!-'$JEFZW]a9njGTE$hQ&.TNa$D7^`bQ%W#j8a1-!@Ytm#NGeL$+KtT!&XrTKaGNp\,s2A!-eJM$+L;'l2UfAg&Q+l!>3'VirBCap],:;0+%C[$2=hjpbObYcO,1/!!k@c!*9Kr$1J820E2'7EE:!XYTAT#)1XX["S`thfE.F94U&=t&]b^6\/u[R[gB8A!lu8a#07+T$+Ksm!&Xn8EE9.@cj0=GJ,hG02$0-NV[/(Y!!#8N!-&1k!"T&05[Ohr"cNE]$/bf'!&Y(eGQ8'&cO&M0!!k@c!-(/bE>aW6Y6pp&$CEUr1KOp^TF.V'$D9$Z$D7U\!",AF!-&V+$)dpO!"R^_!-&(0$/e%7!#P9-!-(E>+Kkj.!h^Ad#W"$(!gj%^!!0S_!-(Q0$igWj\-e;tQiJuM1C)55$2OW-$-3*d!L[T4UAu(efDonoNs+MMdJs7J!!%"?!-'Tb&\fKr!"%Qa!-)/kEC%bJTF0<OhuGV@1BP#mi!SBJ$Eu/j#L<b@fDl15!!$(-!-)b3O*_2;nc/Xj!!%!U!-)tb$)eI&!$]0&!-)S^$(qV"$@i+6#VuOk$@iJ6!"$_"!-'=]$%N>D$((]M!!"l1!,)\#5Qh$OB!MC:$2=L?!LY4=qu?o`!!%!I!-&_-$igX%!"+ef$CCg<Lbf+QQjSo]O9([T4hLb%gAh4nciA%k1HM]FpBc?UL^5d>5Tnqj7>_'F%j1jlD^YlIf0BTt!!#7g!-([&<Bpe]PQ5C7YQ/ZT1B`I>$*X`/a;P0\a9f'P!!"k\!-&h)"3_+&!!!%\!-(-l#1*[\$+KsmQnnf!L^Cj'!!"kZ!-'@6<Bqb#_uMm:gAl5.,71;SKE)87kQ#T(2$V,.n-R_IpAp?^!"&,sRfEG5dK"8`!@".+])W/Q!!%"I+Fa^]#1*\?$.o58!K[WWb5_Y=irF(:,7:(P]Drl5!!%!C!JLg;_Z0b+huIa'5R4b)TF.UtYQ-Ne1BNmM(RtI2$1Iq7!L[&A_Z2QT!!%":!-'RD#1*[\$+Ksm$(s)("GdB"K)bm/TE&sQ5WIX.!"+ef$A\Zj!&Y+FE<<-?pLEao!'gQ!!-(g*E<c"7cj?oV\,\Aj2$A^A$+Ks8^]4D,1Bt;p$-3FG!'gY4IgN=Z8;[BidJs8eciA%o2$VD6L^D]6!!"kZ!M0VM.-^d4#G2!96K;'2ED,9k5Y?V.!(6K*!-)&_#07.E$E*q^#VuY1#.P#E$CCfNLbB+F!",q:!!!Q?!",B)!-&.""Kr*(s$-iG!!#7h!-':^$1J/"!'Q)^!-'6:#/:K>$@i+A!'ge0!lkY($BP6Q!'ge0EF"e/TF&+.^]64u2$p2fV[:EE!!k@m!*9K:ECPid[gLaffEa870+->=#2]clfHgmWY6rnhfE%uRQO;@P!lu9JEH1"=$.&YPlMpodhuIaB5QccJTF.=lVuS[]1BP#m48T!`$D7B=!&XqA#M9B^$D7AV!"]VW!-&C8!f%)dYR-sY)?ZT<$*XKP!&Xu%EE]pRcjAn9n,P<K1FN2/$2=hZ#W!WZ<se'j7_/R"ci=&cci@_b1BdFXpB]CW!!k@`!-'m/#1*\'$.o58TJHcGL^DuG!!"kZ!M0VUY6jCm!!#7c+Fa^EEE2Q0a9g2nfDmc52$A^A$.o4XhuEeL1C()i$0V\g!'gY4IgOI%[gCD($(s'T",@30!!:4[!-&@IE=1J$^G#E`$IAf>EB9ipa:j((*j?_%&blF;YRKH$O!UP-PQ1[a5QGdb!'gb_E>O6-pBT%FfEa891BdFWpBTU^5R9.K!'hm_E@d"JU^>BJ^B'`,B8Z`t)6X$[<np\?EC0L%`!P?%!!/-UEHC^O0)>PJ#D`A"#Vu\B5QnP]A+BU"#P\:=#VuY9,j,F%5R7'?!'iQbE@.ae_[;b2!!/.!EDWq@"SYFepJ;,O=9p\c#VuVXE>$b$pE/Gr!'gQ!!-)8mE?CVL<T=&Z$0VA/#VuVX"SW5l$2=c^#VuVXEF%#n-0,%+oDel2!!%"8!-&%81N*TX$0V\g!'gY4IgOI%>dOJR$D7B=!'h\$!m_4P$EsLq!'ghIO;oYKi!PhY!!"k]!-'j>162a_$-3B.fImQH4Gj+@$0VA/5QEtJ!'gaTE@S6op^GIK)o>S]ECp$-cWfE0!'gPj!-)bC$*Za\!'.5-!-&7E,=$8.WW4[?!!%"$!-&XWE?ra.Y6ih]a8eI/_]]!d^_W"h(m'4KRg7"7#I"1/!&Y#&Rg7"7WW3#"ciA&n2$VD6L^D]6!!"kZ!M0VM[gCsm$(s'TEANdY[gCsmci?<8O9t+WkTACW&.TfhECu]#Y6=V#5R9.q!'gXAE@gte$+Ks8^]4D,1BFZc$-3FG!'gUhIgN=Z.#J!I$D7B=!NH4)$D7a!a;P6^Y6pp(VuT'`5Q]OE<eCAP$.o5t!&Y+>EE'dTf*SY]YR!#h0+"ih$+L8n!&Xo+$*X`O$-3*(#Vu\:<scA:NsW;r^]6V&5VK;I=mH%f$/bf'!&XtZ"cs&Sn,NGG3<=g?EB;SLO%?PV$.)!IEDDr&$+Ks8!+4^u!-'iY!k/K_cj?'q)?ojA$.&ap!&Xu%"GdB:MuWi8!!%!_!-(Tc$.oQgaoDE!VuUfe5QZuQQO0kr$(*LN!j;p7YQDla2$VD6)Pd?5;X+7%5QM/ZEH'>+hZS`8L^5dZ0*C\H#1l+BWrN,bp],;22$qnA!"&,p$2=LF#Vu_3IgP$5-(FrX$0VA/!'h-o#1j1N$/beK<5KdYE?k>\3QFAbl2UfLVZ:^)UK'Q&3hl[&$-3*d!KTY&"mQ'f!S@Bl#Vuq!5QUmM+Nj`b$.&Zl$(*Mu#)<N3!!:4[!-(/R#1*\?$.o58!K[WW$1J&kp],O=5TPUdcO,1&!!k@c!-'F)2U_u:!!!%\!-&g-#W#h,&2-Rn5Qd'4$/5F[\c;_MVuUg,2$VD7L^L?d\,\An2%#]X+2\'Y<71bd^]=\<8uhpug&M+mdK"7m!<M@Z#gr]<+92C]O:%'hU'^#j!!Kb3!-)Z+"OICp#LEH.fDmcO1H23:CXW7hQiI,+5QFjl!'g[bEC5WacjG:'fDmc5O:$dMQnGiK2$qV:!"+M^$BP5r!&Y(mEDXdXcRdcM$/bhQED"CSY6hE5$(*LL#1!U[!!:4[!-)_B$)eE=!%<_)!-&Ll5Qh$O5/I:"&uu"P5QM5lEGio!%fcS0cj?oV\,\Aj1BrU@$,?k?!&Xn8SdE14U&Y/opAf1\<=-_fKE+i5!!%!M!M0V5Y6i8M!!#7c+Fa^%!j;p7!"##K!-&UX#-\F'$2=KX#Vu^h#.P"j$A\[>!&Y)H%KHid!"&-+n,NFk+gY&QEGWJl%fcS0i!Y>@YQ:O(cjHuX$c"\1#1*JA$]kX#!It6\W!T+nfJ"-N=9[ms&*OLb=FLA)#fm/<cj5^LAHfjO$Et&fW%SL^YQitl$Etf`!j;s8$EsQ2"J6%*!!:4[!-(*%$)feT!'cZI!-(I*4nf8m$,?O+!'gRW+TMhQ@]DYUO!=t0)oM^s/,oTh>an_YEI,e.L^CQk!!"kZ!M0V-LC(`r$(s'W"4%:pYQ+YgYTSE%1BQ_G$*X`/a;P0$6@o1=O%97j8-h!T5S,S&!'g_>E@es,WX=O^!!/..ED=%FcjGR/O8q-@1B[@Y$CD.P#W!N_EC$W**%1de$.oRBi*Qep.`q_t$EsMMTJ$YV`sT<`!!#7e!*9N+E?rI&W$]7Z,3r58E>cq"&Bb%RirB(!!!%!e!-'3`<Bpr,q>_;2O8s962$oo_[gJK&Qj>JL0++'Rli7BCl2Yf+T-HTh5hZ2l$-3*d#Vu[O$*X`Wa91'J1IRQ9\-^4^"5#75E=.j/$+Ks8^]4D,1BPT'$-3FG!'gY4IgN=Z;60a?$%N"q!&Xr4$&AY]4SJlN$&AnD!!9*,!-*F=#QG,*kPtlE!!$(,!-(So#KI1%$A\[I#W"$P1Ofan$CD-ULbf6jO:%?]$BP>s;@8KcWW6Jfn,RGGO$V2#oDejlQiM+R2$nd>a9eL>!!"k]!LjCoGM<)t!!!"=$.o4g#VuVX"SW5\$0VXN#VuVXE?i'qpBen@cj2E11BdFYmg7VP!!#7g!-&mf,=!!LiW(LT!!%!W!!/*f1BdGc!T--JK)bm:^]8?gO9shO!#L[s!,)\s#,hjd$0V@H#Vu^PEAb$%VZPKN5R9.K!'gS:ED3A4$CCen!&4M.!M0Xc$CCen$CDB5!&Y)P$@iJVUAt9OTE&t\1C)55$BP5n$+Kt:!K[YMirCb4!!%!X!-&88ECKEu-en\%YQ+ZCW$$Qr5Q^rl-h@<<,L6@0qGdmL23\)^$+KtT!&Y(]E=JrKk:c0%$/bgfE<r9=J-h;;QiJuI2$K'JW!T*sVuS[W2$nd>!"#"m$'5,q!!%6DP>V^K)M.qi2?*Yr!g6PKEGkXRL^B^SVuS[]2$o?N$)dh(!!!%k!-*:r&Aeb##k%e^EF.)o5U)g#!$&=F!-)k^"GdAo\,ZLd!!/Yt1Hu2]_Z1"9ciA&7QnpB%`sL*!!lu8aECoEqVbj,g!'gPi!-(Va'__ddS,bf@P5oS-!>)FCl2V-h!!%!KYQ,162$V,.L^CQk!!"kZ!M0V-$DIM#p](;6!!/)d$`=>^g&M+<kQ#U72$VD6\-_X)p]*/T1C0<R_Z1"iciA&B0+#]+$.'""#W!.?$-3G"!"$_"!-),A5[Oi5a9fofci>p-1EE(o6&P^KkPtU&kTG?]2$VD6n-R_IpAp?^!"&,s$2=LF!'hXpEH]5"MZ@u%VuiUm5VeZ-k5qjf\6(ON1BdFRpB&,9!!k@`!-&V"E<hC%J-k-6kQ!IH2$q>1$1Iop!!!%[!*9Kb!Pf$"dJs8)TE&sP?OE/-$BPUn!&Y+N!'j=FE?hOb::^E*#e0kS!&Y%T"SW2;#fm9-#Vu_3IgE7YpB[uG!!k@`!-(]t!k/L*$1J3VkV!83<seX.S,`gN_Z4[8!=8EkD;kO\qZ$V9P5oT)mit(d1U@'1;YgB5mir1$I-L\7$D7B=W!G141I9=o!",)!K)bl[fDon`1BdFQpAs1XkQisI1BdFQ"LgW%K)bm:O8s8W(_.YqE=((o^Br6e$(s'V)A`_,OoPR)KE-!V!ANt-dJsTpYQ/Z(2$VD6IgNUb^^6Aa2$A^A&@2?:$@i+r!&Xn`J6;jP(4lMn$@i+r!&Xu-$A]#@2NIm#$-3I@b5_N"ciA&7f+]).cj6j<5QEYI!'gePE=M15=m>te!lt@]#Vu^H!k8<Q5QSAJ!'gV+ECB'lcj6iU\,\Ah2$^o&NsNN$!!k@c!*9H1!J8Go$*XDLa;P,8V[9:'!!#7g!-(f(E?FfQh[6jn+gMG-E=RU$"R5se(9@LU\,ci43SFH?QTtOj!!#8P!-&(!!Vm#J\/NC%2$hP7"LgVroDekVMu[iD!A=C@K)c5!\,^M%O9t+WO9rZ&3!o?d%^62J!Ls=dcjJ\Bp]60WYR9:p%A6f1#5A^jp]8`j(Bfg0%Hn"XTOeM8cjG:(L]B:<2$`%HLC0+CQiKAq5X>&NLC0[SVuT(,5VULk*%1de$BPUN!&Y#>0qSf?WrN,bWrR,\G9]@CE<GP-a;)_q6G$5)EHB"t^C$&&Qj>JK1BO`e[gJc6!!k@_!-'!cEAsZn!J?:15QLrT!J'J9$0VA/!&Y(U!ga5_$1J3VfImR#<seX.$2=c^n1P+;cO'@Q!!k@c!-(3O"GdAo\,ZLd!!/Yt".'>0a9e4i5Qf==$*XC0$*YP%$(*MeEC7;;5R5=0!%7VC!-'"67+W3Lj8_FGO8s8]1C&[B$A]"E!LF.T$A]%FL]B3N);5&tJ:[c@,71RTgAhP`!!%!n!*9Ep5Qh$O)8lLT$'5.,#VuVX5QgI?'_DA*$D7B=LaW`5!!E9/#g`p?M?!W6nc3Ye,795F;?-a4,1HU4V]uMH)#O@ML]@Ep5QFjm!'g[RE@S6oMZ=RoL^;'&1BdFZ!S9RBU]:B[UB#9X!>pk+o)K)q!!%!X!-&%?$%N>D$((]M!&Xo3BF0b#44=00#cI`CYXAPScjJ\9$-4@p!gjA*^^GZ0=9@+X$KqfKaF4/?a91o?$)eXH$d]CIYQV1A2$93ONsN5q!!k@`!*9H)5R!36"PWnVq>^M8QiM,02$oo_QO9AcTEm=T0++?Z_uL,5NrX/><=.S,U&Zs,J,jRO!KV=0DpeUc$+KtT!&Xn8SdDn,$,?NA$(s'r!j;pOYQ+YgW$$Qr5Qh#m9BuQX8,<4*!'gQ4!-'7D$boH[RfG\SY5iP^g/UC*<oO*Q4PKjU$CCiQE<3rWa9f'N\,\Aj2$A^A$+Ks8!!!%k!-*If4P'o'n-R`'#W#Ng$0V]b!"%jB!-)/9)o"JPgAjJ>])Zgt!>qGN.&m847+2-U5QM_"EEV#rcj/b7n,P<K!&Z_@".ohnoDf.QL]DEH!K-pY$'5IL!&Y(5#Oi%eO8o8<!!$[=!-'"4!"T&0$,?c&a9fp6WWK@1a9fog)?]./qZ$]=QiM,7$lPES#`'OXkX?;DPlM(&pCI<*(^Mo##VuVX1BdFp"SX;M)?:%!fDknk!!/Yt!k/KokR!V45Q\+q$.&YPRK+I[QiM,30++'R$D7`^#Vu_3<sk#h[gJ2s!!k@^!-*,'#LEe0$/be@#W!gRGQ8'&,4bd7!!!"=MZ<_fciA&B1BdFS"5!SZ5QChF!'gaDECe7QW''5C'"_-ME<`HD1A_%O$/bf'!LYOhdf9`Q!!%"\!JLfp!WPD6]DqpsL]DE52$nd>3!kZHL]@E4L]D)p2$nd>3jJ_c!!!"=$D7A0!'gXqEBgK(5Us&>!&1T$E<1j,%fcS0Y6hE5$(s'Z#JUSL!!:4[!-'r^1F<&<-J(Kgnc/YT\,^MAO9t[gLc:@q5SLU6!"&E#$.&Y\!&Y)XEF[Ds6,u4j!&`gE!-&=n!"T&0ED2f$i!Rg2fDmc52%$PpO:'nG!!"k`!*9NSE@1M^h[0&Xp]rY_0+#u3b5_jYpAf1mZW07Cnc/]F!-&$i!"T&01G9*V$HNRQYSmShcO.`#!!#7d!-)6/#3Q<.\c;^q!-&$s%DW7R^]VA?,QuI#"jd=dYS[\n5S)KRkRO7fIKc)>%`e_@QkoqiJ-hkO%bP=n"6^$##f$Et!!kAF!*9H15Qcd,7bRhBO8o9#!!/)]"SVtbQTtg4!!#7f!-'a[#07+t$.o58!&Xn8SdF$L$/bdaTJH\bY6jD!!!#7c!-'6B#L<a=p](RU!$Hat!-))g!j;s@$Fg,:3QDK:!!:4[!-*7Y6B;GWYR-sY)?de]$*XKP!&Xu%"GdAo\,ZLd!!/YtEG4&+[g0tSa9XRN0*eE\'sBl)j8]0F^]8?s5R"V'cjAV1kQ!IE5W[L'\-_X)p]*/U2$qnA!"&,p$2=LF#Vu_3IgP$5!Q4s\$BP7-Lbf.Z%`A>R$Fg(U!&Y(U!ga80$GZp'O=psV8ZMgu$,?O\TJHh.cO%Z!!!#7d+Fa^%6B;GOdJs84!-&$m!"T&0"g86:$+Kt#!'i0/E=q11#1*>M!hfXKE<Gh5a9g2nfDmc52$A^A$.o4X!!!%k!-)9@$.oRZ$@i+6!'ge0+TMi<#_sLSdT$Uh-gLb3dJs8e!!%"#!-*:j%_)k=J.L:#<WeZu%@@[ikZA1ja9MDI#+0iL$b-V4W!\n.2$V,/L^L?d!!"k`!-)ZB"GdAo\,ZLd!!/Yt"K)RAa9eLq5Q\+q$*XC0$*YP%!'i<#*2a+QirB'EL]DEq#W#Nh$@iJ>L^JYc1C)55$2=K+$2=L%#VuOk$2=i%J-j:M#W#NhEEV#r#iG[_5QChF!'g^SL'ZuC!!r?#!-'"EGQ8),n-XsO"IMRc&!mXEfE(aOTaJ:7W!\=]3ru8j%@@TtW)s+OYRTLn$h/TP(D%"Z!l,>&W+?;)kQ:5U"i*\1#KI15$@i+A4fTY*E=f_^QO2jUkQisL?O=4Kdf9]Y!!%"N!*9H)!'j=FE>6:ji-Y"p-hehlE>dL2\-Rii(;!QREA$;PpBKOUkQisI1BdFVpBL*mp]rYY1BdFV0Z!eq]DqqOciA&72$D84YQfm`\,iB6TF'6Y"L'fh$K)*GYR.77J2aq@cir>.(^.&R$(qca^fUlhYQ<Aecqo/q(CB:0#Oi(fW+?&*V[;8`!!k@^!-&A29S*ST!!!%\!-(2s,EDoQ!pBVL!'i-F!e:?&cn_LHR2Yi+kQ9B;EZLMb&,6Taa;=r>!qH=#&-)]M5UMNq!'g\eED,j&cO-<FVuT'a5R?6ScO-lV\,\bq5Q]7=!",(n$@jN7L]@PX2$hP9i!PPGQiJuK5RNPZY6pp&VuT(N5U(sjrsGt1!!#7g!-))@<BqJ[U&YtOgAl3q!?n?lg&MH;J,jRa2$qV:!"&,p$2=K/#Vu_3IgP$58)aLkK)bmkJ,jRE2$9c`L^Ak;O8q-=5T\M`YR-Zs!!"kZ!-(cW<Bq_:_>jkKVuUgL1I;$DO9DKf!f/K45Q]P&#`J``$/bf'!'gUXE=[[%QO86C!!kAL!*9KrEEBIH5\8[M!$ert!-(`NECTd)i(D]'1T)H(E@(/U5X(5/!*@WLE<2-<L^CQk!!"kZ!M0V-Y6huE$(s'W!j;pOYQ+YgYTSE%1Bb/nUAtUn!-&$i$IBWN!&+1K!-(*,!LG)(X8kKd!!%!`!-)#EEE9pV%fcS0D#424!LEe+U/_QAM?![4#QSj*TE0rN?(q<%"o&(;#VuM5"o&8rJ,gE>L]N57#*8fh"2P"lL'F"F!!](s!JL`VJcGk7!!%!k!-)Gi$*X`g$/be@!'hFjGQ8'&-,]c`$CCg5$&CBU$CD0^$BP:T#EK4Z$CD)T\1\2V+N"0[Z2alE!!%![!-'0_/r)%-e,V`7!!%!g!-&I[<sZ#1"n+\VbQ%W.!!%!O!-(!9IgN=Z#2_ZgOoPJI^]8@+1HX1nBqbS5$2=L?#VuOK$2=i%p^,"p1Gm\iOoPg`VuUg>LbirV0++oiTF$E1!"8i7!riV+df9A5!!%"/!*9Kb"OIJ5$0V@H#W!%\E>+K85W-jf!K!7FE>l1apBd2eTEm=V1BdFY(C@#GRfEFRa8g3_5QfUF!"-49Qui*I2$]c\fEn2N!!"kY!LjCok<8hF$)e(DE>RU7i%MP>O/l7e3.h23iW&su!-&$l!f%,MTF$E11C&[B+92_(L^JqX!'lkX$BPUN!'ge0+TMk"_Z2[%OoTK#,72FU])W)N!-&$o!k/KoM?!WANrX/1<=.SIZ2bL/O8s9*2$nd>^^6A.!MDg]"+UcPYR&T$(^TU6#*8n:n5otKcjTUU&$UKe%?M'MO:(b!AI$iuO8o^A5QGI(!'gXQECPidcjA&!fDmc51BQ_G$/c,_!&Xn8E?aBB*$>4]$E+<)#Vu_3IgV8;Mu!DrkQ#T'!-eJM#L<_GhuF$=!!$(,$+OFE5QgI?/,B5G')V`L5QN%;E<s/V/(+Ct/@#7q7+WYKEGPCNf*SAU!!k@b!*9Jo5R!K>/Wp)6*3'!Y#k'!'E?_IacO-TN!!k@c!*9Mp!k/N($CD)Tn1P-9Qj2FS$CE+H!j;ru$CCjoE<42^ck2lM#KT+7",@-.#M9;<#VuLZEI*fKJ-h#3O8q-E2$2D:$&AQ]$&ARp!&Y(5"1SZ!L]@E4L]D)p2$nd>YR-Bk!!"kY!,)[p$%N><$'5-E!&Y#FBF0Ip,gu_nTE"t3\H.Bj"nt7_Z2akiciA&l$4srYUB"iQT)`jLZ;j.D])VkbhuIb#1FM&a"kQ!Fnc/YTn,RH<5U$.6p^,RQpAp?^!"&E&$@i,$#Vu_3!Jdr\#N#N$e5Zgj,2</#$2=L?!KT%"@?LTj])VhNn,RGh1BlA8cNiY>#OjMt5R"nfQ)alb5QGd)!'gXiE>P\V5U3`<q>^q(U&]1$mit(&)Y3q`6DFO#pEL!KPI^`ZVuUf<5Wc.VY6qK6TE%4[U*0LD/:mk.&\e<cl;\/K+IW9T$/bf'#W"X<$,?l*fEoo35R5%18)aLK,3&ZCa!1nhB'TFb"m5l*0T&jq!Jd*D!f-hr#W!aH5R-C:):SWd$A\\%!&Xo+#+u<b#bV3o2`M/+#3ZNC#[Rtm#M06[$/bi7"eZ%_fF%*b=9ZJA%$1toR!oA:kQZhN"6^O&$`F1&$BQBAfImSnf*[lO!!k@c!-)T!$%N>D$((]M!&XrTBF0b#"i!;&Z2akiYQ/ZT2$D83L^:Kj^]64m1BZM?$aTg=M?!Wr!-&%$$/e2F!'-KJ!-&YL$,@aW!)S;J!-)tqE?FHGrsF8Vn,P]`!"8i6"nr>u$@i+A!'gU`EI*3:$+Ks8^]4D,1BlA:$-3FG!'gUhIgN=ZcO$Nm!!#7b!-'EEKaN>1L]a%G1BdFZ$BP5nQiI/I1BdFZpBmQ!!!#7g!-&,4EIYk+o*WP=!!/-kE?*F-QnPoK,_K)(ED4g]$EsL1\,ZPi5R"V([gKnN!!#7k!-&Cq,=$#@nc/a[p],:T1BdFYpBlEV5R9.K!'g[jE?:kTk;B.;$,?d(6H:\(rs?IG#=57EYQ,!FVuTm*5QuoLA]k&Rb5_N^_Z4[.,71SrM?!h;VuUg4O:'VH!#L[s!,)_lEI6+6V[9:%!!#7l!-'$ZRg$"r"h4O5#VuV`"SW)8"ips*#VuVX5Qfn/8s0/S#d=;K!&Xo+"o&A5#f$Et#VuM5<sZ#1"J7pZRK*=QVuUg+-k64a%KHit:]LIqkPtqa!!$(,!-*IGR3[AL!!M0[E<22S&;1#`$*XDLTJHeumg63)!lu8\#1*[\\c;^fJ,jR-!K-pY$BPS@O8pWjO:%'TNrbs^=P<`UQiI,+Vu_VVFe\p?5F2@i]2]0q(Xi@s"ePd72WIe&!K+bpa8c3[^`\+55R+t0<N?*"$E*rE#VuOK$E+<1h[6#0,mpRT$E+<1!NH4)$E+<1a;P5s%?(8g#Oh_5!&Xo+"i(B<#_2n4#Vu[G<sS3pEnUKn$BP7-!&Y(U!ga7]$CD)TJ1h7scO-<P!!k@c!*9Mh"j[M5irB'EMZ@`V,739H])XXb!-&$sE=Ij,lO!=dpAp[L"JYrI$/bf'!'g_F9UZ:?#KHk5E<4bn"nt7^kPtTJn,\7I;X+5c.#S(F!'gQt!-'a*,<u[cqZ$tq\,^MfO9t+WkU)&c!-eJM$0V]2df9A*!-&$j8.(.Ql2WEZ^Ar7f<=,T7\c>-n8-!W[L]ND6pB6Q\!!k@`!KI;M7&g4e$.o5t!'ge0i#i""?hsa/22_HS$0NNuE?UMGf*U@8kQ!jQ2$VD6n-R_IpAp?^!"&,s$2=LF!'hrnEFaY$hZ:Lm!!k@]!Lj,2!f&E/!!1.G!-)-;#1!V&cj?'q)?Z<4JcGknkQ#T-2%$8g/,K;H2MV9PMH'u@&>K49s$-R(!!#7h!-)tIIgOI%8V-pbi#i#>*U"4B5)1VN!"#S)!-'s8$J5R?fF$7WWWK@2fF$73)?lH7q>^T<g&Q,6!CNK#nc0!Sp],;[0+%+S#2]aVn0JD1Y6j\)n,]Nj5e6q%#cI`C!&Xo+"/lL0#e0jl#Vu[o<sY`)cj6QM!!"kZE<1U4f*\_^\,\c(5Q]7=pBn\9!!#8L$D8@e#N,rf$EsLf!'gV30Ad,H$GZX,!'gV3(s`Q1lMpoM!!%!D!KI;5S\"k%!!%!>VuR>.5Q\\,K]<%4J,jQi1BdFYpBcW]O9dWF1BdFY)r^i')oDYq5QO%"E@R[_2ral<$-3*d!'gY4IgN=ZLC(1-$(*LR)K,qd$)dpH!'gdu#1*[\$+KsmQnnu&J>*#MYQ/YD!JA8r!!!%\!-&;@#1*^E$&AR=!+QA/!lkYH\c;^qVuUf^1BdFY'\>SUJcGd9^Ar7<lW$1hPbJ-i!!%!>!*9Eh5QUmMJboEIkQ#T'1C)54$.&YXMZ=lL!!%"f+Fa^%"Kr-9YR-sY)?H`B$*XKP!&Xu%E?):ba9nR?!!"kY$D:N%EB(6(&]4SKUAt:6!-&$u+hn0,"OIE1=>'fuEE8e65Qm5M!#_sb!-*JI1BW\?2lAnHMZ<`BNrX0$<=.RmX8l:Q\,^L\5QccJpBeV8a8eIO5Qnh.!hoYpkPtU&D:0%'E@\p,cjAV1a8e(%0+$hK$1J8R!&Y(m#L<_OdJsP/!!%!LE<2Bbi&ffrR/0eh@`eZOR#:ra,71:LWrO[ML]DF+1C&[Bdf9]1RK.=5#e'hkM?#mB!-&$n!"T&0"SW54$,?g&#VuVX!oF=*$.&Z;!'gpIEE0=F:\t+l-i*g_5QMhuEArdU!"+5VLLKctZW07CK)bq-5QGdfTE0rNpAq2nYR!#f1BdFQpAqc05R9.K!'gS*ECtf_#-n4/$*XDLTJHi)*so.XYQDla5R-*PQO1/%^]6V^5QliK!"#k0i*+kY5R7;qQO3-]n-CfO0+%+S$2=hj!!kA^E<2E<k5q:VTEm=T0*1hL#2_Z__uKd&huIa#2$D84NsY"M$.q$l"RcZdUAtQUhuIa;5QZuQ-Aqj($@i+r!&Y(U!ga7M$A\sDpb)u1cO,a?!!k@c!*9MX!QPN)M?!WA!!%!L!-&L[$)dlk!*57_E<1W[pBdbuYR!#f5R3&N=PEfU$)diD!'gYLRgH;!$+Ks9#VuY!-+=2r$+Kt#!!%6DE<1dQ`rV8%5R9.M!'gb?!-&,A/,(9O_>lh%U&]08!<V^VT%a61k5]K&<=-_k!!.c5!-)n7"OIIB$(q8U!&Y#>#1j0[])W*m!-&$l<Br;-_Z3PtVuUf]1G$9H"h-`&_>jR$ciA'02$oo^W!V)VhuGV@1C(Aq@/Bp0$/bf'!&Xu-"7HQ[$1J3V!&XkgEE88'5Q[_]!#j`>!-&+aKa,<m5Q]U>!'gduEG"J9$+Ks8^]4D,1BZM@$-3FG!'gY4IgN=Zf*SZ($(s'XEGWMm%fcS0f*SAU!!#7eE<2KuL^KdT!!"kZ$D:N%E<l+9cO$NM!!#7f!-'$Z"K)Ra$0V@S!&Xu%#.P!/dJs8)!-&$j"L&4%!!!!V!"&-tE<20%#-\(-!SIL-5Qg17B'K?r$+KtT!K[Vt$-5H2!'gUh*et'K$+Kt#!$DaO$*[5+$*X`'$)dh]!'gVKEHTt8!M6%d#H&e3EGXA0cj6iU\,\Ah2$B9PpB\P7!!k@^!*9H1"OIFYK)bm/5QGdn!'gb?!K?UM@CcGY..8BGE?k>\QO:5&\-Okl0+,2r$G["1^^)_t0+,2r#2]ct\0VKlY6qcH\,iT2Ns`B(!lu8`!MAo_$/bf'!'g[rEC%/9k6]c@!!#7g!-(NgEDPm#!oH6Cq>^L\p],;M!+Z'9!m_40$BP6Qa!V2O`sS1=L]B[F_]]!ecp>EE9[cuKEGaG1cj6iU\,\Ah!&ZG9"cir)YQ+qb5QFjk!!#8k!-*5"5Sja2k6\Wu^]6VR5QRJ`!"#k0crn702$V,.\-^dfhuGV<1C'6Qi!J<I$)fK`E=K5SQO0Sj!!#7c!-'EE%bM>skQAm6?N]4'%Hn,nctW^1J-qYJ"Fr'."kXdP^_XF7F;:Ge$.'+=#VuXN$-3G"5QfXl!'gbGE?D4]>M9&WQcfAK,71:Lg&NJ7!-&$t$)e$j!%O.3!-&XPEI<?<cjA&!fDmc56jDQU"b6d/cm/aM^^m@N!JhR$=@`M/%?M(0n9th.\-(Y!$,@>[%Ccb,!!_@m!M0VMmg7nP$(s'Z!L8QCU&Y15!!%"g!*9H1!K*?H$/bf'QnncPcO&eA!!#7d+Fa^EEBSmR6%T(:$-3*ddg?DZR,S*SL]DDq5Qo+7$1Iop$1K'e!'ge0EAX]r%fcS0cjAn9n,P<K1CCl'n-SRi$.pm;$GQoBkPtlE!!$(,!-)]<$G["9U&Y0N!!%"F!*9KREH0G-pBgTpp]rZ=0+#]+b5_jYJ,jS0NsLpVg&M*R!-&%+.#.r@Va(MD!!#83E<1`f5Uc($!*HR-!-'@V.*!F!!"$FAE<2)O^C#Jk!!k@c!*9Kr!JRi[$Fg(U!LF(R$FgGQ!MTp_o)JfPn,RH?0+$hK#2]aNkTpQ!Y6jD!kQ.[bNsY"V!lu9$"oeneirB'E^]8@;!-eJN"gA?DO:&d1/H_mXCB+^ODu]lX?iU4s5QEZ\!'gRoEG35iVcJBL$/bh#!J@BP$&AS$!'ir]!KtV+!!rXF"992B#RUtM!!C*m!-&'nUe!0>E=;gK!OMh,V[riJ!&+Z]!-&'n0G=F76j95+!oOO?i)VG]QjeKQ$-63O#*9+X!oR10ckcfB!%YM]32[$r-ioGYB`LKWB)jV>-SR4Sg]0F.+96B^0JF.?0E>`647=ON!-'aoB`K$[B-8lF-SR4S6N@Yk"98FApCI=E!&+Z[-ie5o!'hM'!+uQk$8\k>EBF5"PlMX$f,t%o`rJ@X!,2E[!-(@+)sABJ0F,*F0E;4,!(JXB!-&,A0F/I+3!_/K!LGc"ED-?d'*&"480-nJQib&FOTUsbclV*GD$/]<",IQa^ci@/a:[VJ*f)'X!S@X-a;2!i1Cs6g.0'?e"IBZ*0JGHl0E='^)?:+B!#>QS"/5r*!O`&t!NH0PklR_c"2jj7E<>2$#39.l!!!%\!!%"D:]M"+!!$Xc=9o'(5Qe2t$)@P$!Jg_q!KR<K!n72M(Vg#jTQ:X*2$blI2)$EY!Ls,i!!!"=csQha%tI%N,VT>9a9;8t$Et?M=E"PU#Oi)!R!o1"n-b$R"o&l7ALIZU3+rGn:iHClqu?^S-ie5i!!"kn!-&7F5Qf%lB*]mc2$bl9$A8BZ0JEKHMuWij0E?)#!!$XkZiG(Q!>qF6KE)%':]PJBpd>XcNsj;B#M<&]"gAK8TEY*mIKI"b#k/&Vckco-*2cm@s'Pgl:]N`^$%sH%!L3X%6f0!dpAb1Y!%8*U!-&.c!&YTI"n)JBMZ<`B!!%!>!!!N0!-&%?!MBSQ!!S$U!-&1$!&Y<I6j9M[!O)dT"csuX#J^eY^^TED=:9oh$1JD^i-kpX^^Z),%#>]."7QN9:]lej=9(348,tM,-iaYU5QEZ4!'gdmE<5,#"Q26>i!A7/<X6YHn1Y<e"c-7dIL)SX%IabH=;M71!LGc""7uRI%dsC;#5hJ7E<E!:2(2Q,'gMa!E=)\*E&,`>(iTM<^fh,uYRAMZ&!0'b!S@a`W",bPFUXoG$b-T&clNS1Qjg2%^]C5;n-IqYDulI7#I">]n-uThWs.,]&.HndTNDE6fE%WL%Bt9l%CcZ4W!VZ(AHfRI+<U^#!"A$<!-&.;5T>JL!n72M)?9bWa$9WE-icL5!!$4O!-&(I!&[l'+Fdc!5Qp7X#FB*(a)D#D!!#7c!-&4M!@Ir$E>/Ct2%VGAEC'X*;D8(N=o\V_+E.=#E,Yei+;Le%88o4B!'iZ=!,!-fE<=#X"SVlrpAclQ5WB#P!'g[BE<M4#"2Y$<!Jg_qO8qN^5WkA6T)k;ZL]B[@66Q=03%?U9!,!-fP=m$;!Q4s=Va:B'!MBH"E<45_2)$EY"/5bq!!!"=!&+B`]DsW!df=@j!B,]7"7uRY-ia6e!!K)q!-&(?<BqSnZN('fJ,jQi5QUT[!h')hZiC)G0E?(o!&uG^!fBl0E<4eo!J"e_!!8Th!-&*u5Q^[n!lo6[!+5dl)?:*fa!^q-0E=?C2ukfQ!'ge0!-*&["fDLg]DuUGDuakZmf6uK!Kh=>$MZ#gO:JKu5lnb'&(h2mOEq8LW!(0K$F"X[#D`MEp]Za#U]undkQgk`S-#Vt%#Aj'\3g_0\-0;JfE&#Xn.":d%Z"3o%?M![!jHWm+;Y'g%H%8Sp]Ia33"sp\&\o@<\1nN8p_oeF(l3YI*Jar^%u:7J&b$m8E#A(9O>e6=p^?!oO9(mfi"P;i#/F.YNrd^+gAh3So)Nb6!@7+8!SRN=&-)]M-r;<,!!!!VaoG7@2umq!cpS@oT)n-]!k;87#NuWdJ,t1&ILG?@%epR-J/8NB"/>htGVfD?!(?Q+!-&.IE<>_3;CDMFHN4)hGV]>>!!MI0!-&&9!KS1-"NpcF!+5eH!!!r]!#Gni"TtV4"0)D$!SmjL\c[dtWWK1&[K1s\&d6#O!!C0q!-&2/5R-s*"SW0%pBWGY!&t5e!-&7nNs:P^X8i5$TE&sC!,"h'!K[>\LBml;!O)h1E<kP)B,ET.@mD^J@n8!J=#^0[$1%Wl!L*S(+9<@`E=h12=(hR6&^14T2uiquE&_MGBE1:I_uKdN0E?)$2umS.!'gnc!,$79E=/KA%.!ro5[XS3:hTiA88nPd?iU0aqu?^u!!%!CY5iPLZrJ5&#Fkc&O!k!J?iWGE?iXh94NAgW?kWN:E=TV]+.#@q!!/Gf!-&1T#R'l-!LNnL0LQ4t!p9f]kR-f[=:=m3#+,ODk^Ei*O91LR&(h[&!-(X3!LNnS3WN)YU]:C7!!%!H!-&%6,9RPN])W,g5QGd)8-!965QEYi!!%6D!-&I4#R0Z&B-9`1#,"cm#G>Hm"HXlW$\/Db\-_(1=:Wsi$]#)8W.#5DVul/e%BpWM%%%Cc!!1_`!-&G>!,!,s0F1/S!,!E6!&Y$IE<Pn6=::>n!!;U6+96C<!'gXI#R?\%0.84s"SW0-LH$sn!!#7f!-&>3!,"i16jJfe#-\H]$+M6O#(Qg.^^djk86Bg6"b7)MVutt,(Cne%"n2QNLh-^f!QPHQoDih9&--\T!!/>b5RYmT"IC52_uKd&!!%!E!-&D-TG9Ed-)V"LVu`h&0*/!P%.jO5#c%H?L]K-+#h/hT!*B5@?sm@U,gQI'?icBt=p!Vi"h4l#pd#:\TF^5q"/pMP$.o?aVua\V*Wi8I#f$YS!Mg3u"gA'd!Ls\YL^0kd"cu(R!Jh)uJ-Z1V=:"[&kQ7,R$J9e<"-<S_\,t"nk[bkF5Spp6*8gjh$fDi2W"?I'TanjHJ-!.\n2h0n!PACB!,qpXpBW5l83dF`!'gUX5VJI#!rN#uLBmm"!MB]!!K[>T!LROR!'gYLE<=Pg!MBDmBE/$6Vu`P+2$&d>"SW0%!!0;0!*92o"MXu)MuWiC2umq%!!k5;!!$(K!-&2/#RBf(''Eq9BP7Z-,0p:O!-*Ad,?P)tl2V0`!!%!>!-&1,#gW[5_Z1e[2umq#!!%6D+95Ik!'gSB!+u9[#R#ng'ds&92$cH,GQ9]'=""%K"0)>$GQ7_`BQ4',!!!E-?uQi?!!$5JDuaQj!'gY45U_D4T)jHB!!#8!!-&);!,!-.!&Z/i8/3fYE<Cjo!UB^c[o`WM8,tm[#L"=k!,"i1!&[Sd#Q_sO='u#I"1MA4:ga8g!ic65*VUdd!-)3CcQcg["0qncO8o9#!!$[58-!WZ5QEYI!"]V?!&.[YBF$$eDuaN9YXAo05Qn;%"o)1Fi"uZ[kR=['$J8G_%$1Yf0E]+>W##p$$A^AGGQu6#!!"l9!-&%&!+u9s6j/TB%,_E4!Pfs/(^cX<QjqDE!l.nK$cidmcjAob(BjL=$2=__W+?$l2)%i.=$Q`c"Hrfc:f%.3s&_66!!#7b!-&.R!*<P.5SVgP"Od>NS,`P/!!%!B!-&/.!&Y$Y&.S\23*cLa6jUjV!U'pDpf7TcfE:=G%`h`V#j;N7O9^;b(Ce^piW'4FcN%qcKN0-#!Q4s="ePd7.THM*E<>,""4nXqpF$#,!!#80!-&+P,<,_2aoDI/!!%!@!K\$U#UQAS!LNnTBJ0CRE<FAa"63bh.[L1(!-'7a(P!@LW#F;YEZU#=!J2#A+9=+`E<5t;QNQ:K!+5gWgAl4-[j+uZ"R?%4LBmm"0JEb9!!k5;!-&(a!+u9[!&Y<A#QpD!#L`Z4k;WH]#QR*k5R7U]#VRksE<4eo%fcS0@K6B."1eJ?5QCe(!!g\F!-&.2OVfCJ=C;sH?sitI!"$+^!-&4c!-eK7!*;,[!,!-.!&ZGq!&Z/q!*;,[!-)0B<?N0_nc/]B!!%!A!-&.Q1GRK04nf3f0JG0d!&t6;l2UfsQiM+.6jD9E%F>:2^fCK>O9_]n#Con^$\/E5Qiu&j(C]dD!MBVk!&Xe=2/!#h!MBDm1]RMh]1;pA!!/,_!"T&0#Q_sO01\W)!QPI*df<2MRK.=2,6=/9MZ>W\VuUf<>61Z'!MBDmirB'm\c?^OV^!;d!Q"gh5VN1XHN4=)!##?P!gs2u!i?%`JcW;`U&h7p"2j7'E<5,##R-Rq&"irUE<<cQ2'?9,'bC?F$cE$9#h/io+h&\0!LH>2"3^a!BHmLs!%7Lc?iY0Z!KRK`"2"U6/-#ZiGU!3.!&i.J!-&7^!&Y$9!&ZGQE<=>a2'?9,%+&YfJ-=LmYTtn,\,l@,#5B#="IKVmJ-sq2IKPZ8!K[T&n.u;MJ.7kJ&)_"&!&[;dE<P>&PlMX$+92BB-ia:.!'hsa#R'l%5h@tLHiO.30E;)m!!1#9!-&%(Uf&<8"/Go$pJ:j0+94Y1!!"kn!-&=X5QdWl2)'7T8-+5@]Dqphf)Tdm!KecN!#=B>0R,![g].=e5QGd-!'ia*#R'l%!Oklra&i=,!!#83!-&:o!&Y<A!&ZGQ!-&\Q,A7+b)ur.RpAb25BOD)K!'gadE<1^m"0ZA<a%-1q!!#7h+96CR!&,&d!-&.K!"T&0Zr/RX!J1:V+><e88cSj(s%i]8!!#81!-&7N!&Y$9!&Y<Y5R+Dg#F#2g2kL(i"M@`J!-&nWY9R^Q"f),]!!!"=+E.T8n7Vf7$]maY#Ia`T\,q1]=9dC^%[[Xf+FXCE#cIss!!_p/+96CRkX5Q@`rs0`$Lh($%tFnPYQj#fIKJ..%Iakca;5'%2&J"X"4po\LM-ZQDu`-K!'gbW=s3lR2/iSP?ic>hGQ7_$8cTu`!+5eH?m#FX+92C!!!8Wf!-&*o!&YTI5R$mi"OmDO#6+[C!jbm'E<>b4GWk3i3-YIdW*0D@a:#3T"lMZM"n2WPW"%C*FUP,K$*X^!fH(IJ&-M,+W#u,:S-XoQ$IF"uW'^iHkRNsaVu`q"TE;n<$IDl]!O)[ifEKoV(BKm2%c@KJi+38Rp]U?n(&/[]);"toYT;pqOqiKdn-IqQ8-89!J7oqL%a[$=!-(U25R5>#EEW>B.PNOV"JPle_Z0[VEWC(]"4ncB!-((#^F+8N'*']p3&mOT!&t"AdK"8Ta!57""8`'0#QOjE+CH<,!!!!VaoGgPb5cMb!@$\0!K7"l5X5<h=?k[j)lG&c!,"99E<=kpEE`DC:`u))!!90#!-&$u6j(5$LEHr>%/<j)&'tNZp^YAI:k!Wi",I#_+:+&F!!$Xs!-&%h5Q]PN5Q^KV!']9b!-&.Q!,!-&6k&j(&*O;GOB)F\fFO&G#)H@i#KRA$i!dt]QksuK"Sr*,!kJAO:]V+,!-)`R6k6Fl%$1_`crL=BW!D5`#2!#g%u:\Ai!Ah$(BhMY0JEP&RK,l.6i_3.?i^f<!-(X35UHG<E?bG`"SVlrO(`J<!!#7chZ.XgP>tEr!il;)+I<(J!)lm*!-&1[M$a4h"Ttb,aq=fJWWTO.JcW:\"2ap9E<Md3(^JXm-l;uI\3pJP^B]Pq#k1kB%IaF\i!eOGIKT?I"5!tUE#/_/!,"PNO!cV8'*(9ZB1O^1-SR4S!(]EMU]<(^$ik8J&-3&lE<3uX&-ng-ZiD%F0E?(pT)`L`!Kf&X%+$sfL^S`:5mjgu%_r:ad!?#6a9Tcl%Z#65&"!h$J.CKYU]fli+:,IX!LsX]a9o^:!Ph&1!f.<D#g`UQ#e1ACO::&LIL,-<%+kcgkSF],W"4sl#EWL&!-&>GOWZ@@%A4gE%a],R&!.%#i!\0?.MAZc(8(lQ!MpjYe,UP_+96B^-idm.0E>`>cpS<3#S"!BJ.Lih(_6$=$A\kq\6'3EkQf`G!l06d(Copg!U'igJ7StaEARY*2$bl9GQ9,l"SWH-+94)$bQ%WE!!%!>&--]L3!]Z]+FbL65X<(,"McDc^^\pa<YY!(%+#L2Lfa]AL]j(G"k\80(Bh6m(a'%P!!/6U!!%"TW!FgP/fO3a!!iYa&-)`r!'ge(5U>5(!J1:OA,lUL#WMg(!&+C1+92Cd#Ts+K+=I5&lMpot!!%!>!-&%_E<1XkB*]U[-`7LU(bd?D@fQLA!!!"=#Ugf1+92C![h&OQ!!#7f'EE,GXp#%1R01S4JcVkQfE&D]U]:M75QGd)^dJ=((]f^&\-1G0(^An/"4.GFW)s:lTEDt?"GhL0"5!jofEA,hAHLcq-qFN7:]LJQ!!!%[!-&%8,BsKQ&82+-n9=qG%A6)o#3Q'?Qk$W,=:LW,i""+)"b;%&#`&i?!!pX^T)`ju'NJ6oE=&-8#L!/JT,[iN!*DQH-ie5o!!"k^!-&+j5Q\]&B*]=SB-:R^6LS:^!!:XW!-&,=5Q[icEH;*[&m,,6MuX*A!!%!A!"9KJ!-&:G#R'l%"K-K`!It/8!'iBM(:O=#!-eK/QjDIj!&\]rQrsCh#35ab?sitS0K>sXaBAtm#Re]S\,ig"H4/pB"4.)$OEClnp]eME#-]-Y"Rl]d%G1]W%$1tgfO+`M6OJ>G&*O&P!NQTa%)<1bJ63#KTF%P"%.J]U$Et#EciN>HAHK(F$'u%`0Hb'0!'i`7#5AI[W!Uf_Fof)l&b$C:TK<J4YTEQWO>%=]!uA*Z"/lBZcmf:i^^mpa%$3Fi'S$RY!#VYQ!-&%.E"s2iE<bb0!#rBIQoHL.%F@KP+MRr5kRP+'=9d+YfEf93"0d4[%c@Pa+:$g@!'h6Z!,!unE<;m8E>/BQGWhZ!bQ)0R!!%!A!!!N0:]Z;9!&YTY!&Z/qE<=Vi!G<q`ED$:VB*]=S"f+B`!!!%\!!%"S!-&%.HrYDME<P%s%fcS0$`@),RK*=Q!!%!>!!%!`-jTtM5RZI'6bbS\f0B=$8,tn@!'ia:5Qfn?+TOb-J7nt9!,u9G!-&'t#Uo`R!B1%kE@V$62.1A'BE<V`!Jg_5J,hHG!-eJEE<>b42*bOL#_6Rgp^,kHcm2-b!N6hEW!.\gcrb5lO9p^R"Lrma$D7`nVubfmAHqW0:iHj,S,`OH=9*=C!'gad!&Y<9E<2L.N_f]Ui)fs[$.qWQ,X;Xn$h+MeTGRrrkQofN#KU!SILEps#M9:FfG>(F5R!Ma?k:=i!!"lI!-&()V^$Fi!V69r!"]-M!!!%b(^L9=5R`Dj!qQBlpAb25!,)W@E!QU@5R-+jEEW>BcNE2-!*B7D!-&,4!"T&0E<;R/dK,F0QN<KU"L8"lpAb25G]3okLdV]>V[Ae""Sc""$*XU&BF(P=n9tV0#RnKT!!r'1!-&.r2$&5@"SVlrGQE=#!'g_VE<Q.=,3N&.!!A\t!-&(h!"T&0E<Ge4&-7:]f6@9Q!!#7e!-&1K!&[SdP?7mD't4/D!S^UVE<3oV?ilbsp](>Y>m$H3gNX+Q!!/,]E<5Y2"oo271'5;r!J1?P_rh'/"I&lg$B+t)5XHg4E<D.""mA2OcigR@kTguJa:=jL!lu2_!QYAYO92(WIK[^mp]fY!%'UNP$.&a`!!0<8oDh?G!@#8\EC9ddDuug8!&X-h!-&,-5R7<;#c%G#(]XPU!!KZ,!-&;:,/4M=e,V0'2umq"!'g^C#RAZU"-`d&MuWitkQ#T/:]mX(J05G["is(;,S1-@$.&e4J/AI:QjU>.#KU!T%"JH4a9J#\(Bp0.$h+OkLh.+T5Sl*b$B+rb#T*P]pFlS[!!#7c!-&>;e5@+`E@V"lE!EZL!'H#]!-&4e#R'l%#2B24(bbr0+?0?Y!&+C10Gje7(]XOnX8lI&>6&XF.?>]m!-(p;#R'l%.Ms9f!K$k:QV[[%+94YI=9(2i!'gY<5Uhb%!p=4s!*B4dNs4#VS5gsH!Lj&m"Q'3!#c(HSE<4Jf2)lEQ#`J``!"]-M!!!%b(^L9=!KJ9&#)=T,bQ%W.5QGd,!!"knhZ-,2>#dNb!-&nW!&Y$)E<OJc$(*sXkRRAULa3fGJ-kEC%BpZW$]kLaW!(aTILCrB#d=R/a;4rOQjA3G%-V7)E<M4#E!1go!!Cgt2umr7!'gehE<`cM;A]B6MuWm9+96Bc!&,l>!-&(GZrJMu!gEZe&/YCeO!k!@!!#7f!-&+*<@C;nU]:Sj+96B^!#R@+!-&*o6is#("K2C[#bWFK(e=nQ$]#"KOB<"NTE1,Z%Bt9a%Cc]=n-$fKAHf:HpAb]53%tU@!'gaT!-'gq#R'l%2"rs`pAb1Y!'gem-NJ.4!Ld"BE<5A*LB<tG!&sul!-&.#6ji,p5Ze-(ciekE(^5F"!mh%2\6&n'VucYs#bZVR#I"6-Qjg28AIb@85:?\cKE)!;!!%!A0F.p0#RBeu6r5!k#NuDc%IbVK"J>mjL^MKG=:2P?"m?K$k^EPoL][&O!e;'j$)e;p+:kD^82+Bf!'gk:!+ui[E<EcPE!+Ph!#<6n!-&.2!I"Y2!Ls-<&/YCe'EA,G"2b+Y-ijLLE<EfQO(qbs,QIfF!jhrI!-]YI!-&&#<B)W"MZ<gZ!!%!A+92oP-no!F!'g[jE<;(!5SlB["O[8M&0Lsms$-QA!!#7c-ie5o!'geh!+uQS!&Y$)E<45_"c"c3pc&7=#2hlP,T$]@$@iPXckloTi!Fo?$G]aJ!UpERL^()4(CIqZcq"2Q$A`6o!&Yla!-eK'E<M.!2&KEq7T]Wj0p`^WO#R,)!!#7f!!%!q0F.gU5W>T#"LA(.pAb255WB#P!!#8;_Z4Z`V^"/&"Mt-B#(lnq-ilWS!-*>c!@J&'!Q"gj!$M>^!J1IY!NH1/_p8@D$2ac*!!!"=MuWhgJ,jQiNs=)7$31&,')qrON)]oB!os=e!RLgd!!/-"E<kP)"SVlr!!/_uW!EP#"SVls!!0;0\-N63"M=^8#G2!9jAc6E#E/Wf!MBF4!'gRGU&h2(!&*dAYQ/Z(=97n)PZS7E!!/,dE<Q1>6spQ+VZuWe%CfFa$*Xkpi!Y?CIK\R7$]#/Z^_[FCK3/*Sn,oTi\/6V'a8sp'%Zjd%#ac++cjR(,(CuT<+CGPl#\X3Na)D#9GQ9u6!'h-g+:\BZ=AStt!&[k$E<bb0hZ;@0huH"r6isRn#l"GacrL5"=<KR-a9SXl&!25N%[[^(cj\PC3["J(cR1+h(]j+a!Up)%cR/b_"7-"'!O)QD\4Qekp]7;o!ME$c!Vc]:!Up,V#k/(LQtQMrW=4Rgp]9jb-jds!&'t@(TJQ\jkV)B*$G\8)!LO.c$EsQ/!n[^ufF3QQ=9Y?)!T4*Ji-l2uW!Bg=%EK=lAI?Ll!Up6M!LEi&!Up-ZY5t@/"H3=F!Up)/n,R)4-NW];W":_>%?Oa%$'5Up?k'n;fQmh=O:&2m$cmH!$E+Jca:!eFU^,6M\-8f3S,pt@J-#-?6NNP[!h]Vin,]R<kR-M[#gcZV%(H_]i!Fp_(ClN2"8E+_\7H#G&$IYpZN'tj!!%!?^^();"SVlsciM2n5R"Ut!l=p;.fTKg3`Q4EE<VR,&/<FjTE1]3!MU,+$33;o!Or,L!'h$T!-(%"<DXFNli7.CVuUf<?if`tmfBX(n,]@=EB4(#%fcS0!qZHm&.eh]LIue!!"]/GDuam)!$Eq>8-!WJ!'g\e]HI87rrJns!LNm-!-'dpn.Pd=-Q![$49%=MW!I);LBm#Ji#UGN"W"lc!n[mR!Lb'[TG4mqL]OF]EB4(*#QaDp!Up)%"1(W;E<Cjo%fcS0.0'>J.G&SG!!29a!-&&;Y>Gj57T]Wu3hK(G!!29a!-&'u<<8J"!V6:0!!!"=$31&:s'#JC!U'P6E<1Xk:b28?!!:VL3WO.6kQ)=r"/>hsOB;L&$ID0J#KI(*\-9*;=9H&:#KR/>aF4N\n-><e+;bn!BE2OM!'ge0U*0M=!Lu+M!!!%\!-&&"#R'l%mf@r`L]B[D5WlLVf)^s5J,hh;)Bf(]!>WXB!O;]%3hHClE`E/(E<=#XPlM'ipAb0o(_?rU!'hWe#R'l%*q(L"a"RKY2ul2i!'g\e5U,qf"7#pe"Od?j:]Vm"E<;=(^]CA6!Ot`&!-(%"E<Usp!!!-%!!C*7TE&s?@2Z!Z!!jA(!!!!L!"0&]$3UV=kme+%;ud$;&3p585X5<^&2*,n!'h1t!-&(i!(K3R!-'gq!L3X-(tU/9cS,>a!!#8(!-&+b!-'Lh"OI_4#TTL!5R7PF#QhI@?pI7R3QDCj5Y+EOpcq)PYQ.&m"t'?\$ePZF!MKppa8qAf#3\,Z%EJaXYQKDXIKe(#!jE'"ckd(?VuqhW#cM;>%&aAd!".@MT)`j\!KfW-%cAa#YQqC95mulY#`o(;^j6BeQj)s^%+',##2fWOfEAu2U]S=<L^K4ES-IUKJ/CNP#bXNpWt2]?W"7ee=:MbK"HWlXk^EU&hu^Ck!OrpUAIQ(>,QB_g"OI-6!JhK;!l,;ei,JnXkSMkW+6[/G#Uo`RB`K-6B)k16-U9oskQ"#C"/&g+#Oi&@J-iGGH4&R6#ET&WY]U)1a9D>L%tG]0&#]in$EsQ,$`F6]i'7=56OS\W#g`U>!NQaP!jDs_fN86kciL?R$&F$6&#]ubn-nLsAIHQ_-n#8/s$H`5+DCfu5RI0=B.-"F!TF(Zml1;e5QF%n$34]=+m1(8!-'aoQ2psd"2^c5s8N?)s8W-!#m^e9!mUoK!NH0P_US[qEEiJG-SR4S!!".6#V[qG0JEK>#R\$g!&,&d!!%!qhuIa:EX'#l!gFba("XZYE<4hp.0'>J!Rq)T'#+Ed0G%pupAehC!Kf&e#ETcVfF"Q\5n0Iq%_r2!W-SKKi!OuD%(LEi*bYn2"Lnro!Mg+M".0DI!LsLYn,f7:$1L:l$c!+B"FpNR"6^,CYR%10IK>fC#f$e?%*04r$-354W"#,*U^Wn<clU7/G6uV+%Yu+/TH"&iO9M9p&r7qG)5%A!YQ^tPBGK/,&b$8!TH4-tEEW>EEB4("E>&<PPlMX$%,V$c+96*U!'h6j5S_m!ECp32-QjN3a='-r\6q]0<]$ui#FGhMW)sS'cigQ`"mCC="5jKa0FWIJ!!$X3#QSiO!"oM:$jZtC"2a.0!-*)\]LsY,!qZHnV\fDR-nko--ioYg6ik@W#k.tQi!)9PTF0$U-ip"I&!.71W!pI'=9Q,>%(HSiLjfZgW!B71!g"3!"dfh)^^ZZB8I26s-iaI=!#P]*[f?Go!,2Ef5X_LmB*]mcB+Q`sE=)[G-R^AC!!!Y00IS=_PQ1\r-ie5gY5i2X!Keco"7RE]cj,Y9TKu*Op]HTa%JY5P%CcGSL^^e9*X&DO$fD'T!Mfbc$(qd\!Ls1@Vu_Ds$CF0a%*/YJ!q65k"/lOAp]AN=IKk<)"2G8ZL_g0'YR,g`!!$R<NrX/&-trZ/B`K.)"R$s>p^*<U<]J,#",I-%^fUWA\-C:\%+p"0$ePaS!!i98(]\P$-jTpa#QhIPQS9gA)?;/d#Uf[m2m33o-ioGY-kcRd!+u9[E<3'>J/QE.)LsC[f-_sp'*'^Hi!Q\:\.E`nW"@SeW!S7\V?HZ$\.ZRX&flKC*1-o^aArT!O9Nu3'VKRi#Uo`RNXGh!rWA;c!gs2m!NH0Pkun+rblXaDe,TTgKE,up66<<6$D[Z0T.g7b2ul2E!'gaT5S^If!TX4\KE)!l0E?(s!!/-#E<a>]R0m=%!'6/A!-&:W0(/o'_uN=/5QGd0!'gV3+;IEIE=&E@%fcS0$A^qIhuS@35n<Z#fPh56$%R=&"o&2p^]sRV*X]CY$Es_r!Mg+%!mh/@!LsJCQj'-"$ck[C%,_K>"6]cd#ga(>W!9J.ILF4("1Sa&^_[1Dn.!GH#/FdYE<;@)1WM0L(]XP$!!7gO!-&2'66Q=_QR?H["ct\W5Q\H!!n]dm"-=&OkQ1I)FT^h/%ep.!J0"aDn-#[!\,iB-a9o]jBE=V,!JglociMcdWs-iO%F?L("FsTN#`o;$L_#l%(Bh5W#g`U.n7;a,B)lTPBJ[*t!,)CqO(]1,-trZ(#iGjLclBiC>RC04$G[MRO9-?9TGcAkTE1]*O:fP;)j"#/%$1gP!"\Qt!-&2/5TkhY"d`<k!([)T!!]MJ!-&4%E<2R0.0'>JB/"!)-YR/n!&,J?KE,[!ZiG(K2^9^SE<=nq82T3(oDh3X&--\R!!/>bB`LT*!!p=>&/Y[eKE)!brr@$Alr@FLEDcc=#KIqeMuWiC!!%!BZiG(aT-G`d"/Go6mjJ0U0E=?A$/e3J,T$fK%EJUTJ/ABUO9+h\"c-7i%#>D75R64rn.u;e\.-Li!ha*-!&YlY!-eJt!&ZGIE<;=(;A]B6MZ<jtJ,jQi!&["B+Fe&)E<DF*2&L!,$b1-U#d?if"J@"_".0OrTFQbp=97mo%/:6mR!oR%p^=kE!n\:l#G;*rGQZ<(!!"l9!!%"S!!!N0!-&(Y6ik@G&9n5+J-q)X(^5F!%H%<OfN8N[QjB&g#iL.7%+#C'a9^uGAI[i0JcH=KQiM+-1]jlp:`'<(ZiC)=(]\OW3!]Z]#R'l=$F!&d^]CB%<Wn0c%\O?rW)sPFYR/Y]#ag&N%IaLN!".?p!-&,+B`L*\0G+6iBJ9IL!!$Xk!-&(7E<E6A-j6jVgAkk2mf7>/P>u!2!JCFRpD<mM-m/cu!'h9kE<Ge4B..En(?]?2!!J_t!!%""!#QFn2umqb!!$Xs(]\P\!!$Xs-ie6\!'g\=E<OGb-j8!!!%jN^!-&-n!L[t9;ZI'##Ts+epF$#!!!#7b!-&0pNs1,+M?!VW(]\OV(]fsGE<1ps2&K-i=TAF%EC'Y%!<<<(_Qj49E>/BTa9dq.#D`g1!(Ie*!-&,A!L3Wj&-p5U(^L/)+96$SfL,k`&-phqcjm9*(^5^'#NuARW)sS7J-Lf9%Hr6I&*O,2kR4m:AIY";[jVHb(]Zf;!!!E-)$"Xh".BMr=ot)q!i?%`!NH0P`0CA3%YOfae8PD-Y5t%!%`A?1pBUb=!ItFY&+BUUL^Vj'<WUeX$2=[SQrjC1n-8Xk%Zl,J(Bq<.!K[SS!'gnK#1!=;!Jg_@#D=6#!*^QgE=DaFTEqV!4QdpiE=/39X9"sorrJMi$1%X&0H^@8KE)!0J,jQs5QliC#_W0X-nkX@U]:C-X8m5E2^;-)!-)HJ+;GFf!&Ym$=BPV(!-&DI+TMOnT3)?R?iWFo!'gdU5R3?`E<H7A+TPUE#N#dIHW:*>E<W-<!!.TM8-,M00UF.X!,"9!O^J^_kVurN#)HFd%]Bkfp]\`)H4HSN%/:/(piR"tO:@ig!RMkg#06q'%EJRG#/CJrJ7&DJ6NZH^!N675!NQ?j%"JJjkZA&9p]?6^#_7@*%@@O%kRZknAImu05[Xlm?sitI5SNT6!+6H?!-&%P#)!#-!!!%\!-&>3E<roO%fcS0!Ur>SkRYHs<X6YG#,i!8aB/JYO9FbL%&eUZ$@iPp#QaE2GR+HHE<jD^QN;a>!MDb?E<H+=!LRp.!!C7d!-&7^!&YTI5R!cF"RH*g(jH%#g].=e0E?(u!'i"f!M`OHE<H+=+1G>PV^MO1?iWG+mf6uS!Kgar"P`ub5VN1X!&+G?!-&(15SYCAE<;(!$+p6<0E;)m2uiu>!'h(H#R'l-.Bc9-bQ%W.5QGd*!'ge0E<48`QiuaU"d^G7E<4eoQN;U:L]B[D6k/&T%H%DO^fD&VfF6[I%/<p,#cIdN!n\?=YSRA^k5gYP!!#7e!-&&1!"T&0E<;p9:]\E5S,d1H!!%!DpAf1P<<8`uJcGkH(]\OV!!/>b!+u9S5UNrg!TO.[!#P]U'EBg#"5ElrpEK^3!h0/q!Jg_q!!/-bE<1st%fcS0&!0ln#k1)I+BCl0&'+gNkQQcEIL(H."HX/XTGIi`B/!^'0Y^uq!!9_=!-&)#E<1[l"giLS!!!%\:]PJL!'gSZE<5A*"7cEl#VZ6u!It/-!'gY,!-'gq'\F%STE1-$5QT13EH2$Z!ODb+TQ1$P&?d;ZE<24&mfK!Z!It1r!-)3C!&YTIE<Gb3_Z>8f!!/,_E<=&YQit8+"6Um0E<PP,:]l=M!#V=Q!-&*o!KRRi!i#_q!&+CmE&_5=n-#+H<]]+>$'5\Mi)g$TO9U4:#k39G"LnuXL^E8]Ka?TGfFP1e0H/jc#e1)K^_R?W^]`:3&`?Cs)n631hu^u(70J,PU]:Ihe,XIk,6=G<K)cG^_Z4Z[,6=/4q>`b[TE&s75R%/g2%VGAEH2$Z+9?umirB':0E?(p!!$XK!-&,4!&ZGQ!-&nWdo%:gEC9d.`rU\jL]B[B5SStS[fMQj!!#7c!-&(G5UnHAE<Fnp%fcS0E>efW1P^2T!It/8!'i`_"c!,7!-eK/W!&;-!&ZG22*_2HGQG;S!Pe[m!&Xe-IfZJJ!Q+m[fJ!;F&+Dsp,R=RH!LO%PkSOR"p^c!f"L(u3!mh21i!G3g(CH60#ET23n7;[r"n,7j&3p4\b5_N"!!%!C!!!N0#-(QTE<2d6;BPr>dJs=E'EE+RO?tDr"NpcGo)Jc1+96Bc!'gV3E<YA&2'?!$2)&D<2*bgT$ijB02-:t$"P6HMq>^L\+96BcLdVa*(_,+("it@&\/5F3\.4$!"Q3AdIKGT2!mh1&&$Qim#Cm99!"R@e!-&13#Uo`RL'dnf!Qn:A!KmKGJcu4=WWBO/"2frrE<<3A!h95j%G1Z#^j$s:O'E5)MuWhY-ie5f!([b'A,pUc0EEMuE<>2$0)u7XRg8uo`t/4O!!#7h+95mg!'ge0)Bf(l#[[Q[!-&nW<A4^)E?kNF!Q4s<,8^E#!!!%\!!%!X!!%!HM#i;iQib&*3!"R8!Or?4$-3.C%aYF4TEDuN2@cYo#LF!3!LO"o&"j4'!J1gF"+Ve-#_6kri-l&iL+!$(!!#gr!%7l&#QT5P!'igD!-(U2#Uo`R5SLm<26RPkh\Z>Y+94Y-!'i't5R%09+TN>Z!!!%oJ/A7s"jfXJ1X?Pm^]hMS=::3#$bue)n9tW;^^$eI!g"3$!,"86$7XjTE=)[s"SXSM8,tUT!!!%[!&tVlNrX/f3,&@=OUsdM5TgU=&]Xla+9@TI+;4`?k9gN@(cT2Y!#Pa!!-&$u8.tt/=q%VH%_rF5^d/-ci!d[;W,R%gFTeWI"/lOAfH(L#%JWI(#4MYh!Jh,VO@TDB6OW)f$IB%9!NQZs!pB]QpfI]mL]OFZ&+G#P(CKpS&*OGsfOY;T'*&jM'*'.GE@LrZB1O-F+>f\j80@qqfNJE6TE1u#"h6i-%DW.GTEF+uFTp+m&"irZfH(C`^]j3/huTV`W!CBI+9@uB"P=3oTF0UEWstEsW!A+Z=9HVP"S`MCOF@Uoi!SZN",I`o"S`&fa:,:aPQmd%J->?BRht9$YTCR\LDu<hO9V'Q3Z3_a&YL/3!N6:F&Z>`o!J1KrWW3X`%01ALnc]C$=p!piNWQY'WWKa4JcW:\"2gK,E<iQF#.H8dS,`OS!!%!@!-&1DOXN*%+<W'5TJr2bX9[B"W"J4o)&857$Kr5WcqathkSiY"(k;]0%Y+SAp`&](I2JU`(r-Q9!L48,)o*)R!N?C(!!!+_83dG05X5<^8/T)hn6-1gO:M$p$_TcqH;FXpJ,ff;%G5e3#+,P'YRI`WU^s[3p]9jbS.4B[$Lg:]YX8WiTEX6WTE2)'a9B'Y%#A!n"Gd)Ocii!M(BN_."8E#/^h!SG-TF'f0!>i<!)RA02umqB!!$X;83dn$2umS.#T+$gQp_A83!IY9%%puRi"uiXfE'&!#P_C&"1SERkR4nL(CI)N&"!H\aCPG"2*_]X"lD!6e,TJ65QGd+8,tLa!'iFA!&Y<a+Fc?N5Tda#!NZ8$]DqqO0E?(ppApZj!P8=a(T.7Q!M!.D!-'Lh!,"P^O[',kJ3Z@#%Hpt%!LOCb$eQjnaEe0N^^\?f#af`E#bVHbL^VQNU^W%aL^D]7S-5Jp$E-2j"lM`b%aY:8#,hR'$'5Y<a:GLWIL+"!$fDABkSF9pW!^TO#f(!R!-*;b,9R#F)?:2L-o_3HkWf,\$2?ml,T$U0%>Y,%$]#Wj$a9`kQjWUjIKeX3%tG"Sn.uE#p^R!("ScO<5Q]8&2$d"YIlIE.B.,_^!n.,L5QCe(8,r[[:]P,^=9)tn:]N?i=9*RG!'ge05S9Vr%KK$":]LJ<7R-r="SVlrpAbI)!"]D=!!/)s5Rah=$EkiX$31&kUAt:6QiM+.!t+6.Y:q'n!!#7f!-&+H3#*P96j2F5#d=WN\5ih6Qj8-P"RoLu%+kcW^]rG?(Clf=!&t.D3#DX?>6"X\UAt:6#lnrG!RV)O"NCS]!J1?\_X7H)"P`tZ"98FA!!!"=]GLo'!!/,^E<5\3'`\46B+R<fBK,tlE>efW!N6P0-m#lf-idm&%JM4u=q16L#k/AgYX&BD#2j/#fER.XFTgV*"RlPekT14qfEe\d\,iB7TFZPV-iohA$A])Ra:=;!WsQ9BW!e[f=9b-%#d=W^#_!2\#ga*lW#0Ii&#a%M!,!].!-&,AOXN>Q!%95rQOkPY-icL[!!$XK!-&$m!,!,s.!lM'!-&>G!"T&06j8Yh$\/DZYZ<[^L]kKsL_s5$IL!q%%G1u;n.uPl-(c:e>6"XgLFN:D!&+F35WBJY!!$X;!!$[lQN2"D!KecH$a:Hri!ZJe5mYO>#ET"kaEdr]n-/Rp#Inma$]#(=ciek?U^-Ala:.hES-7aW"/%%C$LgCg$+L37YRgi9=:9ol$^_7)^jZd?kQUG_$(r(@$HNR9(^KhI!'gkB!-&,AOWZ6Z[g4)WVuT(GLf8O5YS45B&E$V0*q0m5(Z5=Z!-&VO5V7`s/$BKamhc$i+94Y-!'gdm5R,O_+TN>ZEB=.=!!!9)!!C*[!-&&;+EnqV!MUtb-n#>@-ibAt!jDYoO@9iX"n3oTa:>FB<X6YI#d=TufN8@1L_&,?"Lrme$+L@n!!M3r!Lu\/!-(C,a!VE@+9eAB+=J@-!$D</-ie5i-n'9F!$G5h!)$3<-ie6B$J7aC!m_4HkRPC/=9u,6%%mpbpjNY8ck#=G%Y,?(!-'7a-t"GWOXLIT"eR1D!%:Sj!!%!G(][#R!!/>bC/PlKa!VE@+9eAB+:')b(apLB0F,WG#KJ2'!-)cSNWfCof`[05iam!/MuWstL]DDq3=3255Yqp:!"%Fs!-&A<!+u9[!&Y<A5R!c>"eS$[+92C,V^Nr5!&,u,!!%!I!-&%(!+uQs!LGc"U*q]L!!/,]!-&%@:_47A!-(+$!L3Wj#KIAUT,7hir!5(^s!&?^$)@P-`t/5j!&ub>:]PJda#G_[!Kh%#05,#q*FN87#eU.NpE0HU#QR+>0E>T2!'i%.llc?OCCgIHEAIS+E?YA_@k\Gors-aJ!&-`'!!%"$2ujHh!!$Lo!-&=@+<2L(+s6s5;BPr^>6"hs%'T_OVu_N1kRI"l$E+dH$0Vl7a9JkNn:#TehurfY!h^>>5UuLn@n7.2#KKX@!'gNL8-8-$!!$A.?iY0t-tlsI?nDJY!+uRN!LIJ-"LJ/:j<+GB!!/,^E<2j8$Xd?B9FtS[*B6#d!SdZ_#+P[5"OA;0E<`cM%fcS02)l-I!V-3j!$D8]J1(D1cu;A_p`pCVcj0=J"c+!"!l+udW!@iTILDMH%Ccn8Qkp.gcjRVp%=i!k5R5=`#KJe(df9A5!!%!?!!!N0-jV7%&-*+=kX5`U-jl=L^^f9J(^u3+&%DauaB/nMkQ0TO%`j)(%%%R@kQofWAHgEanc/^c-ie5f?nDJY!+uRN!LIJ-U*sDW!!/,]!-&.cNrk8*_>jQ:GQ;^bBE0nlBE/G@BIF7%!,,%;!-&+)#VSG&O[o_t84Y]@"98]\"ePd73!#.<#VT"N5VH59!-&,A&78O1=A0i6$!7@e"GdNN!LsY(%e*RcJ.LRdOq+u0"6_-6$/cY.&(h$[n-Z*rIKkT7%=eMa"je&6$'58YYR'H(8IWB;_>jbD-ie5h0E>`&2ukfI!'g^[E<>_3U*sCL!!/,]!-&((T-m`KB)lTK2%X^,!i#_q!+5eHn7Vf7$CF3c,S1+*"h4WTW#,]ZfE0D*"3=RL!h]h'kRWJu(C[5M"5!Y<aCPF_2-=eu$ijZ8"H!0ZW(6o."n4nc#KI"HJ-j"l=:Ti`!T49OfR<k:kR>N=$h+r55R5>+-U:c6JcH%r5QGd)#KJ2_E<5t;(p>n!pHS^D8,tn):]N@,!'ge09HaC$?sblaO[o_t"eS<d:]Z\TE<1Xk(]j1-!!obQ&--]$!!$47!-&&1E<O\i!i&!\!!!%\!-&.Q,7jp>=o\WM?m#Gh8.*]M!Ls\A%=h87p]o`*OpRcd"c+Q-O;J#nW!Det#,#'+%[[^0$HO'5\/,Uqhugau"INa2!T4"*8.2(^a'`76!KfnX!fI%L#KHga!P28rE<=kp#QPG:!m1VjV?<(eWWBO1LB2u-e,TTg!!%!@83dn,Du_aDGQ9Td!!"lI!-&-pE<N?C\/i?b%.HCi5W"6u+>;%@?m#K4QN1YP!Kgb"!n]27W!RuX5mE,L$hsb\fQmtAkR4$f%D[)g*`)q5#_3?1!Mg-k"7Qe^!Ls=Ln-Q=,!J!NB"c*8B$GZ\C#J^A%ciMKqIKHGM%DW2;W##]sL^BFV%u=d&E<Lpp"7uQna&i=]?iWG%"2I<42l?r.cjZ:B=:+I""RlT)k^Ea*p]fpi!k9$I<$;6<pEO?FEA@LtB)l<>?mhQH!+5hi[pTjL-trZJ!-(=*5Ur[6,<.ab'EAZ!]MJTJ!!/,_E<E9B!NQ2#!!!"=+@#o;Le%MY%$3jb,R=^l$KqSjp_X@2YQKC\$\2=`%^6DXa9:^U(C0./&*O2\\7Go42)%i72*b7DEBF4$.f^+\!'d(UO!"F:-icLl0E>_k2ukfI!'h'M!-'gq!&[;T!&[Sd!*<8&E<5A*BQ*qO!QtHCpCI=E&3pL(8-f@m5R$mY!SRMR-u]0+d!,OJ"7S\e,VTMn#1*G(i"u`Ua:H&q"/o<-"Fp`=QicK#(CJ4c!n[nUi+3%I!!.T[(iTI[E$t\rGVB+TiW&s9!!%!?pBW2J!Kf>S!$KlQ^dpG!&Ek&S*LIrD!O)Tf"b7Yu%_)P.$A\o](q9U4"-=Sn"lKE7&D./R!"Zk=!!%";!-&):,A7.A$317u!"K!K"Ttn3!NH6j!O`#\!!C,o!-&)<!,!-6$6A:pX8i:6p],:;:E#$$pG`r`!"92?!-&.[5R!K6B+Pm[#I#TVkQ]s5Qm;qHkQg#Q!N6h?=ATI"#Ohqr^jZf]a:7nM%$288#*9:]!!CSZ!-&,%!"T&0E<H+=6K]HkpBUaa#Ufr]0F.gU!-&,A5Qp70"/Gns!'gO(VZ`M5+DCfk!+u9sO[)3na8eI+$(+m)!n[[lJ.'.YH3oB/kROhA"n6XE%\O#^YQgaAU^QAna9U>uS.(J^!Ur>TJ3sUPW"4sup]7Dt^^]c?$2@U(%Y+l\^^mr((B^T;$bue!aCP\)!$(/13U\A1+9@TI!-([4!"8im!&["Y!-&>G!L3Wr!$g(qpBUb5!#PtE!-&%.!&YU$!(L>r!,!-6a!X,;!PfNZcjJ-'5m>=9#hT[?n9P,V"c,\Qn.*6V*Y7`J%[[Kg!Mg-k#2fgG!LsXuYRK_\#1,^I!PeoD!QY;B%_r=bYQTbaILP-F"Lnonn.u/Q^^QS:&)_"%)MfH-)jgYg$_S9Ni"b/R<>pr=!QYc7fPh5VL]R8S&ti&&(s!`UQk6c6U)fmG!"Oec2umqLhZ9,p!JCFk/-#Zi!UB`*=900*!-&DI#Uo`R!*^9W!-(C,!&YTY!&Z/q!&ZH,E<>/#5YjWF4/YULQV[ZI!!#7g!-&%^!KV:e!K$jWpc&7n!q8S]#2]aV^^c`4=943e$_Rg1\:+X4W"/#!#iHL/!&Y<AE<45_$31kBc2l&k!pNkk",R)b!J1?\`74mg#iksfpAb25!([@u!-&-p!'ibN!+uikE<W]L!h<?m)t*fqE=/39%c9MO5\L-_1QMNKBE=6/BG1A2B`K!:BEWiV\.[.f1^;SGa9Jjs"iq>tE<Y+t%fcS06muFC%H%H3\5iY!n-?H2#bY9+#bVU)kQd2u(BK<rQY6SZ!!#7l!-&5(Ns<O1_uKc<GQ;^g!'g[J"j[4"!Jg_@!'gRWr#l&b"LhbLQY6@aDu`-9!'gVCX<@RO&B"PZ3+r;3)rCX.BE=6/BG1A*O\dgb?sle3!#a*1+96CJ!'ge0E=/cI"SVlrpAeS,E+fL[!'gS2E<FDb%]ib4&VgCT!-&\QV^#SrEF]%X=<Nq1!!nfh!-&%@6jf#H#H/*Y%JV1S!r*)KfFRHg=9bE!"eZ@8d!c)LW"%A[%[\%9%^6/I!!^5M!-&1\$5CN_$igdMS,`P/#QSiR!!"l)!-&()NsarUM?!VWQiM+,!&Z/*2';pmBE>%3!O)P]!!"la+FaEZE=JE<=:Ko`!$n0]!-&+2!"T&06j2.M"/lU;fN&EYfE'&'#ImkC$MXbFfEq>%(B`"epAbTB!([@u!-&(0,B*[RZiE5O+96B^-qI\n!!$XC!-&ID,?P&$MuX-m=9*=J!LX/!-t!n<+D:a4?iU0aY?1d<!!#7eBE3$.!'h@H5R!3f+TPmM_a"Ub!!/,^E<=&YB+QHk!j_k,",$Yo&&0?.E<;R/n._5i)6a>Z#Uo`R!,!].!&Y$i5R%1,EC0^+?RR#s"+pSEO<=OC#d?]%"eQ%PkQgl`=9HVR$+L24n9tk'YQsY'!iQn=E=/cI%fcS02&J:Q"nt7^KE)!;])ZgWh]m@I#(ut33rf8#(bbr0qu?^SZiG(Kmj!&_"I&le1]RMqO)P)=?iWFr!QlPc,>\K4U]:JZ+96B_!'gSJE<Yt7=9aui!#3Hu!-&2?E<2R0\-VR((n`o/!"T&0!&Y<95U=*0!e^OR])VhN+96Ba!!"l1!-&.b!"T&0+>4j.!'l$9E<Ge4E!3KI!"c=Y!-&1L-l"E9!+uicE<qL'?RR#s#J:%-!"]-M!!!%b(^L9=!JV]s"SVmE7lW1.^H_ca8,tn+!'gUhE<5,#=9X<W!!T8F!-&&;+A+%1E<;p92&KEqSlbsm=;V#=a!^pF0E=?C!'ge0E<FYiN^s-MpJ:hj=9(T'!'g^KE<>/#?oTh?!Q4st(a&fuRK*=FbQ)Vch]kr""/>huGUic6!#;sf!-&1[!LFoW"mc4;O;e1>&r.\4E<Usp7Gh2I!!Dj#2umq:!h:D6!+uikE<42^VZa""!K]VO!-([46k8-W!e:ON%.I:n#4MlEO9D4YIL*Fm#P\D:ckd+H;CDMNiW',A5QGd*!KR>7E>/BQB,E#s"O$iG!!!"=n3?sa"NWt:!O!$\J.L"-=94cp%CcJ<R!o.1^]`!d".0l05QT2%E<H7A#JX(8!'gNL-jH[p+96$cYXAZA(^0%(cj9+d(^Z!(#`o/POB;teW!At##O$U=#bVFdi!Q\)AI$!WcN"'/!([A#!-&)<Ns;(5irB&[?iY0N"I^J6!&Z_YE<5n9=9Pr1!&`(IGQ;_G`rVTU"02D:+92C]mr0Ba!!#7b!-&4c7jCiGE<=nq!O#T*&1@NDqZ$V/!!%!C(]Y'H!%8K\!-&7e#RAZU"M\&0WrN,bGQ;^g$49(kE<h@$2)l]Y"SVlr-m2%df3h-VBE1:`!'h+)5R"W9!V69k!QkC^!oG5IE<j)U(>j36MZ@u&8-!W7!'hj^6j]5W%d4D<YZ;4*GRB60TF883IKfKO!e:<U\/,8"+TOb6-m/Y^iW)MV=9*=FmfAh3!JCF\>[RPO!!!%\!-&%8<Ho[b"0qnX-nkX@!&+G?!-&/-!KUK1!j_k,ZX<cQ!!/,]E<tS)B*]=S"5<eU1%,*^#d[NUE<kb/C*4o)#-%YO#Uf[mb5_N"VZ:]?<<80bgAhGIBE3#V!!$XK!-&%n!"T&0!&ZGQ#RAZU?RR$f/B;-hOoPJI"9<EG[0Qd5"98P@!!iREY6Y,@`s=7O!KdXQU'M#1!!UCDi*$WKVurt&!l.)-#H.pdn-@ltFU,\c$,?c/O<+`'a:3q-YQ:O(a8qY/#Q^G)!q6>s#3]_f!NQa0"5"$LkZ@u?IRl.!&','Ep_O!^cirnJ%+&Pr#Uo`R%IaXb"Vcc?`K1'"&sN@u(]XPU(biu6&/l:u"d^tD(]Y*P!$fMf!-&b'cNP-ca:$&l^]C5<$HO%fO:IX:?3H&mY6+J9O9'kWcjB1E"-=?)"1SVukQ[DVILDMQ!PecXW##X4fE(ID$A`7$)@a.mpE.uuV[s(:#6OWJ"W.4N[hoJ@(`5%o&/kbf!Uh51&+:&7&-iBJpB;B6'#XbTh\Z?5cO_!!#7&j,f/gYX[h&cY#9r%TQRn1/!"]Al!-&U(2lA[&*;:!L&-j?8163=I]DrKJT)`j5&-jj!pB;B64,4XXMuX\NJ,jQt<?0'k(p=Y3&-i66#`'#T$%N&P!jE*C$MY0,!K70M2NJ$7LcGe2L^_oC!iT3+#)E]'kQIi5(Bo<l(]X[5(b*K/&/m+7E<3uXrs7cf[h&cH#6MXQf,N$IV[s(;#8$Vj"0;J6D\rIo%Ccrf!MfqH#d=?V&5<Vd#.FcW#`&M?%epk?#`s!cfN809J-q)?#FKrA(CTF</=-Zn&-k;#-`8iR(]Y*P(^Kd=(c)W9)?[Gc^D?h\!"]A?!-&(7)?fd7^E0!Y!"]AY2V/*LE<M4#k;K4<!"]A<)Q*`U)?g'W&$u<J%F5#o&-iGqQN\3+-f5aQ.A%.i&-i79T*6&3&YoCR(]XPU(`p-i&/lVIVZdn;'SdMig].m(`rL)]#8XciY9B5DY7Lq$#6FQE[j?e@^CUVN#7%Fb^E(W3T+D51&-j"/cNP-c#P8!>`u"erQOk&\#7']P"W.4NY8@bYf+8iM&-kuV!-'ao#+%:C/"[@X&-iC=mfaO.#daR=(]XPU(^Kd=(c+2P&/lW-E<5)"`uk$Uf+8/g#<hf9"W.4NNu1+U!"^&'!-&:Wk62\&#0.Q30rGR$&-i?I#F>^_li7S%`rL)_#6USPh]o$1^CUVW#6^Y>^Dk3)Y7Lp@#6L5=$G6?Mf,+L-pCJ5H#9BED"W.4NT,9lWY7MTR#:c>d!m1KS3SsgV&-k"H#<tE(cRQsHLCa\V#<DN."/5c,f,+L-k7AOY#6D"?[m9*fT+D5V#6q@J!eLC`&.eh]$`=#e!-eJT!*fL@&8hIJ!k1;D(]Y*P(_)f8(c*,WE<F>`LF<*%Nt;O>#6or&T/ci^`t/Ib#7&QX#K-TR(]XPUJ1HBYU^QAqTEO0R9aume`sD/G!Q\1L4ULm##1*d_W%eO-W!A[k&'.iX#fm4kQii_)(CA.cL]a;`$D:r>24#2Y"8<?3&-j8;"HP9m&^M!n&-i5kcNP-c!p]ghLDU#2rt$(s#8*jKLENc3!"]A:#PSB=1EO:J!fn08PQ275mf7>2#6O'OTFJ+:L]O:Vp]oFWJ.PEYN'tu&QNE6L3<HDs$1J1eW)s5=a:$'!!m#fq#1*UR[g^=o#6Le^"W.4NcPS.h!"^&6!-&1d"4&o],OZ0K&-i;mNs-@##4qmH!!!"=&-)]+k5YOP#843kEC0^;3q!mccPRKT!"^%Q#PSB=1CTlm/B8SE)!;GK&-kUi#Nmqi&[)`N&-iHL&'mJ<_>k,P(]\OY&/kW-pB;B6+6OIG^DIeD!"^%L!-&.s-I4ok%IXi5&-i<8pB;B6!Lj&o"O@'f&-iC-"7J/"';lBH&-iF&mfaO.".K9YcPQY%(`5%J&/mU5T*6&344b;T([hnR&-iuk"c"8ARfF!)(]\OX&/m>(#+u1Q"4.(E#J^Uqml1kQp]6<XL^9%O#EUqH%&a6;cj@KiIKRXm%d457Qkp4Ah^#Z8cO^<`#6Djh#Ef&uk842=!"^&)#j2@.)@#pQE<H7Q^D#c1V[s)$#:uK6"W.4NV\f[5(`5%o&/kVRE<;$uT/F(Xp^dZFU^k0GQjAcS9b$k'`s0m%fE$p5J2[-+"gBuh!K[f<L^3-GIL`jk$@iPH^_[E``t7,/!"]Aq!-&0ocNP-c"-49J/#Nps&-i<@QN\3+)@mZFrsQ:I!"]B$._c-()C>D#"W.4Nh\[B[!"^%L2:i!K)Ag.*cP)?Nf+8/f&-l8nE<ke0pEt^r[h&cZ#8$>V"W.4NdJuV;cN%qc#<'m>s#S13Y7LpD#76G*f0SR2Y7LpP#<[c"T.9:@!"]AY!-&<t#+u7;!Pe_lE<Yq6"W.4>cPR#X(`5%Y&/k_e7@+D6dJsg`!!%!CT`Kia$`=gB.u+ZS&-i?i./tdS,-MO_&-iB"#*1X^\c<9HNrX/)#6X-,f-nrV`t/JA#6EFF",$XcV\fDRp^e>HU^s+"p^NSk9a0__V[hVrciK(OJ0V6!#-^)t$a9clYQi`^OFA;VkR6#D%%nC@cNP-c29-O:rtlS/[h'GZ#;4=@^G!V=!"]AB!-&%`1HOtA"4nA,(]Y*c!%b;W!-&7-"j[IX#Cm?j!Mg4@!N6;!$MZ_#!r)haYSGJQ(^$E?"4.2?fN8I<O9U4>$(-/E%"JD@YR?7'AH@l&cPR)[(`5%J&/kbNNs-@#-JoXZ/]SD@f+80o&-k]d$g0(E(]Y*P(bE-"&/k\T'@/Lr(]Y*P!"c%3!-&4;"g8`G(]Y*P(cU%M^CV<5#6U;K$2OW5h\Z?5!"^%P%F51p)?HHI#f6QQ,KBe(&-i>n"IBVE#bMY5&-iH$!nSNt,j,^D&-kVt!-&>G)ATFm"W.4Nrtkmb(`5%g&/mlrE<kJ'!<<6&"2_MQ!-'7a!+u9;/Kr^O#X,p.!!iUf!!%!QL]DE%@2+M0#RCjC"igY<=p12mL_pB\"K4Tq!k8T1\-T<bFTKhk$^_7YclNVZJ-_5EkQ.Ig^^6)(#Q^G!#D`Z<=9P!Y!NQQ`^^93)#/F=H!ItH;:]\Xdn.u/)W!'%##(U7e#Uo`R$jQb@#Qt\=_Wq[=EEiJG+O<"I!'gNL#Y4r.5XYTb/-&4f!#P]U+92G-!'hk!5XX-O/Di,]$31&kqu?_:!!%!?-ie6B!'i]nk9hApB)k1.5Tek`!'gRI!'h1t!-&%0!+uR&O[(s_O9e)P%[^E*!f.5O\.5`/H47"aLfb+B#DdL.*Y4&d"FpXE!Mg+M#P\CW!Ls=tkR=CT"40C:$2=S["HWYb#iGp6p]];PILb9E"crtVL_g/LYQh$:%cCn)(#TXZ\-_X8R0`Qga;9X57g\r"!!"+>+@$2]6/MZT5QR!4=q9a="6^*]#Im&:#G;+]L^;(JFUjK>n5p.P%+lU'#I"@##06h@#_33=YWr5Z6P%6>!UpG`!NQ@-#+,X_W)s;GW"%Yc#EXBB#Ohtc&'/,pY[n3X7-?6*LH#9!rr>;M-trZ%B`L*T!La!B%Y+P!cl<kK1B.mdLDW8^(e=o:85KRV8-,&R!-eK/6j0_Z#e126J-J4+kRZ#J5QRP`#Nu9Bi!I1\=:=='$(qQSW.#2CcjBIR$_S:H$\/DbfE$M68IWrM5QD,;!"/cr"2`1\!-)fT!JMp%0E;-9!l4nk!JNK5!V?@`peUs1%,aMW,Y.sO#+,\Cckm1YL]k3pn3C(^IL)kU"iphFp_O&-fF6[?#Ol:7:g!buE<3]PE<H7A:B1@pL^*VSp]70!#RQ"^cjGRk70B1i$ePU.W#,i&Qiji'%*2NY$'5YT\-9*c(CKpJp^"BC#2j&&1I@uF"V:Y>k7@dB+:p=S!!"kf-ie5i!'i*e5R.6B$ihCME=)[GcjA>)'[SuP#Uo`R!JNc=Kh)2085KTn:]LJQ!!!%k!&IML"9<Ek";1n='aPWj!!C-!!-&27!,!D[/L&dP#XtWs#RCHn`rVn?%Yu52Qj!1f5m)oR"0`$WaEdmNi!l=a!K_F."K2O_QjgbOU^b*E\-J)rS.18U$d].[^dAR(kROg)Vu`q$L^<b\#P_C+"L&@)a:4ekW#%Dsp]dr/"H[0s#Uo`RE<Q1>'*'-TB-7Hc%(?KB,JOL9#Q^%n!-&,A!MTi*THFEY$D:Q-5r\o?n0eKk!ml6(%+l#FhuqDL*Y4>?".0SN!MfhE%YtV1!Ls2SYRZa#&%Ft0%'U1k!h]Rp&$Q-1J-Lg3ILF4"#e1/-L_g5FhuTbe"L)G=#Se`f#[%--!-(s<!,!D[/M6u.#Sc/%#RCHn`rVn?!MTPt+:%sepBUb3LBoIA!KdXVU'M#1!!UCD!-&%H#Uo`R!+uQC"lKFFi!9@7U]J7;p]QZZEs/]R$]k_JJ2RYZL^<2LQiWQb\-2"!YQ9=bW"7Mf!oR/d#KQqE#RZB:&-->S#QSKS!!%6D!LlsmE<2L.5K=$0)UA[@#Q^%n!MTi*!$DHc$31>F!W)k:0;g$#E<2j8'*'-TB-7Hc0BWT@*g[-a#Q^%n!MTi*&0M.s^^/Rr5nD<E#d=Wfk^!PkYQp6l$J9J%$ePcI^^-#CU]ungkQU/NS.55r&)[]o\3gPSYQh$:YQ:d2i!bDO"K5E/!T47QTEp's(CR_R#5A\DJ7Su4B-7Hf!S[SSdf9Af!!%!?+96CL!!j5<!-&):(RPQN&Wd$i!,!D[/KF3b#Xdb\#RCHn`rVn?EC0^0B)i2;#RABM!!iUf#RD(D!!$X3!-&(@"V(MKiW7_QD??4-!O`$o!hKFE!NH0\"/Z1#!!C0@!-&&;!Jgg'!*B8a!-&%HX@Q_!#4qm$$`j>J#KJ&3E=Tne2$cGI!WN-"(cY%l^IT1O!!#8=&#;`UE=(+p$ih[U2(0"9"5b4$S,`OSQiM+,!,#sG!It3D!N5uU!&Xe5E<WuT/;G>J!""kspAf1OA5sa>!-)fT",$]:!!!%\!-&@1B4(b-GQFH;!N5uU!&Xe5<rnZg"mc3h!!iRE!!!%b&-rF5#R'l%!QQ<"O)k:d!$D:d!-&4ME<2R0GQQ1k!+5hiJ-Z;P"SVls!!.l]!-&>CYSA8\=TAF&WrN1)QiM+,!,#[?$%N&Li!uDJkThP_i""ZL$HO%f#H.p$Qj^-#IL#?N$EsfOO;A,JcjRVr#j>h.2.-H`!LNie!LNjg!!$Y>!-&,%-l!9n6j9MC!MBY\!RN(t$]kY`fE(1Q\6'jTcif^B#4R'E"OI=&kR@5&AIOY%T/[@[-icL]!!!E-!!/Z>!&Z/A#R'l%.JGME(cVL\3WK.m!TsH&$rm>,!-&>G!<M?lHiO2G$D.<<b#JJ@"dAuf!m^jd&-7o,!-&tY:_b)Q:g!buE=1J$8/M=,"RH*s^E<Mr!!#7b!-&%><rnB_"SVlr+9@Q0!'g[RE<>J,J-+$s(]fa"E<42^!j<^HpM^*t!!#7l!-&6s!+uQc!&Y$9#Qar*EG>J5BE=J#!MBF*VuS[l!&[jZ<rnZg!T,""oDekV!!%!>!*92g6j\qt"kWpuTN2,LYRK.d#2iSc",I5M5QTMdL_g9j"fq\5+92C]!!%6YS,de:TE&s4!&\Ej!It3LQiI+D!!$($!!%!I!-&%>5QS>:"P`tW!LNk,TE&V<!&]!%!K[>\"98EZQiI,+QiL1g!&\Ej7KJkVO93`.-ioG2B4(b-?ico#j8]0;!!%!A!-&.cE<<]O+>Bu!!!gGB!!%"+!-&(pGSM>$GZb"H!-(@+,9R,JU]<IU!!%!D!-&,=a!X,k*$>4d"SVmupAeS,!,)W@!-&+a!,!]^6k/Wn"i(5]W*gkV(^TU>%_)W!aB/o8W"7Mh$)i:R%[[Wkcj#:BAIOY.#KI(b3!#.T!-*>c+3su1!!0#!!-&4EGSM>$GZb"HE<Usp"d/icpE0HU!!#7e"e8+cE<F\j0omFW0R*R_!It/_L]B:<5Ui<+!K[9]"0hl\+FeV9E<:dncju3<!K_^E5UcAG\/hdR)sB9a&<I+C+<B*Lk[P]bL_S2E*U#Wm(oS4#n-?HPB**SsWW3.rirF'"QQmUS"bH^h!!!"=!K[9lQiLc,6itF1$EsX-$Lf;P(^m8R$@iQ+^fUu+n-"OSJ/E_Ea;7qcn--$#TNGb6!&YSoE<XJbhZ8Z9!$D:Z!-&%n"1J;m!LNjPcpS)BcNX(J#G>*2"jd\9ciTS:IKY0*$MX\,O;A8.T)kSgO8qNIarp`c,9SH:b5a0PVuUf=!&[jZ<rnZg!qH<k+92C]!!$+9P5n]frr@$ARoLR8!mCWF7DAhB8-+iD5XUSd$&;=W&=3A^GZ\Y[rr?[s!KhU4'*(:B!(?j3P5mRV!!%!@W-B%"JI]I(%B+LP!MftQ#Ik&TY]Bi<fEon6#4OMO!g!JF%%%'_!Or;p%$1LA"fMY#fE%@AOFB_/EHD0i!Os6PJ,uT:<]dJk$%N>ln5otCp]]jl%u>Z9$g8&hGQue:J,j4Q!,#+/2$a5=O9`f+3!#-B-U7^"!ItEqGT[Ir?iU<0!!"m$!-&4t!,"99$9$dddJs?<:]PJ?!'h[)dmu_(!oj7b#L`Zm+9;boE<`]K!K$jW^E<Mr!!#7k#_PYZE<kM(814H<g&M/r)uss[!qlj!WWDr"[K1s\aT7e1PQ1g(!!%!?!-&C"O;0GLO9(^L$&CtV,R=Y="NUe?O;JJsn-/"_%'Wh8ILDNN%EJV'GS^n+#H.rbTFCU,6k@?>$`FF%"R%*j$G[.-VusOH=9jos"8ECgTRI<JL]W)6YW*F#AIH9YMuX0_TE&s<Nt6mEMuWhY5QGd5BQjK-E<c%8LB4%J$EORmE<s2W+L`0fT-s\)8,tmb!'gXY5Q]7k%.!ro!MBF4!'gUpE=dd'O=ce!"e8QnE=]DVLB4%J!!#7f!-&FC!L3Wr!'\F'pBUb5+;b@e!'hY+E=IR$"SW0%J,jg"!!/)\NWFq9_uKc<VuUfI!,!,L!N6$t(_l-\aBAq$\-B_W#adm[$g8"Lcj9,epiSP,\-8f>&(hp($-3.O#P\=q!Or3P!N6$h%c@_VQjnj=WsY4"n-d;<=9>uA#f$SYOF@SAn.1<b"iqJf"/#qP!!\6j!-&&+1uAIq!!/`Z!-&@!G6,cM3&U_T!&t"A!-&.3E=Khd^]]Sr"J6n>E<2d6T*"Wb!K[=!E<5n9TE1D[QiWNS!LQ+Q_uOb#5QGd)E-D>U#6+^k!MBIN!MCF!!MBIZTF5FXJ,u;D"kZ3F!M9PZfF!.0=962J$fD6QaF4?'J-,3H$fDg)E=Cn.QO*Kh!K[=6E=Cn.#*2:T^K:J$?iWGI!'gRGE=(\+!'BoTmk>ku+94Y8!'hp`^F)iS!!0#IS,`P%GQ;^f=@rUEE<24&3![J(!&t"A&--\Q#inW<!-&VO!Perq!%c/8!-&(q,=i+,LI_pDBE1:&Du_a4!!"l)!-&:g8cbl8Vu`i)L]NhC!O-MD!N9*m!LEhkbQ%[B!!%!C!!!N0!-&@)!K[MX!!8'Y!-&:oB+P*2kQ.=V$`HH%,R=S#$ciY$fGF[?YR9"f!Q\@O$2>"Wn-caTTGJ^\p^<`&#f(!T2)kW8!!/Ge*1$X6!L<bZBQsQFTE1\n5QRb`cN0sE!!#8MVuUfONre;BWrN,#YQ/YD5Qh#e!!/_mP6$giT-Hl."02D[!N6!<!'g_f"Qofi!Or+p!'gdE+TMPAY5t:pBE1:&J7&DV5QRea!!.lk!-&(H?ie>^!QY:l!JhLVE<1st\.QIU!KpF`E<YD'%fcS0!MF*+TE0RNL_`5V!MFZ<!MEgm!LEh[W,McnTNFeeQN=#c!!/_n!-&.a,>\I$1]TMu"7#r,s!%Q[E=)[L!!//]BQsLcO9(FN5Q^rd"/>hrJ3X*S!,-QW!-&&)-hdas1]U&IJ3X*SBP;SjJ7&DV5QReaTE0ia5Q^*L"M=^7_>jRU!!%!>!-&145F2D<!QY;!a9u[+!J#Cq>Q@kuW-A;^W*i3uQN=#cDukaq=@rUu!O)U'!N6$cG6+X-"-W_(!LNk,!K%fY*1$])!L<bbBQsQVGQF`N=@rUEE<;!t"7lKm!N6!<h^8H'"Mb!pci_'e5mlNS&%DtfTR$`k^^6qM"-@X7$ciS"E!?"X!MfbC"J?(J!LsUt%DW"C\3g:aW!:<LfE&#]n-/:c%a\;g%Hmi.O9gYk(C-lE%.FJ"Lh.+D!#iT\&GRYf\,mH(i"q1^&+Dmp+7L2!Qiunc?j>g!&;Uqn!La8g&"jG`aCt^Ci"c"r%u:N#?iogOl2Ut.5QGd)E-D>]E<Md3O=%^B"JSls!-*)\5S!mg!J#CpoDhucOoTJ(,6>R_M?!eBU&]09!=#/!9)o!SqZ$V9!!%!A!-&7-!MBI[!!AEb!-&,4(<?aEY6Xi?P>t.:"60@aQtQJ>!J"PY(-hnf!K[><!'gSZE<hp4BE=1p!LNjEO8q.W(i96RG6*4Z"nM_-#4hh75kcKoE<<uW!K-pXpBUb=0IR20!'iI2#R'l-"SW0][n&ai:]N`c!'iO,E<3*?!LS*3!LR7e!LEhSTPspf!*Dho!-&.I.IRK<!!0S1!-&2=5X2G;"SW0%pBXk,!+6'8#QSiIBF"b8#R'l-"SW1@pBZ!L!ItFY#R'l-i(*m)%^8>+<Z_A+%d4/-OB;dEfF!ED%-W-@$E+-<!!nAs!-&&:!K]2=&3']QO:VVb",d-[J3X*SOD&h=5S]ml#FYVmaER])aC%U@QN>/.Dukaq=@rV@!RLkg!QY;.E<Gb3Z2pTuhZ9,G"6';;!K[;$%a[U7"Rcem%$2l<+BSi0!O)a[YQ:\O(CnLiJ9V:f!*Dho!-&74Jd)2_!TF7a!O`#\_TW%\ED-?7,:IX6HiQP.-mSe4!&WRX!-&&;5QRK*,:Em!PQ3n.)ZXjY1>a<)E<2j8PlM'ih[fbg[fAZF!,2EM#R'l-"SW0=.KCRs-lN)*!&fTW0E?*?i'[[g(^7DYa:#d/(^g$K#LEjgkZA#`a:?i3#hXS9"eZ$Lp]9:hAHS;%0E;6c+<UYRY:'BT!!#7hL]DEMIKG$;[jW>K+94Y.!!"k^+96C:-l=TS!'gS*!-'ao6jDQt%Hn%a#Okb)%aYOWcig"DIKnF*%+#N@^_[9\B+PmaEA@Lo#65#0-9<+^cQF,Ug].Gn!!%!>!-&%8#Uo`R5V;.A!'[:\2od%T-n&d0^AqmP!Kec`!Jh"0L]ke&5n/VW",I&0.!c<[%B'?<L]d-h*XfIb"jdC>!MfkF#f$J6-ioht%Y+iSQiW:9Wt*bcQjWTh=:X6k$]kIhfR=&"O92'`"7R*4&"j'(!!C#J!!%!I`rL)l0PLM0'p'?lkQ?oj632TU#M9fJfH:WbE=r6cPlM'i!!!!"V[s+I(]ZfA!'if)5SEN.B*]mc,:Es#$3274&cViNNt?"*(his^#Xf4@&)RW5a97T*=:!gi%JU.s\:+OY\,qHg$c!PaOUqn])?:<L(?ba<huNnX#65,D#Qt\KmJmS&ZiC3F2umq$2umRkr!Gdb!Q4s?+R];M3!#.$=pWJ/#k/7q-p\9?"lKlHL]P#3i,ok=a8sp&%JUtT"fMd\&$Q)1"R$?jn2LH=6O26H#g`a2TE2)1n-HN7!T7&j%.F:Ji""t"(CA.i"n2`C&)_")B`L;o^^d:C)#--4&@`"%kT$6lW"mYa%_,mIJ/8L$ck>7@%B'FK);"u*!#i(ATEltHTF0$X!#N]W!-&&3#Qh18#DWjM*tU[C5Y+EOg]0SA&--\N8-fB[!"8ie6k@X(#I"An^]l=PL_#:E3!#][4'2p<"Mb/UTNDM^fF"8]$2ArU"+UWLfFGD-AHIYp%+#-EYXo:s7Q:AS4i\rNn/q]r!mj=>,DQNnfF-&,=:=U&%`eh3TRI3/L_#:D#acD7!,!]>^F)!#'*'Er.%`1Q(`36<3!8%c!!$Xc&--\o5R7O[E<4eo;Et3^E>/B]83d.Tg&M0F&--\N5R7Lj!-'4`!,!-.LF5&@'*&k'!'dqPdf:M)&--\N!!/>b5S<H%0%V3Ga!^pQ0E=?N!'hJ&!-&>GJdVPj"TsJ]!gs,,V?6!cWWBO0dfG%$oDf!2!!%!E(]Y'H(]fsG=pFIE%Cco;83mLE!e:F3YRL;QFU%=E%+#:D\/kqFfEM$YkQ.I_a9:-((]g-3$h+V@L]jA<Ws[2a^^Zq;=:NUY%&a=(W.#675S)3JTEjBkAI6]i]DrAm8-!W7-pSFG'UL0q!,#+nO['rEpeX3V$-69Z5o9n&!oOC[fQmh5cjH-N%A7hH*[h<`"NV%f!Mg-[$g7l[!LsMTn,e\:&!0-g%*/nA"h4T6%]B`Ecj8!#ILW4b$*X]>^_[0a\.6:U"K5l@&C;-<kQHE4<"n0l"2G,NJ,u2hp_'M;&E#e`$cj+Q(4\qkpc]b/a9/@U&YO=V*5ENg!#i's!-&+J,<,h]ZiE"VKE,uq!Cb<;EARYL#H0T^O9r-ZfN''qL^_o@$M[^0%-RhmW!Jc>(CuT1;ZHmO0IHj?!!C/>!-&5@NrkhB$31&,-Yi^%ZiDc\2umq'5QEYY2ukfY(]\d\!!"l9!-&4=#R'l5(9],/LG/]n!!#8?!-&(i!,!,c5Q^[6!k\L5PQ1]'!!%!C!$E"1!-&(),@CPJZiC?oA,pTM?i`Q[!-'dp,/4/be,V0'!!%!A!!/*>#R'l5&GJ^\QV[ZI=9(TJ!'gb?E<EiR5QQB8BE/#iP5l_TPQ5\)!@m75"RH+r!L!M'-f6.VE<=>a#KIqe$31&k!m:R`+bq:M!-'4`#Uo`R6k+Z[$IB$F#+-YQ!f.Aci!@[HTNFG\!N7CJ^]o=<(C./P"i(8FLh.([2'?iG2)og\!ODb+r($g-!!/,^E<D."0I"73!!8'Y!-&)#!,!]>6k/?F%aY6<kZ.r/-j?7NfE92sILb!5fF4^'"gAdD!-)3C!&YTY5Zn'e!&Y<)Cf2)ME<>/#PlM?q7#(aC[fC+B#\a8u#R'l5"G-Uj6_=?u!m=SOE<EfQ'd*JV#*1_\g&M+<(]\OW!!$X[!-&+P5RstWB*^a&B)kI&HU&hVE=;h<+TP%5o)JiU!!%!?!-&%7B`KE>B*^af5Sfsl!'gRI#QSiI[m1T,!,2EDO!cnHB1P8u5Vhd.!'gRI!-&$s<A4R5\c;iTk5]K)j&KJ:!qQBm'^u*BJ1V>J%fcSH#NnVXT25MQ=9(T(!'g^s\fh&E"c"c6_Z0[%!!%!@!qT;,E<>t:B/g_."7lKm#Ts+ea=mTO$'7O[<Ykl-$(qV"TND?D^^dRZ%e+oV%IaXR!!A#n!-&.2E<FnpK^:;km&l>Wlg*l/\rN0:^Rgs[LP2YcKS>G@YCtkgiM`U3Kr]jb\qbfiiSgYgK&MH=iIn,fiIp1KiSg\g!(uR2!!!r<!!"eT!!!3'!!!-%!!"PM!!"YP!!"VO!!"YPs6J><!!S2Ys7FP9s1Y6-s5]OH!!jbJs74P;s0hS"!!!`5!!"kV!!!6(!!!E-s6]dc!!L7?s7R$)s20Wls5Z';!!l!mOk);glAHPL*d1t"&tcgI$lN)p5=o*75=tS65?'6J5=62L4V+m741qSD55otH5+[k_4uOZ+e>=FaQr#W%D!Z!@#,=:A(mW2(W@c'T)0+'4>.lq)`'Dc205%56o@DcY@rM>AZ#K"ucqnP@6a5lV'f9`b-1jQ\h(V/2R74$r`XQm:.XnFW/9VQ>-%3Ti"@tZD%125<E=4/gGcE)=I"dQf8qd@c9AB0>$(N28V>Z`OYNcdpS#_3>PKII/SV":[\`I[pWP',A[B[X;M3g14XdMP@^:aU;\a[]dUSAfjeX5E'g=J9^D5OBSE3DMBEk.J7cuc5r6auB`cq^RR6iZJ5cig>e6b)G>cnMH/l_j':p`_u=dMA;Ag_bJ`/-DU$,DB9^06Z#']IQpB[%bpaZ)SW_mS2-t()L#5(RT4(d-F^L6cnZ&cr$d[lSe&fFj6f;N#C_1N!;J\XV^k.U,iI46^6nM'fN&,6^I'6d'BX^6b_ksAU=Hr(tIoC,[`iOI46,EB.qM7?3E<k5ni<i8,t2r[69;cUMUHLR9td)Opa,TRo,sUX6>-CU7tbRZMi["gQQZae<RWI4n!`m34Hc(b.e*M[CZXN-9%HD[E9@<=Z5Jp[q?_c-_*uI-&<N_N]$j_'tT:-L,Ok6'tT@/M)G=ZZmuBd-bE\V[CVX4-:M/X`43Xf,04-:ah&S0/i6qMD7`uZ-du87ZmuTYg,*+j[C^7[-7rPIbe"j6-feX[R_'Okp+p$#b.6N:Yr//qZFTh;WG>f]Zi_5Pp+n+jHF\X4-hLNe34c5r-8gk1[E9@t-:L&B[E9r&,l:n['tTrgYr2:%K"AY#-`(-eZl9trVCl-T3kDW%-bNR-`4;;?-a[7+Zni`%-8['pZmu?bAfG&oZtCD`/hCAEQ*K/!-?NKYV6q>B-88f`V;`N"/fe<E`4u,PAda+6[At6k-9Of6]t5;l/i6m2ZlpDb,:$X9`5itn=$C!:Y.G^YShsaXFh7d]-;@jnZF\b^,g0Ku%D3ZN!B%sE[CY2'-b3Q4n%0QI-^.oPZniWP-b1VM+hJ^2c87/t-&5L7-f/4W`k*8--hLc\HFm^l+Z>_3Zud:,jtg76"h]Po-ffR!ZXXRYmPE2,_mQna+P^"H<R`+(mPW&(]3?qr=#I\:[CY1uShsf`[CZRH-i?BXZFRQ=,g0Ku%D3c)\Ma0.[!N^s-\PGg27h%u.l-;4'seuijqK8`g9]VE.dU2J-&EF/,j8UU]t5<$p,.YgRCUkSTd3VB]5),d.J-q1[ppC7/@8SuS[,B2p-N%;h7`3j/j.1J[C^"S,fUY?`4><?-]_W[KtAAA-4F85[At=iemr)URD"<d`ahtZ]/'l)/Bh=9<U1VbKf.f/7C'&#(-%)m\8)^BVE%^9'tiYC,g7^VZ7?Roei]"eLVAb[d;3-,'t[SR-?Mep[q$7f3CI57S[0@+Fup5_jm*m0(+rl9ZIBj1.HFk0[EBOJ-8[?.ZuZGU?Sl(!Zm7E28MujVFhAe,Q8,;`Zthb..>1e]ICuDi:cZ#/]42Hbc<FO[7C^mR.-,6c[E=!'-9GS[o"+DT-gOo!Zm6^u,+MXcZp,H_/`]cH<ONr>-^4kX7CJc,8MQ"F]t5(_-8gUU[n.[O-:JBh!!!#(]=]);if not(not g[0XbC8])then l=g[3016];else l=(123+(w.Qp((w.g[0x09]==g[0X6d54]and g[24781]or g[0X60Cd])+g[30883]-w.g[3])));g[3016]=(l);end;continue;elseif l==123 then w:K(m);break;else if l==0B10000_1 then m[0x1E]=(function(e)local h,i=0X0,({});e=m[0X4](e,'z',"!!!!!");local F=(#e-4);local p=m[0X6]((F/5)*0x4);for I=0X5,F,0X5 do local F=m[24](e,I,I+0X4);I=i[F];if not(not I)then else local e,L,O,r,Z=m[0B101](F,0x1,0B0010_1);local U=(Z-33)+(r-33)*0X55+(O-33)*7225+(L-0x21)*614125+(e-0x21)*0X31C84B1;I=(U);(i)[F]=I;end;(m[19])(p,h,I);h+=4;end;return p;end);if not(not g[0X60Cd])then l=(g[24781]);else l=-2882543651+((w.Ep((w.Ep(w.g[3]+w.g[8],g[4489],g[0X3cFF_]))))+w.g[2]);(g)[24781]=(l);end;end;end;until false;m[0B10__0010]=w.I;(m)[0X23__]=nil;m[0B1001__00]=(nil);l=(47);while true do if l==0X42 then w:y(m);break;else if l~=0B1011_11 then else m[0X23]=(function()local e=m[0B1001](m[0x1f],m[3]);m[3]=m[0X3]+0X1;return e;end);if not g[0X3C87]then l=-0X2cEbE52__C+((w.Ep((w._p((w._p(g[2092])))),g[30883]))==w.g[0X2]and w.g[0B110]or w.g[0X8]);g[0x3C87]=(l);else l=g[15495];end;continue;end;end;end;return l;end,gz=function(w,w)return w;end,Gz=function(w,w,g,m,l)g=(w-l)/8;m=(0x57);return m,g;end,t=function(w,w,g)w[0X11]=(g.readf32);w[18]=(nil);(w)[0X13]=nil;(w)[0x14]=(nil);(w)[21]=nil;(w)[22]=(nil);end,Pv=function(w,g,m,l)if g==0X66 then g=(0XD);m[0X2__b]=w.w;return 9057,g;else if g==0X8 then return-0b10,g,l;else if g==0xd then g=w:Cv(m,g);return 9057,g;end;end;end;return nil,g;end,jz=function(w,w,g,m)g=(w[0b111][m]);return g;end,gp=function(w,w,g,m)return{w[0B1__10111](g,m)};end,lz=function(w,g,m,l,e)if e==27 then g=(0B1000001_1);e=(62);return g,0XF9F9,e;else if e==0X3e then w:Bz(l,m);return g,56068,e;end;end;return g,nil,e;end,S=function(w,g,m,l)(l)[0B11000]=w.u;l[0x19]=(function(e,h,i)i=(i or 0X1);h=h or#e;if not((h-i+0X1__)>7997)then return l[0B10](e,i,h);else return l[0X16](e,i,h);end;end);if not(not g[1446])then m=w:k(g,m);else m=(-753657714+((w.ap(m<g[31169]and w.g[0X8]or w.g[0X1],(g[4489])))+g[24126]+w.g[0b1000]));(g)[0X5A6]=m;end;return m;end,n=function(w,g,m,l,e)if l==78 then e[0XE]=m[w.b];return 0X6B__c3,l;elseif l==0B111100 then(e)[0B1100]=({});if not(not g[15615])then l=(g[0X3cfF_]);else l=-0x6_1__2EbE04+(w.rp((w.Ep(g[28805]+g[0Xe77],w.g[0x3],g[0X7085_]))<g[0X79c1]and g[2092]or w.g[5],(g[6506])));(g)[0X3_Cff]=(l);end;return 0X1E46,l;elseif l==17 then(e)[0B1011]=(m.readi16);if not(not g[10272])then l=(g[0X2820]);else l=(753657214+((w.Qp(g[0X65__9B]))-g[6506]+g[0xE77]-w.g[0X8]));(g)[0X2820]=l;end;return 7750,l;else if l~=107 then else e[0B1101]=m.readu16;if not g[0X2652]then g[0x1__18_9]=-4294967331+((w.Op((w.ap(w.g[0X6],(g[0X0196A])))))+w.g[0x06]+g[3703]);l=0B101110+(w.Qp((w.Qp(g[2092]-w.g[1]+g[15615]))));(g)[0X2652]=(l);else l=g[0X2652];end;return 0X1E46,l;end;end;return nil,l;end,rv=function(w,w,g,m)(m)[w]=g;end,m=function(w,g,m,l,e)l=(0X30);while true do if l==0x4f then g[22]=(function(h,i,F,p)if i>F then return;end;p=F-i+1;if p>=8 then return h[i],h[i+0B1],h[i+2],h[i+0X3],h[i+0X4],h[i+0X5],h[i+6],h[i+0B1_11],g[0b1_0110](h,i+0B1000,F);elseif p>=0B111 then return h[i],h[i+1],h[i+0x2],h[i+3],h[i+0X4],h[i+0X05],h[i+0B1_1_0],g[22](h,i+0x7,F);else if p>=0x6 then return h[i],h[i+0B1__],h[i+0X2_],h[i+0B11],h[i+0X4],h[i+0X005],g[0X16](h,i+6,F);elseif p>=5 then return h[i],h[i+0X1],h[i+0x2],h[i+3],h[i+0B1_00],g[22](h,i+5,F);elseif p>=0B10_0 then return h[i],h[i+0x1],h[i+2],h[i+0x3__],g[0b1011_0](h,i+4,F);else if p>=0B11 then return h[i],h[i+1],h[i+0X2],g[0X16](h,i+0x3,F);else if not(p>=0x2)then return h[i],g[0X16](h,i+1,F);else return h[i],h[i+0X1],g[22](h,i+0X2,F);end;end;end;end;end);break;else(g)[18]=(e[w.O]);g[0X13]=(e.writeu32);(g)[0X14]=(e.copy);(g)[0X15]=w._;if not m[30883]then l=(-4294907865+(w.ap((w._p(m[24126]+m[2092]))-w.g[0B1],(m[0X196A]))));(m)[0X78A3]=l;else l=m[30883];end;end;end;(g)[0X17]=w.w;g[0B11000]=(nil);g[0X19]=(nil);return l;end,Gv=function(w,w,g)w=g[2526];return w;end,Az=function(w,w,g,m,l,e,h,i)w=nil;m=(nil);g=nil;i=(nil);h=0B101000_1;repeat if h<=43 then g=e[0X2F]();i=e[0x2f]();break;elseif h~=0X7C then w=e[0b101111__]();h=0b1111100;continue;else h=(43);m=e[47]();continue;end;until false;l=(nil);return m,l,g,w,h,i;end,hv=function(w,w,g,m)if m==0b1110010 then w[1][16]=(g);return 0X87_0_C;else w[0X1][0X3]=(w[0b111]);return 7201;end;return nil;end,nv=function(w,g,m)g=-59405+((w.Ep(m[30651]+m[24781]>m[0X7085]and m[21016]or m[9810],m[31837]))+w.g[1]);(m)[29888]=g;return g;end,Kv=function(w,w,g)g=0b1__1100101_+(w[15222]-w[0X6__d54]-w[0X6caB]+w[23061]-w[0X7085]);w[31498]=g;return g;end,Sv=function(w,w,g)g=w[0X67a5];return g;end,qv=function(w,w,g)g[w+0X3]=0X8;end,fv=function(w,w,g)w=g[0X2a]();return w;end,Wz=function(w,w,g,m)m=(#g[0x2B]);g[0B101011][m+0X1]=(w);return m;end,wv=function(w,w,g,m,l,e)e=(l[7][m]);g=#e;w=0x2A;return w,e,g;end,Ep=bit32.bor,c=function(w,g,m,l,e)local h;g={};(l)[0X1]=({});l[0B1_0]=w.r;l[0B11]=(nil);m=(nil);e=(0X7__C);while true do m,h,e=w:R(g,e,l,m);if h==0XEcc1 then continue;else if h==0X0098_6a then break;end;end;end;l[0b100]=w.a;l[0x05]=(nil);return g,e,m;end,a=string.gsub,Av=function(w,w,g)g=(w[0X3B76]);return g;end,Nv=function(w,g,m,l,e)local h,i;for F=0X7D,141,0x10 do h,e,i=w:Vv(g,l,e,F,m);if h==0x49__7D then continue;elseif h==-2 then return-0X2__,e,i;else if h~=-0X0_1 then else return-0B1,e;end;end;end;return nil,e;end,M=function(w,w,g,m)(w[0X8_])[m]=g(m);end,ov=function(w,g,m,l,e)g=(0Xe__);if l~=0B11001_1 then e=w:dv(e);else e=m[35]();end;return g,e;end,s=function(w,w,g)(g)[0X001e]=(nil);(g)[0X1f]=nil;(g)[0X20]=nil;g[0X21]=nil;w=(0X21);return w;end,Uv=function(w,w,g)g=(0b10000_);if w[0B101001]==w[0B11101]then if not(w[54]>w[0X24])then else return-0x1,g;end;end;return 11550,g;end,H=true,e=function(w,g,m,l,e,h)g[0X1A]=nil;m=(0X69);while true do if m==0b110100 then w:W(g,l);break;else m=w:S(h,m,g);continue;end;end;g[0X1B_]=w.d;(g)[0X1C]=w.o.yield;(g)[0B11101]=9007199254740992;for l=0X0,0XFF do w:M(g,e,l);end;return m;end,yv=function(w,w,g)g=(w[9542]);return g;end,Dz=function(w,g,m,l,e,h,i,F)local p;if l[10]then local I,L;for O=0X28,456,0x44 do if O>176 then if O>0XF4 then p=w:Mz(L,i,O,g,I);if p==0XdA0_5 then continue;elseif p==36286 then break;end;else if m~=0B11110_01 then else p=w:sz(l,m,e);if p==-0x01 then return-1;end;end;end;elseif not(O>40)then I=w:jz(l,I,h);continue;else if not(O>=0XB__0)then L=#I;else if m==0Xe6 then else if-m then w:Kz();return-1;end;end;continue;end;end;end;I[L+0X3]=(0b1011);else w:yz(l,F,g,h);end;return nil;end,yz=function(w,w,g,m,l)g[m]=w[0B111][l];end,j=function(w,w)local g;for m=103,0X10b,0b110_1101 do if m==212 then return-2,g;else if m~=0x67 then else g=w[13](w[0X1F],w[0b1_1]);(w)[3]=w[3]+2;end;end;end;return nil;end,qz=function(w,g,m,l)if m>0X18 then m=0X18;g=l[0b101110__]();if not(g>=l[0B100101])then else return-0x2,m,g,(w:pz(g,l));end;return 0Xb69F,m,g;else if not(m<0x5D)then else return-0B10,m,g,g;end;end;return nil,m,g;end,Xz=function(w,g,m)g=(-0x17+(((w.wp(m[0X60cd]+m[0x196a]))==m[0X1A0E]and m[0X78A3]or m[0X777c])<=m[30883]and m[27819]or m[23061]));m[25712]=(g);return g;end,Sz=function(w,w,g,m)(w)[g]=g+m;end,Pz=function(w,g,m,l,e,h,i,F,p,I,L,O)local r,Z;for U=0B1010100,584,0X64 do if U==0X180 then L=w:Zz(L,i,g);else if U==0X1E4 then m=w:Uz(i,g,m);continue;elseif U==184 then e=g[33](i);continue;else if U==584 then F=g[0X21](i);elseif U==0X54 then i=(g[0X2e]()-57633);else if U==284 then h=g[0B10_0001](i);end;end;end;end;end;O=nil;l=nil;I=(0X2D);while true do if I<103 and I>0b110001 then(p)[0x8]=(e);break;else if I<0X2D and I>0X1_A then I,l=w:Rz(i,l,g,I);continue;elseif I>0X28 and I<0x31 then I,O=w:cz(g,i,I,O);continue;elseif I<40 then I=w:hz(I,p,l);continue;elseif I>0X2D and I<0B1_011100 then p[0X9]=h;I=0b1011100;continue;else if I>0X5C then r,I,Z=w:Cz(g,I);if r==-0x2 then return e,I,F,h,l,m,i,L,-0B010,O,Z;end;end;end;end;end;(p)[7]=L;return e,I,F,h,l,m,i,L,nil,O;end,mz=function(w,w,g,m)(m)[w]=(g);end,zv=function(w,w,g)w=g[44]();return w;end,xv=function(w,w,g)w=g[25767];return w;end,u=string.sub,P=function(w,g,m,l,e,h)local i;l[0X006]=(nil);(l)[0B111]=nil;h=nil;l[0X8]=(nil);l[0X9]=nil;m=(0X6_5);repeat if not(m>0X32)then if m<=0X0 then(l)[0X6]=(g[w.q]);if not e[31169]then m=w:C(e,m);else m=(e[0X79__C1]);end;continue;else h=(w.Q.char);(l)[0X8]=({});if not(not e[0X5E3E])then m=e[24126];else e[28805]=-0X76__27bF7+(((w.qp(w.g[0X1]~=w.g[5]and w.g[2]or e[31169],(e[6506])))>w.g[0B11__0]and w.g[0b110]or w.g[5])+e[0xe77]);m=-4294967140+(w.Op((w.g[3]~=m and e[0x0e77]or e[31169])-e[0Xe77]+m));(e)[0X5e3e]=(m);end;end;else if not(m>0X5F_)then l[0B0111]=w.w;if not(not e[0X82C])then m=(e[2092]);else m=w:T(m,e);end;else i,m=w:h(l,m,g,e);if i==32319 then break;elseif i==0XDe60 then continue;end;end;end;until false;return m,h;end,d=bit32.bxor,Ev=function(w,g,m,l,e,h,i,F,p,I)if I==78 then e[43][h+0X002]=F;e[43][h+0X3]=(l);elseif I==48 then h=#e[0X2b];g=0B11101010;return h,52251,m,g;elseif I==0B111_010 then if i~=0XE6 then m=w:gv(e,g,m);end;else if I==68 then(e[0X2B])[h+0X1]=(p);return h,0Xcc1b,m,g;end;end;return h,nil,m,g;end,Cv=function(w,g,m)m=0B1000;g[0X17]=w.w;return m;end,vv=function(w,w,g,m,l,e)e=36;m=(l[7][g]);w=(#m);return m,w,e;end,O="r\101adf\z  64",g={59376,2127795632,1090762,2517572326,1630453359,123894851,304676476,753657198,1490924229},G=function(w,g,m,l,e)local h;e=(0b1000_1);while true do h,e=w:n(l,m,e,g);if h==7750 then continue;else if h==0X6bc__3 then break;end;end;end;(g)[0b1111]=(nil);(g)[0x10]=(nil);e=(0X2);repeat if e>0X2 then g[0X010]=(m.readu32);break;else g[15]=2147483648;if not l[27988]then e=(61+((w._p((w.Ep(l[0Xe77],l[4489]))))-w.g[0x3]~=l[9810]and l[10272]or e));l[27988]=e;else e=(l[0x6D54]);end;continue;end;until false;return e;end,Op=bit32.bnot,Xv=function(w,w,g,m)g[w+0X0__01]=m;end,v=function(w)local g=w[0];return function()local w=27143;local m=g[1][g[3]];w=w*m;m=9063165;w=w+m;m=16777216;w=w%m;g[1][g[3]]=w;end;end,Mv=function(w,g,m,l)if not(m>=0Xe)then l[0X1][0B0__11100]=(w.i.bxor);if not(not g[0X5218])then m=g[0X5218];else m=w:Wv(g,m);end;else l[0b1][0B1000]=l[0B100111];if not(not g[13300])then m=(g[0x33f4]);else g[20163]=-0X1228FDd4__+(w.wp((w.bp((w.Qp(g[31837]))))+w.g[0X7],g[0X3B76]));m=(-4294967285+((w.Op((w.Qp(m))+g[30651]))+g[0X5218]));g[13300]=(m);end;end;return m;end,Zz=function(w,w,g,m)w=m[0X21](g);return w;end,Ez=function(w,w,g,m)w+=((m>0B01111111 and m-128 or m)*g);return w;end,Qp=bit32.countrz,Bv=function(w,g,m,l,e)m[0B1][0X1]=(g);if not(not l[0X64a7])then e=w:xv(e,l);else e=-4294967361+((w.Op((w.pp((w.Qp(l[27819])),(l[23061])))))+l[31169]);l[0X0064A7__]=(e);end;return e;end,T=function(w,g,m)(m)[26011]=-2127795545+(w.pp((w.qp((w.wp(m[3703]-m[6506],w.g[0X2])),(m[6506]))),(m[0X1__96A])));g=0X30+(w.Qp((w.bp(w.g[0B1]+m[3703]-w.g[0X5],w.g[5]))));(m)[2092]=(g);return g;end,X=function(w)local g,m,l,e,h,i=({});e,i,h=w:c(e,h,g,i);local F;i,F=w:P(h,i,g,e,F);w:A(g);i=w:G(g,h,e,i);w:t(g,h);i=w:m(g,e,i,h);i=w:e(g,i,h,F,e);i=w:s(i,g);i=w:D(e,g,i);w:x(g);i=w:bz(i,g,e);i=w:Hz(g,e,i);local F,p,I;i,p,I,F=w:bv(I,F,g,p,i);h=nil;p,I,i,F,h=w:Dv(p,g,e,i,h,I,F);i=5;repeat if not(i>0X9)then m,h,i,l=w:Yp(g,i,h,e);if m==0x8618 then break;elseif m==-0B10 then return l;elseif m~=-0X1 then else return;end;else if not(i>0X20)then if F==g[0B100110]then else(g[0x1])[14]=(p);(g[1])[0B110]=(h);(g[1])[0X7]=g[41];end;if not(not e[27752])then i=(e[0x6_c6_8]);else i=(0B1110001+((w._p((w.rp(e[0X2820],(e[0X46a4])))-e[0X2E97]))-e[2092]));e[27752]=i;end;continue;else i=w:Bv(F,g,e,i);continue;end;end;until false;i=(0X5C);repeat if i>0XB then(g[0B1])[10]=(g[0X37]);if not e[0x19da]then(e)[8049]=0x08+((w._p(e[0X002e97]-e[11535]+e[0X46a4_]))+e[0x67A5]);(e)[4636]=-0X10A504+(w.wp((w.wp(w.g[0x3],e[26533],e[0X4ec3]))+e[30883]+e[28805],e[31436],e[26533]));i=(-0X46+(((i~=e[0X79c1]and w.g[0B111]or e[13300])-e[0X6470]<=e[1446]and e[0X82c]or i)==e[0X5e3e]and i or e[0X7_4C0]));(e)[6618]=i;else i=(e[0x19Da]);end;else if not(i<0X5C)then else m=w:gp(g,I,h);return w.U(m);end;end;until false;end,uv=function(w,w,g,m)g=w[0X23]()~=0;m=(0X2__3);return m,g;end,_v=function(w,w,g,m)m[0x17]=({});g=(m[0X2E]()-0X12__5C5);w=nil;return g,w;end,Lv=function(w,w,g)g=w[0B101101]();return g;end,Yz=function(w,w)local g,m;for l=2,0X015C,0x66 do if l>0B1101000 and l<0X13_4 then elseif l>0B1100_1110_ then return-2,m*w[0X0026]+g;else if l>2 and l<0XCE then if m==0 then return-0X2,g;else if not(m>=w[15])then else m-=w[0B100110];end;end;else if not(l<0X68__)then else g,m=w[42](),w[0x2a]();end;end;end;end;return nil;end,U=unpack,bp=bit32.band,Iz=function(w,g)local m,l,e,h=(g[46]());for i=118,510,0X79 do l,h,e=w:zz(h,m,g,i);if l==44537 then continue;else if l~=-2 then else return-0X2__,e;end;end;end;return nil;end,Kz=function(w)return;end,_z=function(w,g,m)(g)[0X4c19]=-2127795811+((w.rp(g[0x5A15]>w.g[3]and g[0X3CFF]or g[4489],(g[30588])))-g[24781]+w.g[0x2]);m=(-2127795608+((w.wp(w.g[0X2]+g[11535]-g[0X06470],g[27819],g[30883]))+g[15495]));g[0X3722]=m;return m;end,Dv=function(w,g,m,l,e,h,i,F)local p;repeat if e<98 and e>0X30 then g,e=w:Ov(l,e,g);elseif e>79 then i=F();break;else if e<0x4f then F=(function()local I;I=nil;local L,O,r;O,r=w:_v(r,O,m);local Z,U,B;I,r,B,U,Z,L=w:Rv(r,U,B,O,m,Z);if I==-0X2 then return L;else if I==-0X1 then return;end;end;m[0X2b]=m[33](Z*0X3);O=(nil);U=(0x72__);repeat if not(U>0X29)then U=0B1110100;for T=0B1,#m[0X2__b],0X3 do(m[0X2b][T])[m[0X2B][T+0B1]]=(B[m[0X02B][T+0X2]]);end;continue;else O,I,U=w:Tv(O,Z,r,m,B,U);if I==0x8384 then break;end;end;until false;U=0X66;while true do I,U,L=w:Pv(U,m,O);if I==0X23__61 then continue;else if I==-2 then return L;end;end;end;end);if not l[0x3b76]then e=(-3990290626+((w.Op((w.bp(w.g[7]))))+l[25712]-l[3016]));(l)[15222]=(e);else e=w:Av(l,e);end;end;end;until false;m[1][0X14]=w.bp;e=(0X9__);while true do if not(e>0X2b_)then if e<=0B1110 then if not(e<=7)then e=w:Mv(l,e,m);else m[1][0X16]=w.N;if not(not l[26533])then e=w:Sv(l,e);else e=58+(w.ap((w.qp((w.rp(l[30883]-l[0x3B76],(e))),(l[0x196A]))),(l[4489])));l[26533]=(e);end;end;else if e>35 then if e==0x26 then(m[0X1])[0B1101_1__]=w.F;if not l[12001]then e=w:ev(e,l);else e=l[12001];end;continue;else e=w:sv(e,m,l);end;else if e==0B100011 then(m[0X1])[0x1_8]=w.L;if not(not l[31498])then e=(l[31498]);else e=w:Kv(l,e);end;continue;else(m[0b1])[0X1__1]=w.g;if not(not l[9542])then e=w:yv(l,e);else e=w:jv(l,e);end;end;end;end;else if e<=77 then if not(e<=0x3_a)then if e>72 then m[0x1][0b11001]=w.Qp;if not l[30651]then e=(0X6+((w.Ep(l[0X46A4_]))-l[0xbC8]+l[0X2251]<=l[26011]and l[15495]or w.g[1]));(l)[0X77bb]=e;else e=l[30651];end;else m[0X1][0B10_111]=w.J;(m[0b1])[0X15]=w.V;if not(not l[2526])then e=w:Gv(e,l);else e=-0b110010_0+((w.pp((w.wp(w.g[1],l[3703],l[0x3c87]))-l[8785],(l[0x46A__4])))<l[8785]and l[0XE77]or l[15615]);l[0X9DE]=(e);end;end;else m[0X1][0x1a]=w.Z;if not(not l[0X74C0])then e=l[0x74C__0];else e=w:nv(e,l);end;continue;end;else p,e=w:kv(l,e,m);if p==18372 then continue;elseif p==0XA9b9 then break;end;end;end;end;h=nil;return g,i,e,F,h;end,uz=function(w,w,g)g=w[25011];return g;end,Rz=function(w,w,g,m,l)g=m[0X21](w);l=(0x67);return l,g;end,dz=function(w,w,g,m)(g[0B10100__])(m,0,g[31],g[3],w);end,J=bit32.lshift,jv=function(w,g,m)m=(-0X8__+((w.Ep(g[0X4C19]+g[31169],g[2526]))-g[25011]+g[15346]));g[9542]=(m);return m;end,R=function(w,g,m,l,e)if m<=43 then e=buffer;return e,0X986A,m;else l[0X3]=0B0;if not g[0Xe77]then m=(-1998736779+((w.Ep(w.g[8]-w.g[0b101],w.g[1],w.g[0X6]))+m-w.g[0B1001]));(g)[3703]=m;else m=(g[0XE77]);end;return e,0XECC1,m;end;return e,nil,m;end,Wv=function(w,g,m)m=-0x612ebE_6a+((m+g[31837]-g[9810]==g[0X372_2]and g[0X8__2__c]or g[0X78a3])+w.g[0X5]);(g)[21016]=m;return m;end,cz=function(w,w,g,m,l)l=w[0X21](g);m=0x28;return m,l;end,k=function(w,w,g)g=(w[1446]);return g;end,iz=function(w,g,m)g=(-0X47+((w.rp((w.ap(w.g[0X6],(m[23061]))),(m[23061])))+m[25712]>=m[1446]and m[9810]or m[0X5a6__]));m[18084]=(g);return g;end,L=bit32.rrotate,I=select,V=bit32.bnot,Ov=function(w,g,m,l)l=function(...)return(...)();end;if not(not g[31837])then m=(g[31837]);else m=(0B1001101+((w.Qp(g[30588]-w.g[0X1]))+g[0x4__C19]-g[0X60CD]));g[31837]=m;end;return l,m;end,pv=function(w,g,m,l)if not(g)then else local g=(0x43);while true do if g<0X46 then(l)[0B110000],l[0B1111]=l[0X24],((0X16 and 0x90)/-0X47);g=(0B100_0__110__);continue;else if not(g>0b1000011)then else m=w:av(m,l);break;end;end;end;end;return m;end,C=function(w,g,m)m=(-0X5_8DDb26_a+(w.bp((w.Qp((w.ap(w.g[0X2],(g[6506])))))+w.g[9])));g[0x79C1__]=m;return m;end,f=false,vp=function(w,w,g)w=g[15341];return w;end,Qv=function(w,g,m,l,e,h,i,F,p,I,L)local O;h[5]=(F);(h)[0B100_]=(m);for r=0B1,60,0X2A do if r>0X1 then for Z=1,i,0b1 do local U,B,T,V,M,y;B,y,T,U,M,V=w:Az(U,T,B,y,L,M,V);local x,n,C,P;n,C,x,P=w:nz(n,P,C,x);local R,a;a,n,y,R,M,x,C,P=w:kz(n,R,a,M,C,V,x,F,T,Z,P,U,B,y);(l)[Z]=R;M=0X61;while true do if M>0x3b then if M==0X4c then m[Z]=(P);M=(0x3__B);continue;else e[Z]=(C);M=(0X4c);end;else if n==2 then if a==0X096 then else l[Z]=(R);end;elseif n==0B100 then w:Sz(l,Z,R);elseif n==1 then T=nil;for F=0B010010__,130,112 do if F==0B10010 then T=w:Wz(p,L,T);else if F==0B1000_0010 then L[0B101011][T+0x2__]=(Z);(L[0B101011])[T+0B11]=R;end;end;end;elseif n==0b111__ then if a==0Xe6 then O=w:Dz(Z,a,L,n,R,h,p);if O==-1 then return-0X1,i;end;end;else if n~=0X3 then else l[Z]=(Z-R);end;end;break;end;end;if y==0X3 then e[Z]=Z-C;elseif y==0x001 then U=nil;for l=61,0X4f,0B1001 do if l>0x3d and l<0B1_0_01__11_1_ then w:xz(U,g,L);continue;else if l<0B1000110 then U=(#L[43]);continue;else if not(l>0X46)then else(L[0x2b])[U+2]=Z;L[0x2B][U+0X3]=C;end;end;end;end;elseif y==0x2 then e[Z]=C;elseif a~=0XE6 then i,x=a,-(-0X98);while 0X59*L[0X1]do R=0b11011;while true do P,O,R=w:lz(P,L,a,R);if O==0xDB04 then break;else if O==0Xf9f9 then continue;end;end;end;end;else if y==0x7 then O,C=w:Yv(a,Z,h,C,i,n,g,L);if O~=-0X1 then else return-0x1,i;end;else if y==4 then(e)[Z]=Z+C;end;end;end;if x==0x1 then V=(nil);n=(nil);for g=0x30,0X4e__,10 do V,O,i,n=w:Ev(n,i,P,L,V,a,Z,I,g);if O~=52251 then else continue;end;end;elseif x==0x2 then w:rv(Z,P,m);elseif a==0X5c then x=w:pv(a,x,L);else if x==4 then(m)[Z]=Z+P;else if a==121 then if a then return-0B10_,i,a;end;elseif x==0X3 then(m)[Z]=(Z-P);else if x==0B111 then if L[10]then U=nil;R=nil;T=(0X37);while true do if T<55 then if a==0B1010011 then else for g=0b10,0X5e_,0X2e do if g<0b110000 then U[R+1]=(h);else if g>0B1100_00 then w:qv(R,U);else if g<0X5__E and g>0B10 then(U)[R+2]=Z;end;end;end;end;end;break;else if not(T>0X2A)then else T,U,R=w:wv(T,R,P,L,U);end;end;end;else I[Z]=L[0X7__][P];end;end;end;end;end;end;break;else if not(r<43)then else(h)[11]=p;continue;end;end;end;return-2,i,h;end,Oz=function(w,w,g,m,l)if l>=0X7e then m=w[0B11010](w[0B11111],w[0X3],g);return 55463,m,g;else g=w[0x2_e]();end;return nil,m,g;end,Uz=function(w,w,g,m)m=g[0X21](w);return m;end,gv=function(w,w,g,m)while g do m,w[53]=-(0x5D<0X90),(w[0x31]);end;return m;end,Yv=function(w,g,m,l,e,h,i,F,p)if g~=0B1110_0110 then local I=(0X52);while true do if I==9 then return-0B1,e;else if I~=0X52 then else I=0X9;p[0X37],e=g,(p[32]);end;end;end;end;if i==p[0B1__1__0110]then return-0b1,e;elseif g==0xA5 then if h/(0B1000101__1-0XF3)then p[49]=(-(0X1B~=0B11101010));(p)[0X24]=(0Xed);end;else if not(p[10])then F[m]=(p[7][e]);else local g,h,i=0X19;repeat if g==0B100100 then w:Xv(i,h,l);break;else if g~=0X19 then else h,i,g=w:vv(i,e,h,p,g);continue;end;end;until false;(h)[i+0x2]=m;(h)[i+0B11]=(0b10);end;end;return nil,e;end,lv=function(w,w,g)if not(w[0Xf])then else return-0X2,g,w[0x31];end;g=33;return 0XA250,g;end,Hz=function(w,g,m,l)g[0X34]=(nil);(g)[53]=(nil);l=0X4D;while true do if l==0X4D then g[0b11_0010]=function()local e,h,i;for F=0B1101110,0xD7,0B10000 do e,i,h=w:Oz(g,h,i,F);if e~=0X00d8a7 then else break;end;end;g[3]=(g[0b11]+h);return i;end;if not m[14114]then l=w:_z(m,l);else l=(m[14114]);end;continue;elseif l==0X7 then g[0X34]=w.i.rshift;if not m[25011]then l=(-0X5+((w.pp((w.bp(m[11535])),(m[6506])))-m[8785]+m[0X78a3__]));m[0X61b3]=l;else l=w:uz(m,l);end;continue;elseif l==58 then(g)[0X35]=function()local e,h;e,h=w:Iz(g);if e==-2 then return h;end;end;break;else if l~=0X0048 then else(g)[51]=(w.i.band);if not m[18084]then l=w:iz(l,m);else l=w:fz(l,m);end;continue;end;end;end;return l;end,bv=function(w,g,m,l,e,h)l[0X36__]=(function(...)local i=l[0X22]("\35",...);if i~=0X0 then else return i,l[0B110__0];end;return i,{...};end);(l)[0X3__7]=(function(i,F,p)local p=(i[3]);local I,L,O,r,Z,U,B,T=i[0X2],i[0X8],i[0X4],i[0x7],i[0Xb],i[0x9],(i[0b101]);T=function(...)local V,M,y,x,n,C,P,R,a=l[0x21](p),0,0B1,(getfenv()),(0X1);local p,E,Q,v,K,k,_,z,c=0b1;while true do local W=B[n];if W>=0X56 then if not(W<0x81)then if W>=0x97 then if not(W<0XA2)then if not(W<0xA7)then if W<170 then if W>=0Xa8 then if W==0XA9 then a=r[n];else(V)[O[n]]=V[U[n]]~=V[r[n]];end;else c*=z;end;else if W>=0X0Ab then if W==0xA__c then local N,j=O[n],(U[n]);y=(N+j-0X1);for j in V do if not(j>y)then else V[j]=(nil);end;end;if E then for j,X in E do if j>=0X1 then(X)[1]=(X);X[0B10]=(V[j]);X[0b11]=(0X2);E[j]=(nil);end;end;end;return V[N](l[25](V,y,N+1));else(a)[c]=(_);end;else(V)[U[n]]=V[r[n]]//L[n];end;end;else if W>=0xA4 then if W<0Xa5 then _=(V);else if W~=0xa6 then(V)[U[n]]=(V[r[n]]/L[n]);else V[U[n]]=(V);end;end;else if W==0XA3 then c=(c[z]);z=(L[n]);else(V)[O[n]]=V[U[n]]%Z[n];end;end;end;else if not(W<0B10011100)then if not(W<0X9_f)then if W<160 then _=x;a=(L[n]);c=I[n];else if W==0B101000_01 then z=(V);C=r[n];else(V)[U[n]]=V[O[n]]==Z[n];end;end;else if W<157 then z=(r[n]);else if W~=0X9E then local N,j,X,s,o,t,d,D,G=21,23,0B1101111__;repeat if X==0X4 then d=d[G];break;else if X==0X79_ then s*=d;d=l[1];G=0X14;X=(-3825205219+((l[0x01][0x16]((l[0x00_1__][0X19](X))>O[n]and W or X,O[n]))-O[n]));continue;elseif X==0X2 then s=0x0;d=4503599627370495;X=0B1111__001+((X==X and X or W)+X-X-X);else if X~=111 then else D=0X71;X=(-0X001e+(l[0B1][0X13]((l[0X1][0B11001]((l[0X1][0X1B](X,O[n],X))+O[n])))));end;end;end;until false;G=(l[1]);X=(0B110100);while true do if X==6 then o=l[0B1];break;else if X==0X3 then G=(G[o]);X=(-60817402+(l[0B1][0X16]((l[0X1][0B10111](W+X+O[n],O[n])),O[n])));else if X~=0X34 then else o=24;X=-0B11__10__1+(l[0X1][0x19]((l[0x1][0X1a]((l[0B01][19](W))+O[n],O[n]))));continue;end;end;end;end;X=(0X00a);while true do if X<0X61 then o=o[N];X=0B001110011+((l[0B1__][20]((l[0x1][0b10101](X))<X and X or W,X,W))-O[n]);continue;else if not(X>10)then else N=l[1];break;end;end;end;local S,b=(0X15);X=(62);while true do if X>32 then N=(N[S]);X=0X05+(((l[0x1][0x1b](X+O[n],O[n]))==X and O[n]or W)-W);continue;elseif X<0X0020 then S=l[0b1];X=-2684354527+(l[0X1][22]((l[0B1][0B11010__](O[n]+O[n],(X)))-O[n],O[n]));continue;else if X<0X3E and X>5 then t=0x16;break;end;end;end;S=(S[t]);t=(l[0B1]);X=112;while true do if X>0XF and X<0b1000_10 then j+=b;break;else if X<0X70 and X>0X19 then b=(O[n]);X=(-0B1__1_1100+((l[0X1][0X1c](W-O[n],O[n]))-X-X));continue;else if X<0B1__1001 then j=(O[n]);X=(-4294967253+(l[1][21]((l[0b1][0b10100](W+O[n]>X and O[n]or X,W,X)))));else if X>0X22 then t=t[j];X=(-0XB+((O[n]>=O[n]and X or X)+X-W==X and O[n]or O[n]));end;end;end;end;end;b=(O[n]);X=0X66;repeat if not(X<0b1100__110)then t=t(j,b);j=W;X=-0X73+(((l[0B1][27](W+W))~=O[n]and O[n]or X)+X);continue;else t-=j;break;end;until false;j=(O[n]);X=0B1111101__;repeat if X<125 and X>55 then N=N(S);X=-0X4Ec6+(l[1][0X00__1b]((l[1][0B11000](W+W,O[n]))-X,W,X));elseif X>0X038 then S=S(t,j);X=-0X65+(((l[1][22](X,O[n]))-X>=W and W or O[n])>W and X or W);continue;else if X<0x38 then o=o(N);N=(O[n]);break;end;end;until false;G=G(o,N);X=(0X1);while true do if X==0B1 then o=W;X=0X85+((O[n]-O[n]+X<=W and X or X)-O[n]);continue;elseif X==108 then d=d(G,o);s+=d;X=(-223+(((l[0X1][0x17](X,O[n]))-X>X and W or X)+W));continue;elseif X==91 then D+=s;X=-4294967037+(l[1][27]((l[1][0X1A]((l[0b1][0B11001](W)),O[n]))-W,X));else if X==126 then(B)[n]=D;X=-314+(l[1][0X001c_](X+W+X-O[n],X,X));continue;else if X==0X45 then D=(V);break;end;end;end;end;s=O[n];X=(0x033);while true do if X~=0X76 then d=(U);X=0X00fA+(((l[0x1][0b11001](X))<=W and X or X)-O[n]-W);continue;else(D)[s]=d;break;end;end;else y=O[n];for N in V do if not(N>y)then else(V)[N]=nil;end;end;(V)[y]=V[y]();for N in V do if not(N>y)then else V[N]=nil;end;end;end;end;end;else if not(W>=0X99)then if W==0B10011000 then _=(y);a=(0B1);_-=a;else(V)[U[n]]=(V[r[n]]+V[O[n]]);end;else if not(W<0B10011010)then if W==0X9__B then V[O[n]]={};else local N,j,X,s=(5);while true do if N>0X9 then if N==0X20 then s=0X0;N=0B101100+((l[0B1][0x1b]((l[0b01][0x19_](N)),U[n],r[n]))+r[n]+N);else X=(4503599627370495);N=(-0B10010001+((l[0b1][21](U[n]-r[n]-r[n]))>N and r[n]or W));continue;end;else if not(N>0X5)then j=(0X32);N=(-4294967263+(l[0x1][0B101_10]((r[n]~=W and U[n]or N)-r[n]-U[n],U[n])));continue;else s*=X;break;end;end;end;local o,t,d,D,G=0x00__14__,0X14;N=0B11101_00;repeat if N>0x46 then if N==0X6d then d=l[0B001];break;else X=l[0X1];N=(-4294967170+(l[1][0B11__000]((l[0X1][0B10101](N-N+N)),r[n])));continue;end;else if N>67 then X=(X[d]);N=0X6D+(l[0X1][25]((l[0x1][19](U[n]+N))+N));continue;else d=27;N=(0X45+(l[1][0X14](U[n]-N-U[n]>N and N or U[n],N)));continue;end;end;until false;local S;N=0x74;while true do if N>70 then if N<116 then S=(0B10101);D=D[S];break;else D=0B10100;N=0b1000010+((l[1][0X16](N,U[n]))+r[n]-N-N);end;else if N<70 then d=(d[D]);N=(0X45+(l[1][0X19]((l[1][0X15]((l[1][0B11000_](r[n],r[n]))+r[n])))));else D=(l[0B1]);N=(-0B10__000010+((l[1][0B11100](W))-N+r[n]+W));continue;end;end;end;S=(l[1]);S=(S[t]);t=l[0X1];N=(0X3A_);while true do if N==0x2_b then t=t(o,G);break;elseif N==81 then o=r[n];N=(-0x6F+((l[0X1][28](W+N+N))-N));continue;elseif N==0X7c then G=(W);N=0X2b+(l[0b1][0X1_4]((l[1][0X19]((l[0X1][0b10100](W))-r[n])),W));else if N~=0X3a__ then else t=(t[o]);N=0Xeb+(N-N+N-W-N);continue;end;end;end;o=U[n];G=W;N=(0B100011);while true do if N==0B100110 then t=B[n];N=(0b1001100+(l[0X1][27]((N<N and U[n]or N)+r[n]-N,U[n])));elseif N==0X4d then S=(S==t);break;else if N~=0x23 then else S=S(t,o,G);N=-40+(l[0X1][0B101__10]((l[0X1][0X1B]((l[0B1][22](r[n],r[n]))+N,N)),U[n]));end;end;end;N=(0X38);while true do if N<0b111000 and N>0B101_010 then if not S then S=W;end;N=0B101010+((l[0b1][0b10100]((l[0b1][27](W,U[n]))-r[n],W))-W);continue;else if N>0X37 then if not(S)then else S=W;end;N=-0X1+((l[0X1][27](U[n]-N,U[n]))-W>=N and N or N);continue;else if N<0X37 then t=r[n];break;end;end;end;end;S=S<=t;N=(0B1000100);while true do if N<0X53 and N>56 then if S then S=r[n];end;N=0b10100__01+(l[0X1][0X16]((l[0x1][0X15]((l[0X1][0x19](N))))>=r[n]and r[n]or N,U[n]));continue;elseif N<56 then if not(S)then else S=(W);end;N=(0X67+((l[0X1][20](N+N,W))-W<=W and N or N));elseif N<125 and N>0x44 then if not S then S=W;end;t=(B[n]);S=S<t;N=(-4294967202+((l[0X1][0X15]((l[0X1][25](U[n]))<W and W or N))+N));continue;elseif N>0x16 and N<0B1000100 then D=D(S);break;else if not(N>0X53)then else if not(not S)then else S=(W);end;N=-348+((U[n]+W==r[n]and N or N)+W+N);end;end;end;S=(U[n]);d=d(D,S);D=r[n];S=r[n];X=X(d,D,S);N=(0x37);while true do if N==55 then s+=X;N=(0B101001+(l[1][0X19]((l[0X1][0X16](N-N+r[n],r[n])))));else if N==42 then j+=s;break;end;end;end;B[n]=(j);N=(0X6f);while true do if N>0X4 then if not(N<=0X13)then if N==0B1111001 then X=(V);d=(r[n]);N=-4294967291+(l[0x01][0b10101]((l[0X1][26](N+N<N and N or r[n],U[n]))));else j=V;N=(12+((l[0B1][0B11011](W-U[n],W,N))-N-W));end;else d=L[n];break;end;else if not(N<0X4__)then X=(X[d]);N=0Xf+((l[0b1][0B1__010_1_](r[n]-N))+U[n]>=N and N or N);else s=U[n];N=-0x3ffFff__88+(l[0b1][24]((l[0X1][27]((l[0B1][23](N==W and r[n]or N,U[n])),U[n])),(N)));end;end;end;N=118;repeat if N==0b10__11101 then j[s]=(X);break;else if N==0X76 then X=X[d];N=(-0x1a+(l[0X1__][28]((l[1][27]((l[0x1][21](N))==r[n]and N or N,r[n],N)))));end;end;until false;end;else if not(not(V[U[n]]<=Z[n]))then else n=O[n];end;end;end;end;end;else if W<0X8c then if W<0X86 then if W>=131 then if W>=132 then if W~=0X85 then _[a]=(c);else local N=(Z[n]);local j=(N[0X1]);local X=#j;local s=(X>0x0 and{});local o=l[55](N,s);V[O[n]]=(o);if s then for t=0X1,X do N=j[t];o=N[0X1];local j=(N[0x3]);if o==0X0 then(s)[t-0X1]=F[j];else if o==0X2 then if not(not E)then else E={};end;local N=E[j];if not N then N=({[0B1]=V,[0X3]=j});(E)[j]=(N);end;s[t-1]=N;else if o==0X1 then(s)[t-0B1]=(V[j]);end;end;end;end;end;end;else _=(V);a=O[n];c={};end;else if W==130 then y=_;for N in V do if N>y then V[N]=(nil);end;end;else _=r[n];y=(_);for N in V do if not(N>y)then else(V)[N]=(nil);end;end;end;end;else if not(W>=0x089)then if W>=135 then if W==0X88 then c=c(z);_[a]=c;else a=a[c];end;else for N=O[n],r[n]do(V)[N]=(nil);end;end;else if W>=0X8A then if W==0X8b_ then V[r[n]]=(l[0B1][U[n]]);else V[r[n]]=(l[0X34](V[U[n]],L[n]));end;else z=(r[n]);end;end;end;else if W>=0B10010001 then if not(W<148)then if not(W<0X95)then if W~=0X96 then local N={...};for j=0X1,U[n]do(V)[j]=N[j];end;else(V)[O[n]]=(l[0x33](V[r[n]],I[n]));end;else local N=(F[O[n]]);(N[0X1][N[3]])[V[U[n]]]=(V[r[n]]);end;else if not(W<0X092)then if W==0B01001__0011 then K={[0B10]=K,[0X4__]=R,[5]=P,[0X1]=k};y=O[n];local N=l[0x28](function(...)l[0X1C]();for j,X in...do l[28](true,j,X);end;end);N(V[y],V[y+0B1],V[y+2]);for j in V do if not(j>y)then else V[j]=(nil);end;end;P=N;n=U[n];else z=z[C];c=(c[z]);end;else V[O[n]]=(V[r[n]]+I[n]);end;end;else if W<142 then if W==141 then local N,j,X,s,o=(45);repeat if N==0B101101 then j=(-7);N=(-4294967396+((l[0b1][0B110_00]((l[0b1][0X1__5](W)),(0B0)))+W+W));continue;else o=0X0;X=(4503599627370495);o*=X;break;end;until false;N=0B1011011;local t,d;while true do if N<0B1111110 then X=(l[0x1]);N=0X7E+(l[0x1][19]((l[0B1][0b11000]((l[0X001][0X14](W,N,W))>=N and N or N,(0X4)))));continue;else if not(N>0X5b)then else s=25;break;end;end;end;X=X[s];N=(0X27);while true do if N<90 and N>0b11__100 then s=(l[0X1]);N=0X33+((l[0x1][0B10111]((W<=N and W or N)-N,(0X10)))>=N and N or N);elseif N>0B1011010 then t=B[n];N=(-4194388+((l[0X1][0x1a]((l[0X1][0b1010__0](W,W,N))-W,(0B1010)))+N));elseif N<0X27_ then d=W;break;else if N>39 and N<0x71 then t=0B10101;s=(s[t]);N=0B1110001+(((l[0X1][0X18](W,(0b10001)))-W<N and N or N)-N);continue;end;end;end;N=0B110_1110;repeat if N==0B1101__110 then t+=d;N=-4294953208+((l[0X001][0x16]((l[0X1][0b11100]((l[1][0X15](N)))),(7)))+N);else if N==0b011_1010__1 then d=B[n];t=(t>d);break;end;end;until false;if not(t)then else t=(W);end;N=(0b11__1101__);while true do if not(N>0x3D)then if not t then t=B[n];end;N=-0B1000+(l[1][0X14]((l[1][21]((l[0B1][0X15](N))))-W,W));continue;else d=W;break;end;end;t+=d;N=0X1f;while true do if N==0x29 then s=s(t);break;elseif N==0X1f then d=B[n];N=(113+(l[1][0B11010]((l[1][24]((l[0x1][0x15](W-W)),(N))),(N))));else if N~=0x72 then else t+=d;N=-100+(((l[0X1][0B11100](N-W,W))==N and W or N)<=W and W or W);end;end;end;N=0B100100;repeat if N>51 then s=W;X=(X>s);break;elseif N<0B110011 then t=(W);N=-4294966962+((l[0X1][0X15]((l[0b001][0X01__3](W))>W and W or W))-W);continue;else if N>0X2_4 and N<0X76 then s+=t;X=X(s);N=0X4F+((l[1][0B10__101]((l[0X1__][0X15](W))))-N-N);continue;end;end;until false;N=0B111010;repeat if N==0X51 then if not X then X=W;end;break;else if N==0X3a then if X then X=(W);end;N=-0X6ffFf__f2e+((l[0B1][0X18]((l[0B1][0X18](N+W,(0Xe))),(0B10__110)))-W);end;end;until false;o+=X;N=(0XF);repeat if N==34 then B[n]=(j);N=0x1B+((l[0x1][0x19]((l[0x1_][0X1C](N,N,W))-W))-N);elseif N==0b110011 then for X=j,o do for D=0X7a,0X0126,0B100_001 do if D==0xbC then(s)[t]=d;break;else if D==0x007a then s=(V);continue;else if D==155 then t=X;d=nil;end;end;end;end;end;break;elseif N==25 then j=(O[n]);N=(50+((l[0X001][0x1a]((l[0X001__][0x15](W<=N and W or N)),(N)))-W));continue;elseif N==0b111_1 then j+=o;N=(-0x3fFfffDE+(l[0x1][0X17]((l[0x1][0b1_0110](W-W<N and W or W,(N))),(N))));else if N~=0X24 then else o=(r[n]);N=(-0B11__110_10__+(l[0B01][0X1B]((l[0B1][0X1B](N-W<=W and N or N,N,W)))));continue;end;end;until false;else a=(L[n]);end;else if not(W>=143)then V[O[n]]=nil;else if W==0B10010000 then local N,j=O[n],V[U[n]];V[N+0X1]=j;V[N]=(j[Z[n]]);else local N=(false);P+=k;if k<=0 then N=(P>=R);else N=P<=R;end;if N then V[U[n]+0x3]=(P);n=(O[n]);end;end;end;end;end;end;end;else if not(W>=107)then if not(W>=0X6__0)then if not(W>=0X5b)then if not(W<0b1011000)then if not(W<0b1011001)then if W==0B1011010 then _=F;a=(U[n]);else y=(r[n]);for N in V do if N>y then(V)[N]=nil;end;end;V[y]();y-=0X1;for N in V do if not(N>y)then else(V)[N]=(nil);end;end;end;else _=(nil);end;else if W~=87 then c=(L[n]);(_)[a]=(c);else local N=(O[n]);y=(N+0X2);for j in V do if j>y then(V)[j]=(nil);end;end;(V[N])(V[N+0b1],V[N+0x2]);y=(N-1);for N in V do if N>y then(V)[N]=nil;end;end;end;end;else if W<0X5D then if W==92 then local N=v-M-0B1;if N<0X0__0 then N=(-1);end;local j,X=0X0,U[n];for s=X,X+N do V[s]=Q[p+j];j+=1;end;y=(X+N);for N in V do if not(N>y)then else V[N]=nil;end;end;else(V)[O[n]]=(not V[U[n]]);end;else if W<0X5E then local N=(r[n]);for j in V do if j>y then(V)[j]=(nil);end;end;V[N](l[0X19](V,y,N+0X1));y=N-1;for N in V do if N>y then V[N]=(nil);end;end;else if W==95 then(V[O[n]])[V[U[n]]]=(V[r[n]]);else z=(r[n]);c=(c[z]);end;end;end;end;else if W<0B11001__01 then if not(W>=0X62)then if W==0B1100001 then l[0X1][r[n]]=V[O[n]];else(V)[O[n]]=(V[r[n]]-V[U[n]]);end;else if not(W<0X63_)then if W==0X64 then(V)[U[n]]=l[31];else V[O[n]]=(#V[U[n]]);end;else local N=r[n];if E then for j,X in E do if not(j>=N)then else X[0X1]=X;(X)[2]=V[j];X[0x3]=0X2;(E)[j]=(nil);end;end;end;end;end;else if W<0x68 then if W>=102 then if W~=0x67 then V[r[n]]=(V[U[n]]<=V[O[n]]);else local N=F[O[n]];(V)[U[n]]=(N[0X1][N[0X3]]);end;else z=(nil);end;else if not(W<0X69)then if W==0B1101010 then(V)[r[n]]=(V[U[n]]//V[O[n]]);else local N=(F[r[n]]);(N[0B1])[N[0B11]]=I[n];end;else local N=O[n];y=(N+0x1);for j in V do if j>y then V[j]=nil;end;end;(V[N])(V[N+0X1]);y=N-0X1;for N in V do if not(N>y)then else(V)[N]=(nil);end;end;end;end;end;end;else if W<0X76 then if W<0B1110_000 then if W<0X6D__ then if W~=108 then V[O[n]]=-V[r[n]];else if V[U[n]]==V[O[n]]then else n=(r[n]);end;end;elseif not(W<0b11011__10)then if W==0X6F then c=nil;else if not(E)then else for N,j in E do if not(N>=0B1)then else j[0B1]=(j);j[0X2]=(V[N]);(j)[0X3]=(2);E[N]=nil;end;end;end;local N=(r[n]);return V[N](l[0B11001](V,y,N+0B1));end;else if not(E)then else for N,j in E do if not(N>=0X1)then else(j)[0x1]=j;(j)[0B10]=V[N];(j)[3]=0B10;(E)[N]=nil;end;end;end;local N=(U[n]);return l[0X1__9](V,N+r[n]-2,N);end;else if W<0B1110011 then if W<0B1110001 then a=(r[n]);c=l[1];z=(U[n]);else if W==0B1110010__ then(V)[O[n]]=U;else n=(O[n]);end;end;else if W>=0X7_4 then if W==0x75 then a=a[c];c=_;else a=(U[n]);c=(L[n]);end;else a=y;end;end;end;else if W>=0X007b then if not(W<0X7e)then if W>=0X7f then if W==0X80 then z=(L[n]);c=c[z];else local N=O[n];y=(N+r[n]-1);for j in V do if not(j>y)then else(V)[j]=(nil);end;end;V[N](l[0X19](V,y,N+0X1));y=(N-0X1);for N in V do if not(N>y)then else V[N]=(nil);end;end;end;else a=nil;end;else if not(W<124)then if W==0X7D then c=(c[z]);z=(V);C=U[n];else(V)[U[n]]=i;end;else if V[O[n]]==V[r[n]]then n=U[n];end;end;end;else if not(W>=0X78)then if W~=119 then a=nil;else(V)[r[n]]=V[O[n]]%V[U[n]];end;else if W>=0x79 then if W==0B1111010 then a=(_);c=(0b1);else V[U[n]]=O;end;else local i=(U[n]);y=(i+0x1);for N in V do if not(N>y)then else(V)[N]=(nil);end;end;(V)[i]=V[i](V[i+0x1]);y=i;for i in V do if not(i>y)then else(V)[i]=(nil);end;end;end;end;end;end;end;end;else if not(W>=0X2b)then if not(W<0X015)then if not(W>=32)then if W>=26 then if not(W>=0X1D)then if W<0B11011 then(V[r[n]])[L[n]]=V[U[n]];else if W~=0X1C then(V)[r[n]]=r;else local i=(r[n]);y=(i+O[n]-1);for N in V do if not(N>y)then else(V)[N]=nil;end;end;V[i]=V[i](l[0X19](V,y,i+0X1));y=i;for i in V do if i>y then(V)[i]=(nil);end;end;end;end;else if not(W<0X1e)then if W~=0x1f then _=0X3;c=c[_];else _=(_[a]);a=V;c=(O[n]);end;else(V)[U[n]]=V[O[n]]..V[r[n]];end;end;else if not(W<0B10111)then if W<24 then c=(nil);elseif W==0X19 then V[O[n]]=(B);else(_)[a]=(c);end;else if W~=22 then V[r[n]]=(F[O[n]]);else V[r[n]]=V[U[n]]/V[O[n]];end;end;end;else if not(W<37)then if W<0X28 then if W<0B100110 then(V)[r[n]]=(V[O[n]]*I[n]);else if W~=39 then _=(O[n]);a=(r[n]);for i=_,a do c=V;z=(i);i=(nil);c[z]=(i);end;else(V)[U[n]]=(V[O[n]]-Z[n]);end;end;else if not(W<0X29)then if W==0B1010_10 then(V)[O[n]]=(V[U[n]]==V[r[n]]);else if not(E)then else for i,N in E do if not(i>=0X1_)then else(N)[1]=N;(N)[0X2]=(V[i]);N[3]=(0B10);(E)[i]=nil;end;end;end;return;end;else c=V;end;end;else if W<0X22 then if W~=33 then V[r[n]]=T;else K={[0X2]=K,[0B100]=R,[0B101]=P,[0X1]=k};local i=(U[n]);k=(V[i+0X2]+0);R=V[i+0X1]+0;P=V[i]-k;n=(r[n]);end;else if W>=0X023 then if W~=36 then if V[O[n]]==Z[n]then else n=(U[n]);end;else c=(V);z=(O[n]);c=(c[z]);end;else(V)[O[n]]=V[r[n]]~=I[n];end;end;end;end;else if W>=0XA then if not(W<15)then if W<0X12 then if W>=0b10__000 then if W==0X11 then a=(U[n]);c=(V);else if not(V[r[n]]<=V[U[n]])then n=(O[n]);end;end;else P=K[5];R=(K[0B001_00]);k=(K[1]);K=(K[2]);end;else if W>=0X13 then if W~=0B10100 then local i=(F[U[n]]);i[1][i[0x3]]=V[r[n]];else local i=L[n];local R=i[0x1];i=(#R);local K=i>0X0 and{};if K then for k=0X001,i do local N=R[k];local R=(N[1]);local j=(N[0x3]);if R==0X2 then if not E then E={};end;N=(E[j]);if not N then N=({[0B1]=V,[0x03]=j});E[j]=N;end;K[k-1]=N;else if R==0 then(K)[k-0B1]=(F[j]);else if R==0X1 then K[k-1]=(V[j]);end;end;end;end;end;i=w[Z[n]](K);(V)[U[n]]=(i);end;else local i=(O[n]);local R,K,k=P();if not(R)then else V[i+0X1]=(K);(V)[i+2]=(k);n=r[n];end;end;end;else if W<12 then if W==0b1011 then V[U[n]]=(l[0X1__b](V[O[n]],V[r[n]]));else if V[U[n]]==L[n]then n=(r[n]);end;end;else if W<0xD then local i=(U[n]);y=(i+2);for P in V do if not(P>y)then else V[P]=nil;end;end;V[i]=V[i](V[i+0X1__],V[i+0B10_]);y=i;for i in V do if i>y then V[i]=(nil);end;end;else if W==14 then local i,P=U[n],(r[n]);if P~=0X0 then y=(i+P-1);for R in V do if R>y then(V)[R]=(nil);end;end;end;local R,K,k=(O[n]);if P==1 then K,k=l[0X36](V[i]());else K,k=l[0X3__6](V[i](l[25](V,y,i+1)));end;if R~=0X1 then if R==0 then K=(K+i-1);y=K;else K=i+R-0B10;y=(K+0x1);end;P=(0X000);for R=i,K do P+=0x001__;V[R]=k[P];end;else y=i-0X1;end;for i in V do if not(i>y)then else V[i]=(nil);end;end;else _=(nil);end;end;end;end;else if not(W>=0x5)then if W>=0x2 then if not(W>=0X3)then local i,P,R,K,k,N,j=0x016,4503599627370495,0X5C,(20);repeat if R>11 then k=(0X52);R=-0X15+((l[0X1][19]((l[0X1__][0X14](W))-O[n]))+O[n]);else if not(R<0X5c__)then else N=(0X0);break;end;end;until false;R=0X22;local X,s=(0X13);while true do if R==0B11001 then P=l[0x1];break;else if R==0B100010 then N*=P;R=(0B1011011+(O[n]-R-R+W-O[n]));continue;end;end;end;P=P[X];local o;X=(l[1]);R=(0x26);while true do if R<0X48 and R>0X26 then o=(l[0B1]);break;else if R<0x3A and R>7 then X=X[K];R=0b1001010+(((l[0X1][24](R-W,(W)))<W and O[n]or W)+O[n]);continue;elseif R>58 and R<0B10011_01 then o=0X0015;R=7+(l[0B01][0X14]((l[0x1][0X19]((l[0X1][0X15](R-O[n])))),R));continue;else if R>0X48 then K=l[0X1];R=(-2147483500+((l[0X1][24](O[n]+O[n],(W)))-R+O[n]));continue;else if R<38 then K=(K[o]);R=-4294967235+((l[0x1][0b10101](O[n]+W+O[n]))+W);end;end;end;end;end;o=o[i];R=(0X6);repeat if R>0X2d__ then j=O[n];break;elseif R>40 and R<0B01100111 then j=0B10111;R=0X27+((W+R+O[n]>=O[n]and W or R)-O[n]);else if R<40 then i=l[1];R=-0X3FFfffd2+(l[1][0B1101__0]((l[0x1][0x15]((l[0X1_][0X1B](R))))+R,(W)));else if not(R<0x2d and R>6)then else i=(i[j]);R=101+((l[1][19](R-R-R))+W);end;end;end;until false;R=(126);while true do if not(R>69)then if R==69 then j+=s;R=0X86+((l[0B1][0X13]((l[0B1][0x19]((l[0X1][0x15](O[n]))))))-R);continue;else i=i(j,s);break;end;else if R<0b111_1110 then s=(O[n]);R=-0x23+((R>=O[n]and R or R)+R+W-R);continue;else s=(O[n]);R=(0x041+((((l[1][0X15](O[n]))<R and O[n]or O[n])<=R and W or W)+W));continue;end;end;end;R=(0x63);repeat if R==17 then K=(B[n]);R=0X3A+((l[1][0B10111](R-R+R,O[n]))>=W and W or O[n]);elseif R==0xD then i=W;R=0B100+((((W<W and W or O[n])>R and O[n]or R)>R and R or W)+W);continue;elseif R==0X7A then X=X(K);R=(-0B1101010+(l[0x1][20]((l[0b1][0B11100]((l[0X1][27](O[n],R)),R))+R)));elseif R==99 then j=(W);R=3+((l[1][0B10111](O[n]+O[n]-W,(W)))+R);elseif R==8 then o-=i;R=-134217673+((l[0X1][0x1C]((l[1][0X18](R,(R)))))+R+R);continue;elseif R==71 then K=K(o);R=0x34+(l[0X1][0X1C]((l[0B1][25](W-O[n]))+O[n],R));else if R==102 then o=o(i,j);R=-0X5b+(((l[0x1][0B10111](R+W,O[n]))<=W and R or R)+W);else if R~=0B11__1100 then else X+=K;break;end;end;end;until false;P=P(X);R=0B01011100;repeat if R<=0XB then(B)[n]=k;R=(-4294967175+(l[1][0X1c]((l[0X1][0X14](W))-W-R)));continue;else if R==0B101110_0 then N+=P;k+=N;R=-741+(l[0x1][22](W+R+R+W,(W)));continue;else k=V;break;end;end;until false;N=(O[n]);k=(k[N]);k=(not k);if k then for i=0X4E,0x0aB,0x43__ do if i==0X91 then n=k;break;else if i~=0X4E then else k=r[n];continue;end;end;end;end;else if W==0x4 then local i=U[n];for B in V do if not(B>y)then else V[B]=(nil);end;end;(V)[i]=V[i](l[0X19](V,y,i+0B1));y=(i);for i in V do if not(i>y)then else(V)[i]=nil;end;end;else(V)[O[n]]=V[r[n]]>V[U[n]];end;end;else if W~=0X01 then V[U[n]]=(L[n]+V[r[n]]);else if not(V[r[n]]<L[n])then n=U[n];end;end;end;else if not(W>=7)then if W~=0b110 then V[O[n]]=(x[Z[n]]);else c=(L[n]);end;else if W<0B1000 then(V[r[n]])[L[n]]=I[n];else if W~=9 then(V)[r[n]]=F[U[n]][L[n]];else _=(V);a=(O[n]);c=V;end;end;end;end;end;end;else if not(W>=0X40)then if not(W<0X35)then if W>=0b111010__ then if not(W<61)then if not(W>=0X3e__)then z=(U[n]);else if W~=0B111111 then V[U[n]]=l[0X3];else(V[r[n]])[V[O[n]]]=I[n];end;end;else if not(W<0X03B)then if W==0X3__c then a=O[n];c=(x);else z=(z[C]);c+=z;(_)[a]=c;end;else local i=(F[r[n]]);(V)[U[n]]=i[0B1][i[0B11]][V[O[n]]];end;end;else if not(W<0X37)then if not(W>=0b111000)then a=U[n];c=(V);else if W~=0X39 then _=V;a=(O[n]);c=l[0B100001];else c=I[n];_[a]=c;end;end;else if W~=0X36 then V[U[n]]=V[O[n]];else _=_[a];_();end;end;end;else if not(W<0B110000)then if not(W>=0X32)then if W==49 then c=c[z];(_)[a]=c;else c=(c[z]);(_)[a]=(c);end;else if not(W<0X0033)then if W~=0X34_ then(V)[U[n]]=(V[r[n]][L[n]]);else z=(O[n]);end;else z=nil;end;end;else if W>=0B101101 then if not(W>=46)then V[r[n]]=L[n]*V[U[n]];else if W==0B101__111 then(V)[O[n]]=(V[r[n]][V[U[n]]]);else c=c[z];z=(I[n]);end;end;else if W==0X2c then _=(V);else M=(U[n]);v,Q=l[0X3__6](...);for i=1,M do(V)[i]=(Q[i]);end;p=(M+0x1);end;end;end;end;else if not(W<0X4_B)then if W>=0X50 then if W>=0X53 then if W>=84 then if W~=0X55 then V[U[n]]=(V[O[n]]>=V[r[n]]);else if not(not(I[n]<V[O[n]]))then else n=(r[n]);end;end;else a=(L[n]);c=(V);end;else if not(W>=0X51)then local i,p=r[n],O[n];local B=(V[i]);l[0X15](V,i+0b1,y,p+0X1,B);else if W==0X52 then if not V[O[n]]then n=r[n];end;else(V)[U[n]]=(l[0X1b](V[O[n]],Z[n]));end;end;end;else if W<0B1001101 then if W==0X4c then V[r[n]]=(F[O[n]][V[U[n]]]);else if not(not(V[O[n]]<V[U[n]]))then else n=r[n];end;end;else if not(W<0X4E)then if W==79 then v,Q=l[0B110110](...);else V[r[n]]=I[n]^V[O[n]];end;else a=(r[n]);_=(_[a]);end;end;end;else if not(W<0X45)then if W<72 then if not(W>=0X46)then z=Z[n];c=(c[z]);else if W==0X47 then x[L[n]]=I[n];else if E then for i,F in E do if i>=0X1 then F[0B1]=F;(F)[2]=V[i];(F)[0X3]=(0X2);(E)[i]=(nil);end;end;end;return V[O[n]];end;end;else if W<0B1001001 then if V[O[n]]then n=(r[n]);end;else if W==74 then V[O[n]]=V[U[n]]*V[r[n]];else C=(nil);end;end;end;else if not(W<0B1__000010)then if not(W<67)then if W~=0X4_4__ then _=(_[z]);else _=(V);a=U[n];end;else if not(L[n]<=V[r[n]])then n=U[n];end;end;else if W~=0x41 then V[U[n]]=(L[n]);else _=_[a];end;end;end;end;end;end;end;n+=0b1;end;end;return T;end);(l)[56]=(function()local i;i=(nil);local F,p,I,L,O;p,L,I,O=w:Lz(I,L,p,O,l);local r,Z,U,B,T,V;Z,r,U,B,T,V=w:Nz(O,B,V,L,T,Z,l,r,U);L,O=nil;Z,I,V,U,O,T,r,B,i,L,F=w:Pz(l,T,O,Z,U,r,V,p,I,B,L);if i~=-0B10 then else return F;end;i,r,F=w:Qv(O,T,B,U,p,r,V,L,Z,l);if i==-0X1 then return;else if i~=-0B10 then else return F;end;end;end);m=nil;e=(nil);g=nil;h=0b11_0000;return h,e,g,m;end,N=bit32.lrotate,wp=bit32.bxor,Z=bit32.rshift,Hv=function(w,g,m,l)if g==0B100_11000 then m=l[0x27_]();else m=w:fv(m,l);end;return m;end}):X()(...);
+local plr = Players.LocalPlayer
+local Remotes = RS:WaitForChild("Remotes")
+local CommF = Remotes:WaitForChild("CommF_")
+
+local Net = require(RS:WaitForChild("Modules"):WaitForChild("Net"))
+local RegisterAttack = Net:RemoteEvent("RegisterAttack", true)
+local RegisterHit = Net:RemoteEvent("RegisterHit", true)
+
+-- dung instance cu neu execute lai (loop/sweep cu se tu dung)
+pcall(function() if _G.AutoFarmNM and _G.AutoFarmNM.Stop then _G.AutoFarmNM.Stop() end end)
+pcall(function() if _G.FlySystem and _G.FlySystem.Stop then _G.FlySystem.Stop() end end)
+pcall(function() if _G.AutoMastery and _G.AutoMastery.Stop then _G.AutoMastery.Stop() end end)
+pcall(function() if _G.KillMob and _G.KillMob.Stop then _G.KillMob.Stop() end end)
+pcall(function() if _G.KillBoss and _G.KillBoss.Stop then _G.KillBoss.Stop() end end)
+pcall(function() if _G.AutoKillBoss and _G.AutoKillBoss.Stop then _G.AutoKillBoss.Stop() end end)
+pcall(function() if _G.AutoElite and _G.AutoElite.Stop then _G.AutoElite.Stop() end end)
+pcall(function() if _G.AutoFishing and _G.AutoFishing.Stop then _G.AutoFishing.Stop() end end)
+pcall(function() if _G.AutoChest and _G.AutoChest.Stop then _G.AutoChest.Stop() end end)
+pcall(function() if _G.AutoBerry and _G.AutoBerry.Stop then _G.AutoBerry.Stop() end end)
+pcall(function() if _G.FarmObservation and _G.FarmObservation.Stop then _G.FarmObservation.Stop() end end)
+pcall(function() if _G.DevilFruit and _G.DevilFruit.Stop then _G.DevilFruit.Stop() end end)
+pcall(function() if _G.AutoRaid and _G.AutoRaid.Stop then _G.AutoRaid.Stop() end end)
+pcall(function() if _G.AutoYama and _G.AutoYama.Stop then _G.AutoYama.Stop() end end)
+pcall(function() if _G.AutoTushita and _G.AutoTushita.Stop then _G.AutoTushita.Stop() end end)
+local VIM = game:GetService("VirtualInputManager")
+print("[HUB] ck1: services+require+stop-old OK")
+
+-- ============ MODULE ============
+local AutoFarm = {
+    Enabled = false,
+    Status = "idle",
+    Mode = "Normal",   -- "Normal" = farm quest | "Nearest" = quai gan nhat | "Material" = material da chon | "Mastery" = xay dung mastery gun/fruit
+    Config = {
+        Speed = 350,        -- studs/s kiểu source Vxeze (330-350); hạ nếu bị teleport về
+        AttackRange = 300,
+        QuestRange = 40,
+        AutoSeaTravel = true,
+        NearestRange = 3000,   -- Nearest: quái trong khoảng này mới farm
+        SelectedMaterial = nil, -- Farm Material: ten material (xem MaterialData)
+        Island = "Haunted Castle",  -- Mastery: dao farm (Sea 3): "Haunted Castle" | "Chocolate Land"
+        KillAt = 30,             -- Mastery: xay dung skill khi HP quai <= % nay
+        Method = "Fruit",        -- Mastery: "Fruit" (Z X C V F) | "Gun" (chi Z X)
+        Skills = { Z = true, X = true, C = true, V = true, F = false }, -- chieu xay dung (chon tren UI)
+        Hold = 0.15,             -- giu phim skill (giay)
+        AutoEquipFruit = true,   -- tu mang Blox Fruit khi xay dung skill
+        SkillAimbot = true,      -- aim skill vao dau quai
+        Weapon = "Melee",       -- Settings: do M1 chinh "Melee"|"Sword"|"Gun"|"Fruit" (tu equip khi farm)
+        AutoHaki = true,        -- tu dong bat Aura (Buso) khi join/respawn
+        AutoM1 = true,          -- tu dong bam M1 (LeftClickRemote / RegisterHit, copy message31 + 3nn)
+        Debug = true,
+    },
+}
+_G.AutoFarmNM = AutoFarm
+
+-- World detect
+local World1, World2, World3
+if game.PlaceId == 2753915549 or game.PlaceId == 85211729168715 then
+    World1 = true
+elseif game.PlaceId == 4442272183 or game.PlaceId == 79091703265657 then
+    World2 = true
+elseif game.PlaceId == 7449423635 or game.PlaceId == 100117331123089 then
+    World3 = true
+end
+local SeaIndex = World1 and 1 or (World2 and 2 or (World3 and 3 or 1))
+local Mon, LevelQuest, NameQuest, NameMon, CFrameQuest, CFrameMon
+local LastTravel = 0
+
+-- ============ DEBUG CONTEXT: đảo + NPC + lv ============
+local ISLANDS = {
+    [1] = {
+        ["Starter Island"] = Vector3.new(1071, 16, 1427),
+        ["Starter Marine"] = Vector3.new(-2573, 7, 2047),
+        ["Middle Town"] = Vector3.new(-656, 8, 1437),
+        ["Jungle"] = Vector3.new(-1250, 12, 341),
+        ["Pirate Village"] = Vector3.new(-1122, 5, 3856),
+        ["Desert"] = Vector3.new(1094, 6, 4193),
+        ["Frozen Village"] = Vector3.new(1198, 27, -1212),
+        ["Marine Ford"] = Vector3.new(-4505, 21, 4261),
+        ["Colosseum"] = Vector3.new(-1428, 7, -3014),
+        ["Sky Island"] = Vector3.new(-4970, 718, -2622),
+        ["Upper Sky"] = Vector3.new(-7952, 5546, -321),
+        ["Prison"] = Vector3.new(4854, 6, 740),
+        ["Magma Village"] = Vector3.new(-5232, 9, 8468),
+        ["Underwater City"] = Vector3.new(61164, 12, 1820),
+        ["Fountain City"] = Vector3.new(5133, 5, 4038),
+        ["Mob Island"] = Vector3.new(-2850, 7, 5355),
+    },
+    [2] = {
+        ["First Spot"] = Vector3.new(83, 18, 2835),
+        ["Cafe"] = Vector3.new(-385, 73, 297),
+        ["Kingdom of Rose"] = Vector3.new(-500, 60, 1600),
+        ["Green Bit"] = Vector3.new(-2372, 73, -3167),
+        ["Colosseum"] = Vector3.new(-1837, 45, 1360),
+        ["Flamingo Mansion"] = Vector3.new(-390, 332, 673),
+        ["Factory"] = Vector3.new(430, 210, -433),
+        ["Docks"] = Vector3.new(-923, 8, 1810),
+        ["Doghouse"] = Vector3.new(-1984, 125, -82),
+        ["Graveyard"] = Vector3.new(-5710, 126, -775),
+        ["Ghost Island"] = Vector3.new(-5572, 195, -795),
+        ["Snow Mountain"] = Vector3.new(1385, 454, -4990),
+        ["Hot and Cold"] = Vector3.new(-6027, 15, -5072),
+        ["Lava"] = Vector3.new(-5280, 7, -5618),
+        ["Cursed Ship"] = Vector3.new(902, 125, 33072),
+        ["Frosted Island"] = Vector3.new(5400, 28, -6237),
+        ["Forgotten Island"] = Vector3.new(-3043, 239, -10192),
+        ["Usoapp Island"] = Vector3.new(4749, 8, 2850),
+        ["Skull Island"] = Vector3.new(-2956, 123, -9981),
+        ["Mansion"] = Vector3.new(-494, 339, 593),
+        ["Raid Lab"] = Vector3.new(-6503, 251, -4495),
+    },
+    [3] = {
+        ["Port Town"] = Vector3.new(-287, 30, 5388),
+        ["Hydra Town"] = Vector3.new(5289, 1012, 392),
+        ["Hydra Arena"] = Vector3.new(5021, 174, -2011),
+        ["Great Tree"] = Vector3.new(3000, 100, -6400),
+        ["Castle on the Sea"] = Vector3.new(-5502, 324, -2863),
+        ["Mansion"] = Vector3.new(-12538, 339, -7817),
+        ["Floating Turtle"] = Vector3.new(-10164, 340, -8321),
+        ["Turtle Center"] = Vector3.new(-12008, 339, -9179),
+        ["Haunted Castle"] = Vector3.new(-9515, 142, 5535),
+        ["Peanut Island"] = Vector3.new(-2100, 38, -10106),
+        ["Ice Cream Island"] = Vector3.new(-950, 59, -10907),
+        ["Cake Land"] = Vector3.new(-1900, 50, -12100),
+        ["Chocolate Land"] = Vector3.new(379, 130, -12721),
+        ["Tiki Outpost"] = Vector3.new(-16456, 530, 436),
+        ["Submerged Island"] = Vector3.new(11000, -2100, 9700),
+    },
+}
+
+local QuestNPCName = "?"
+
+local function getIslandName(pos)
+    if not pos then return "?" end
+    local best, bestD = "Biển", 1500
+    for name, p in pairs(ISLANDS[SeaIndex] or {}) do
+        local d = (pos - p).Magnitude
+        if d < bestD then best, bestD = name, d end
+    end
+    return best
+end
+
+local function findQuestNPCName(questId)
+    -- Lay ten NPC thuoc quest tu GuideModule.Data.NPCList (r.NPCName + r.InternalQuestName) (3nn:4949)
+    if not questId then return "?" end
+    local ok, name = pcall(function()
+        local m = RS:FindFirstChild("GuideModule")
+        local G = m and require(m)
+        if G and G.Data and G.Data.NPCList then
+            for _, r in pairs(G.Data.NPCList) do
+                if type(r) == "table" and r.InternalQuestName == questId and r.NPCName then
+                    return tostring(r.NPCName)
+                end
+            end
+        end
+        return "?"
+    end)
+    if ok and name then return name end
+    return "?"
+end
+
+local function ctx()
+    local lvl = (plr.Data and plr.Data.Level and plr.Data.Level.Value) or 0
+    local root = plr.Character and plr.Character:FindFirstChild("HumanoidRootPart")
+    local island = getIslandName(root and root.Position)
+    return string.format("S%d | đảo: %s | NPC: %s | Lv.%d", SeaIndex, island, QuestNPCName, lvl)
+end
+
+local DBG_LAST, DBG_AT = "", 0
+local DBG_SEEN, DBG_COUNT = {}, 0
+local function dbg(msg)
+    AutoFarm.Status = msg
+    if not AutoFarm.Config.Debug then return end
+    -- Chi in khi thay doi muc tieu/func: msg nao da in thi bo qua (khong spam moi tick)
+    if DBG_SEEN[msg] then return end
+    DBG_SEEN[msg] = true
+    DBG_COUNT = DBG_COUNT + 1
+    if DBG_COUNT > 500 then
+        DBG_SEEN, DBG_COUNT = {}, 0
+    end
+    DBG_LAST, DBG_AT = msg, tick()
+    print(string.format("[AutoFarm] %s | %s | %s", os.date("%X"), ctx(), msg))
+end
+
+-- ============ CHECK QUEST ============
+local function CheckQuest()
+    local MyLevel = plr.Data.Level.Value
+    if World1 then
+        if MyLevel <= 9 then
+            Mon, LevelQuest, NameQuest, NameMon = "Bandit", 1, "BanditQuest1", "Bandit"
+            CFrameQuest = CFrame.new(1059.37195, 15.4495068, 1550.4231)
+            CFrameMon = CFrame.new(1045.9626464844, 27.002508163452, 1560.8203125)
+        elseif MyLevel <= 14 then
+            Mon, LevelQuest, NameQuest, NameMon = "Monkey", 1, "JungleQuest", "Monkey"
+            CFrameQuest = CFrame.new(-1598.08911, 35.5501175, 153.377838)
+            CFrameMon = CFrame.new(-1448.5180664062, 67.853012084961, 11.465796470642)
+        elseif MyLevel <= 29 then
+            Mon, LevelQuest, NameQuest, NameMon = "Gorilla", 2, "JungleQuest", "Gorilla"
+            CFrameQuest = CFrame.new(-1598.08911, 35.5501175, 153.377838)
+            CFrameMon = CFrame.new(-1129.8836669922, 40.46354675293, -525.42370605469)
+        elseif MyLevel <= 39 then
+            Mon, LevelQuest, NameQuest, NameMon = "Pirate", 1, "BuggyQuest1", "Pirate"
+            CFrameQuest = CFrame.new(-1141.07483, 4.10001802, 3831.5498)
+            CFrameMon = CFrame.new(-1103.5134277344, 13.752052307129, 3896.0910644531)
+        elseif MyLevel <= 59 then
+            Mon, LevelQuest, NameQuest, NameMon = "Brute", 2, "BuggyQuest1", "Brute"
+            CFrameQuest = CFrame.new(-1141.07483, 4.10001802, 3831.5498)
+            CFrameMon = CFrame.new(-1140.0837402344, 14.809885025024, 4322.9213867188)
+        elseif MyLevel <= 74 then
+            Mon, LevelQuest, NameQuest, NameMon = "Desert Bandit", 1, "DesertQuest", "Desert Bandit"
+            CFrameQuest = CFrame.new(894.488647, 5.14000702, 4392.43359)
+            CFrameMon = CFrame.new(924.7998046875, 6.4486746788025, 4481.5859375)
+        elseif MyLevel <= 89 then
+            Mon, LevelQuest, NameQuest, NameMon = "Desert Officer", 2, "DesertQuest", "Desert Officer"
+            CFrameQuest = CFrame.new(894.488647, 5.14000702, 4392.43359)
+            CFrameMon = CFrame.new(1608.2822265625, 8.6142244338989, 4371.0073242188)
+        elseif MyLevel <= 99 then
+            Mon, LevelQuest, NameQuest, NameMon = "Snow Bandit", 1, "SnowQuest", "Snow Bandit"
+            CFrameQuest = CFrame.new(1389.74451, 88.1519318, -1298.90796)
+            CFrameMon = CFrame.new(1354.3479003906, 87.272773742676, -1393.9465332031)
+        elseif MyLevel <= 119 then
+            Mon, LevelQuest, NameQuest, NameMon = "Snowman", 2, "SnowQuest", "Snowman"
+            CFrameQuest = CFrame.new(1389.74451, 88.1519318, -1298.90796)
+            CFrameMon = CFrame.new(1201.6412353516, 144.57958984375, -1550.0670166016)
+        elseif MyLevel <= 149 then
+            Mon, LevelQuest, NameQuest, NameMon = "Chief Petty Officer", 1, "MarineQuest2", "Chief Petty Officer"
+            CFrameQuest = CFrame.new(-5039.58643, 27.3500385, 4324.68018)
+            CFrameMon = CFrame.new(-4881.2309570312, 22.652044296265, 4273.7524414062)
+        elseif MyLevel <= 174 then
+            Mon, LevelQuest, NameQuest, NameMon = "Sky Bandit", 1, "SkyQuest", "Sky Bandit"
+            CFrameQuest = CFrame.new(-4839.53027, 716.368591, -2619.44165)
+            CFrameMon = CFrame.new(-4953.20703125, 295.74420166016, -2899.2290039062)
+        elseif MyLevel <= 189 then
+            Mon, LevelQuest, NameQuest, NameMon = "Dark Master", 2, "SkyQuest", "Dark Master"
+            CFrameQuest = CFrame.new(-4839.53027, 716.368591, -2619.44165)
+            CFrameMon = CFrame.new(-5259.8447265625, 391.39767456055, -2229.0354003906)
+        elseif MyLevel <= 209 then
+            Mon, LevelQuest, NameQuest, NameMon = "Prisoner", 1, "PrisonerQuest", "Prisoner"
+            CFrameQuest = CFrame.new(5308.93115, 1.65517521, 475.120514)
+            CFrameMon = CFrame.new(5098.9736328125, -0.3204058110714, 474.23733520508)
+        elseif MyLevel <= 249 then
+            Mon, LevelQuest, NameQuest, NameMon = "Dangerous Prisoner", 2, "PrisonerQuest", "Dangerous Prisoner"
+            CFrameQuest = CFrame.new(5308.93115, 1.65517521, 475.120514)
+            CFrameMon = CFrame.new(5654.5634765625, 15.633401870728, 866.29919433594)
+        elseif MyLevel <= 274 then
+            Mon, LevelQuest, NameQuest, NameMon = "Toga Warrior", 1, "ColosseumQuest", "Toga Warrior"
+            CFrameQuest = CFrame.new(-1580.04663, 6.35000277, -2986.47534)
+            CFrameMon = CFrame.new(-1820.21484375, 51.683856964111, -2740.6650390625)
+        elseif MyLevel <= 299 then
+            Mon, LevelQuest, NameQuest, NameMon = "Gladiator", 2, "ColosseumQuest", "Gladiator"
+            CFrameQuest = CFrame.new(-1580.04663, 6.35000277, -2986.47534)
+            CFrameMon = CFrame.new(-1292.8381347656, 56.380882263184, -3339.0314941406)
+        elseif MyLevel <= 324 then
+            Mon, LevelQuest, NameQuest, NameMon = "Military Soldier", 1, "MagmaQuest", "Military Soldier"
+            CFrameQuest = CFrame.new(-5313.37012, 10.9500084, 8515.29395)
+            CFrameMon = CFrame.new(-5411.1645507812, 11.081554412842, 8454.29296875)
+        elseif MyLevel <= 374 then
+            Mon, LevelQuest, NameQuest, NameMon = "Military Spy", 2, "MagmaQuest", "Military Spy"
+            CFrameQuest = CFrame.new(-5313.37012, 10.9500084, 8515.29395)
+            CFrameMon = CFrame.new(-5802.8681640625, 86.262413024902, 8828.859375)
+        elseif MyLevel <= 399 then
+            Mon, LevelQuest, NameQuest, NameMon = "Fishman Warrior", 1, "FishmanQuest", "Fishman Warrior"
+            CFrameQuest = CFrame.new(61122.65234375, 18.497442245483, 1569.3997802734)
+            CFrameMon = CFrame.new(60878.30078125, 18.482830047607, 1543.7574462891)
+        elseif MyLevel <= 449 then
+            Mon, LevelQuest, NameQuest, NameMon = "Fishman Commando", 2, "FishmanQuest", "Fishman Commando"
+            CFrameQuest = CFrame.new(61122.65234375, 18.497442245483, 1569.3997802734)
+            CFrameMon = CFrame.new(61922.6328125, 18.482830047607, 1493.9343261719)
+        elseif MyLevel <= 474 then
+            Mon, LevelQuest, NameQuest, NameMon = "God's Guard", 1, "SkyExp1Quest", "God's Guard"
+            CFrameQuest = CFrame.new(-4721.88867, 843.874695, -1949.96643)
+            CFrameMon = CFrame.new(-4710.04296875, 845.27697753906, -1927.3079833984)
+        elseif MyLevel <= 524 then
+            Mon, LevelQuest, NameQuest, NameMon = "Shanda", 2, "SkyExp1Quest", "Shanda"
+            CFrameQuest = CFrame.new(-7859.09814, 5544.19043, -381.476196)
+            CFrameMon = CFrame.new(-7678.4897460938, 5566.4038085938, -497.21560668945)
+        elseif MyLevel <= 549 then
+            Mon, LevelQuest, NameQuest, NameMon = "Royal Squad", 1, "SkyExp2Quest", "Royal Squad"
+            CFrameQuest = CFrame.new(-7906.81592, 5634.6626, -1411.99194)
+            CFrameMon = CFrame.new(-7624.2524414062, 5658.1333007812, -1467.3542480469)
+        elseif MyLevel <= 624 then
+            Mon, LevelQuest, NameQuest, NameMon = "Royal Soldier", 2, "SkyExp2Quest", "Royal Soldier"
+            CFrameQuest = CFrame.new(-7906.81592, 5634.6626, -1411.99194)
+            CFrameMon = CFrame.new(-7836.7534179688, 5645.6640625, -1790.6236572266)
+        elseif MyLevel <= 649 then
+            Mon, LevelQuest, NameQuest, NameMon = "Galley Pirate", 1, "FountainQuest", "Galley Pirate"
+            CFrameQuest = CFrame.new(5259.81982, 37.3500175, 4050.0293)
+            CFrameMon = CFrame.new(5551.0219726562, 78.901351928711, 3930.4128417969)
+        else
+            Mon, LevelQuest, NameQuest, NameMon = "Galley Captain", 2, "FountainQuest", "Galley Captain"
+            CFrameQuest = CFrame.new(5259.81982, 37.3500175, 4050.0293)
+            CFrameMon = CFrame.new(5441.9516601562, 42.502059936523, 4950.09375)
+        end
+    elseif World2 then
+        if MyLevel <= 724 then
+            Mon, LevelQuest, NameQuest, NameMon = "Raider", 1, "Area1Quest", "Raider"
+            CFrameQuest = CFrame.new(-429.543518, 71.7699966, 1836.18188)
+            CFrameMon = CFrame.new(-728.32672119141, 52.779319763184, 2345.7705078125)
+        elseif MyLevel <= 774 then
+            Mon, LevelQuest, NameQuest, NameMon = "Mercenary", 2, "Area1Quest", "Mercenary"
+            CFrameQuest = CFrame.new(-429.543518, 71.7699966, 1836.18188)
+            CFrameMon = CFrame.new(-1004.3244018555, 80.158866882324, 1424.6193847656)
+        elseif MyLevel <= 799 then
+            Mon, LevelQuest, NameQuest, NameMon = "Swan Pirate", 1, "Area2Quest", "Swan Pirate"
+            CFrameQuest = CFrame.new(638.43811, 71.769989, 918.282898)
+            CFrameMon = CFrame.new(1068.6643066406, 137.61428833008, 1322.1060791016)
+        elseif MyLevel <= 874 then
+            Mon, LevelQuest, NameQuest, NameMon = "Factory Staff", 2, "Area2Quest", "Factory Staff"
+            CFrameQuest = CFrame.new(632.698608, 73.1055908, 918.666321)
+            CFrameMon = CFrame.new(73.078674316406, 81.863441467285, -27.470672607422)
+        elseif MyLevel <= 899 then
+            Mon, LevelQuest, NameQuest, NameMon = "Marine Lieutenant", 1, "MarineQuest3", "Marine Lieutenant"
+            CFrameQuest = CFrame.new(-2440.79639, 71.7140732, -3216.06812)
+            CFrameMon = CFrame.new(-2821.3723144531, 75.897277832031, -3070.0891113281)
+        elseif MyLevel <= 949 then
+            Mon, LevelQuest, NameQuest, NameMon = "Marine Captain", 2, "MarineQuest3", "Marine Captain"
+            CFrameQuest = CFrame.new(-2440.79639, 71.7140732, -3216.06812)
+            CFrameMon = CFrame.new(-1861.2310791016, 80.176582336426, -3254.6975097656)
+        elseif MyLevel <= 974 then
+            Mon, LevelQuest, NameQuest, NameMon = "Zombie", 1, "ZombieQuest", "Zombie"
+            CFrameQuest = CFrame.new(-5497.06152, 47.5923004, -795.237061)
+            CFrameMon = CFrame.new(-5657.7768554688, 78.969734191895, -928.68701171875)
+        elseif MyLevel <= 999 then
+            Mon, LevelQuest, NameQuest, NameMon = "Vampire", 2, "ZombieQuest", "Vampire"
+            CFrameQuest = CFrame.new(-5497.06152, 47.5923004, -795.237061)
+            CFrameMon = CFrame.new(-6037.66796875, 32.184638977051, -1340.6597900391)
+        elseif MyLevel <= 1049 then
+            Mon, LevelQuest, NameQuest, NameMon = "Snow Trooper", 1, "SnowMountainQuest", "Snow Trooper"
+            CFrameQuest = CFrame.new(609.858826, 400.119904, -5372.25928)
+            CFrameMon = CFrame.new(549.14733886719, 427.38705444336, -5563.6987304688)
+        elseif MyLevel <= 1099 then
+            Mon, LevelQuest, NameQuest, NameMon = "Winter Warrior", 2, "SnowMountainQuest", "Winter Warrior"
+            CFrameQuest = CFrame.new(609.858826, 400.119904, -5372.25928)
+            CFrameMon = CFrame.new(1142.7451171875, 475.63980102539, -5199.4165039062)
+        elseif MyLevel <= 1124 then
+            Mon, LevelQuest, NameQuest, NameMon = "Lab Subordinate", 1, "IceSideQuest", "Lab Subordinate"
+            CFrameQuest = CFrame.new(-6064.06885, 15.2422857, -4902.97852)
+            CFrameMon = CFrame.new(-5707.4716796875, 15.951709747314, -4513.3920898438)
+        elseif MyLevel <= 1174 then
+            Mon, LevelQuest, NameQuest, NameMon = "Horned Warrior", 2, "IceSideQuest", "Horned Warrior"
+            CFrameQuest = CFrame.new(-6064.06885, 15.2422857, -4902.97852)
+            CFrameMon = CFrame.new(-6341.3666992188, 15.951770782471, -5723.162109375)
+        elseif MyLevel <= 1199 then
+            Mon, LevelQuest, NameQuest, NameMon = "Magma Ninja", 1, "FireSideQuest", "Magma Ninja"
+            CFrameQuest = CFrame.new(-5428.03174, 15.0622921, -5299.43457)
+            CFrameMon = CFrame.new(-5449.6728515625, 76.658744812012, -5808.2006835938)
+        elseif MyLevel <= 1249 then
+            Mon, LevelQuest, NameQuest, NameMon = "Lava Pirate", 2, "FireSideQuest", "Lava Pirate"
+            CFrameQuest = CFrame.new(-5428.03174, 15.0622921, -5299.43457)
+            CFrameMon = CFrame.new(-5213.3315429688, 49.737880706787, -4701.451171875)
+        elseif MyLevel <= 1274 then
+            Mon, LevelQuest, NameQuest, NameMon = "Ship Deckhand", 1, "ShipQuest1", "Ship Deckhand"
+            CFrameQuest = CFrame.new(1037.80127, 125.092171, 32911.6016)
+            CFrameMon = CFrame.new(1212.0111083984, 150.79205322266, 33059.24609375)
+        elseif MyLevel <= 1299 then
+            Mon, LevelQuest, NameQuest, NameMon = "Ship Engineer", 2, "ShipQuest1", "Ship Engineer"
+            CFrameQuest = CFrame.new(1037.80127, 125.092171, 32911.6016)
+            CFrameMon = CFrame.new(919.47863769531, 43.544013977051, 32779.96875)
+        elseif MyLevel <= 1324 then
+            Mon, LevelQuest, NameQuest, NameMon = "Ship Steward", 1, "ShipQuest2", "Ship Steward"
+            CFrameQuest = CFrame.new(968.80957, 125.092171, 33244.125)
+            CFrameMon = CFrame.new(919.43853759766, 129.55599975586, 33436.03515625)
+        elseif MyLevel <= 1349 then
+            Mon, LevelQuest, NameQuest, NameMon = "Ship Officer", 2, "ShipQuest2", "Ship Officer"
+            CFrameQuest = CFrame.new(968.80957, 125.092171, 33244.125)
+            CFrameMon = CFrame.new(1036.0179443359, 181.4390411377, 33315.7265625)
+        elseif MyLevel <= 1374 then
+            Mon, LevelQuest, NameQuest, NameMon = "Arctic Warrior", 1, "FrostQuest", "Arctic Warrior"
+            CFrameQuest = CFrame.new(5667.6582, 26.7997818, -6486.08984)
+            CFrameMon = CFrame.new(5966.24609375, 62.970020294189, -6179.3828125)
+        elseif MyLevel <= 1424 then
+            Mon, LevelQuest, NameQuest, NameMon = "Snow Lurker", 2, "FrostQuest", "Snow Lurker"
+            CFrameQuest = CFrame.new(5667.6582, 26.7997818, -6486.08984)
+            CFrameMon = CFrame.new(5407.0737304688, 69.194374084473, -6880.8803710938)
+        elseif MyLevel <= 1449 then
+            Mon, LevelQuest, NameQuest, NameMon = "Sea Soldier", 1, "ForgottenQuest", "Sea Soldier"
+            CFrameQuest = CFrame.new(-3054.44458, 235.544281, -10142.8193)
+            CFrameMon = CFrame.new(-3028.2236328125, 64.674514770508, -9775.4267578125)
+        else
+            Mon, LevelQuest, NameQuest, NameMon = "Water Fighter", 2, "ForgottenQuest", "Water Fighter"
+            CFrameQuest = CFrame.new(-3054.44458, 235.544281, -10142.8193)
+            CFrameMon = CFrame.new(-3352.9013671875, 285.01556396484, -10534.841796875)
+        end
+    elseif World3 then
+        if MyLevel <= 1524 then
+            Mon, LevelQuest, NameQuest, NameMon = "Pirate Millionaire", 1, "PiratePortQuest", "Pirate Millionaire"
+            CFrameQuest = CFrame.new(-450.104645, 107.681458, 5950.72607)
+            CFrameMon = CFrame.new(-245.99638366699, 47.30615234375, 5584.1005859375)
+        elseif MyLevel <= 1574 then
+            Mon, LevelQuest, NameQuest, NameMon = "Pistol Billionaire", 2, "PiratePortQuest", "Pistol Billionaire"
+            CFrameQuest = CFrame.new(-450.104645, 107.681458, 5950.72607)
+            CFrameMon = CFrame.new(-54.8110352, 83.7698746, 5947.84082)
+        elseif MyLevel <= 1599 then
+            Mon, LevelQuest, NameQuest, NameMon = "Dragon Crew Warrior", 1, "DragonCrewQuest", "Dragon Crew Warrior"
+            CFrameQuest = CFrame.new(6750.4931640625, 127.44916534424, -711.03088378906)
+            CFrameMon = CFrame.new(6709.76367, 52.3442993, -1139.02966)
+        elseif MyLevel <= 1624 then
+            Mon, LevelQuest, NameQuest, NameMon = "Dragon Crew Archer", 2, "DragonCrewQuest", "Dragon Crew Archer"
+            CFrameQuest = CFrame.new(6750.4931640625, 127.44916534424, -711.03088378906)
+            CFrameMon = CFrame.new(6668.76172, 481.376923, 329.12207)
+        elseif MyLevel <= 1649 then
+            Mon, LevelQuest, NameQuest, NameMon = "Hydra Enforcer", 1, "VenomCrewQuest", "Hydra Enforcer"
+            CFrameQuest = CFrame.new(5206.4018554688, 1004.1049804688, 748.35046386719)
+            CFrameMon = CFrame.new(4547.11523, 1003.10217, 334.194824)
+        elseif MyLevel <= 1699 then
+            Mon, LevelQuest, NameQuest, NameMon = "Venomous Assailant", 2, "VenomCrewQuest", "Venomous Assailant"
+            CFrameQuest = CFrame.new(5206.4018554688, 1004.1049804688, 748.35046386719)
+            CFrameMon = CFrame.new(4674.92676, 1134.82654, 996.308838)
+        elseif MyLevel <= 1724 then
+            Mon, LevelQuest, NameQuest, NameMon = "Marine Commodore", 1, "MarineTreeIsland", "Marine Commodore"
+            CFrameQuest = CFrame.new(2180.54126, 27.8156815, -6741.5498)
+            CFrameMon = CFrame.new(2286.0078125, 73.133918762207, -7159.8090820312)
+        elseif MyLevel <= 1774 then
+            Mon, LevelQuest, NameQuest, NameMon = "Marine Rear Admiral", 2, "MarineTreeIsland", "Marine Rear Admiral"
+            CFrameQuest = CFrame.new(2179.98828125, 28.731239318848, -6740.0551757813)
+            CFrameMon = CFrame.new(3656.7736816406, 160.52406311035, -7001.5986328125)
+        elseif MyLevel <= 1799 then
+            Mon, LevelQuest, NameQuest, NameMon = "Fishman Raider", 1, "DeepForestIsland3", "Fishman Raider"
+            CFrameQuest = CFrame.new(-10581.6563, 330.872955, -8761.18652)
+            CFrameMon = CFrame.new(-10407.526367188, 331.76263427734, -8368.5166015625)
+        elseif MyLevel <= 1824 then
+            Mon, LevelQuest, NameQuest, NameMon = "Fishman Captain", 2, "DeepForestIsland3", "Fishman Captain"
+            CFrameQuest = CFrame.new(-10581.6563, 330.872955, -8761.18652)
+            CFrameMon = CFrame.new(-10994.701171875, 352.38140869141, -9002.1103515625)
+        elseif MyLevel <= 1849 then
+            Mon, LevelQuest, NameQuest, NameMon = "Forest Pirate", 1, "DeepForestIsland", "Forest Pirate"
+            CFrameQuest = CFrame.new(-13234.04, 331.488495, -7625.40137)
+            CFrameMon = CFrame.new(-13274.478515625, 332.37814331055, -7769.5805664062)
+        elseif MyLevel <= 1899 then
+            Mon, LevelQuest, NameQuest, NameMon = "Mythological Pirate", 2, "DeepForestIsland", "Mythological Pirate"
+            CFrameQuest = CFrame.new(-13234.04, 331.488495, -7625.40137)
+            CFrameMon = CFrame.new(-13680.607421875, 501.08154296875, -6991.189453125)
+        elseif MyLevel <= 1924 then
+            Mon, LevelQuest, NameQuest, NameMon = "Jungle Pirate", 1, "DeepForestIsland2", "Jungle Pirate"
+            CFrameQuest = CFrame.new(-12680.3818, 389.971039, -9902.01953)
+            CFrameMon = CFrame.new(-12256.16015625, 331.73828125, -10485.836914062)
+        elseif MyLevel <= 1974 then
+            Mon, LevelQuest, NameQuest, NameMon = "Musketeer Pirate", 2, "DeepForestIsland2", "Musketeer Pirate"
+            CFrameQuest = CFrame.new(-12680.3818, 389.971039, -9902.01953)
+            CFrameMon = CFrame.new(-13457.904296875, 391.54565429688, -9859.177734375)
+        elseif MyLevel <= 1999 then
+            Mon, LevelQuest, NameQuest, NameMon = "Reborn Skeleton", 1, "HauntedQuest1", "Reborn Skeleton"
+            CFrameQuest = CFrame.new(-9479.2168, 141.215088, 5566.09277)
+            CFrameMon = CFrame.new(-8763.7236328125, 165.72299194336, 6159.8618164062)
+        elseif MyLevel <= 2024 then
+            Mon, LevelQuest, NameQuest, NameMon = "Living Zombie", 2, "HauntedQuest1", "Living Zombie"
+            CFrameQuest = CFrame.new(-9479.2168, 141.215088, 5566.09277)
+            CFrameMon = CFrame.new(-10144.131835938, 138.6266784668, 5838.0888671875)
+        elseif MyLevel <= 2049 then
+            Mon, LevelQuest, NameQuest, NameMon = "Demonic Soul", 1, "HauntedQuest2", "Demonic Soul"
+            CFrameQuest = CFrame.new(-9516.99316, 172.017181, 6078.46533)
+            CFrameMon = CFrame.new(-9505.8720703125, 172.10482788086, 6158.9931640625)
+        elseif MyLevel <= 2074 then
+            Mon, LevelQuest, NameQuest, NameMon = "Posessed Mummy", 2, "HauntedQuest2", "Posessed Mummy"
+            CFrameQuest = CFrame.new(-9516.99316, 172.017181, 6078.46533)
+            CFrameMon = CFrame.new(-9582.0224609375, 6.2515273094177, 6205.478515625)
+        elseif MyLevel <= 2099 then
+            Mon, LevelQuest, NameQuest, NameMon = "Peanut Scout", 1, "NutsIslandQuest", "Peanut Scout"
+            CFrameQuest = CFrame.new(-2104.3908691406, 38.104167938232, -10194.21875)
+            CFrameMon = CFrame.new(-2143.2419433594, 47.721984863281, -10029.995117188)
+        elseif MyLevel <= 2124 then
+            Mon, LevelQuest, NameQuest, NameMon = "Peanut President", 2, "NutsIslandQuest", "Peanut President"
+            CFrameQuest = CFrame.new(-2104.3908691406, 38.104167938232, -10194.21875)
+            CFrameMon = CFrame.new(-1859.3540039062, 38.103168487549, -10422.4296875)
+        elseif MyLevel <= 2149 then
+            Mon, LevelQuest, NameQuest, NameMon = "Ice Cream Chef", 1, "IceCreamIslandQuest", "Ice Cream Chef"
+            CFrameQuest = CFrame.new(-820.64825439453, 65.819526672363, -10965.795898438)
+            CFrameMon = CFrame.new(-872.24658203125, 65.81957244873, -10919.95703125)
+        elseif MyLevel <= 2199 then
+            Mon, LevelQuest, NameQuest, NameMon = "Ice Cream Commander", 2, "IceCreamIslandQuest", "Ice Cream Commander"
+            CFrameQuest = CFrame.new(-820.64825439453, 65.819526672363, -10965.795898438)
+            CFrameMon = CFrame.new(-558.06103515625, 112.04895782471, -11290.774414062)
+        elseif MyLevel <= 2224 then
+            Mon, LevelQuest, NameQuest, NameMon = "Cookie Crafter", 1, "CakeQuest1", "Cookie Crafter"
+            CFrameQuest = CFrame.new(-2021.32007, 37.7982254, -12028.7295)
+            CFrameMon = CFrame.new(-2374.13671875, 37.798263549805, -12125.30859375)
+        elseif MyLevel <= 2249 then
+            Mon, LevelQuest, NameQuest, NameMon = "Cake Guard", 2, "CakeQuest1", "Cake Guard"
+            CFrameQuest = CFrame.new(-2021.32007, 37.7982254, -12028.7295)
+            CFrameMon = CFrame.new(-1598.3070068359, 43.773197174072, -12244.581054688)
+        elseif MyLevel <= 2274 then
+            Mon, LevelQuest, NameQuest, NameMon = "Baking Staff", 1, "CakeQuest2", "Baking Staff"
+            CFrameQuest = CFrame.new(-1927.91602, 37.7981339, -12842.5391)
+            CFrameMon = CFrame.new(-1887.8099365234, 77.618507385254, -12998.350585938)
+        elseif MyLevel <= 2299 then
+            Mon, LevelQuest, NameQuest, NameMon = "Head Baker", 2, "CakeQuest2", "Head Baker"
+            CFrameQuest = CFrame.new(-1927.91602, 37.7981339, -12842.5391)
+            CFrameMon = CFrame.new(-2216.1882324219, 82.884521484375, -12869.293945312)
+        elseif MyLevel <= 2324 then
+            Mon, LevelQuest, NameQuest, NameMon = "Cocoa Warrior", 1, "ChocQuest1", "Cocoa Warrior"
+            CFrameQuest = CFrame.new(233.22836303711, 29.876001358032, -12201.233398438)
+            CFrameMon = CFrame.new(-21.553283691406, 80.574996948242, -12352.387695312)
+        elseif MyLevel <= 2349 then
+            Mon, LevelQuest, NameQuest, NameMon = "Chocolate Bar Battler", 2, "ChocQuest1", "Chocolate Bar Battler"
+            CFrameQuest = CFrame.new(233.22836303711, 29.876001358032, -12201.233398438)
+            CFrameMon = CFrame.new(582.59057617188, 77.188095092773, -12463.162109375)
+        elseif MyLevel <= 2374 then
+            Mon, LevelQuest, NameQuest, NameMon = "Sweet Thief", 1, "ChocQuest2", "Sweet Thief"
+            CFrameQuest = CFrame.new(150.50663757324, 30.693693161011, -12774.502929688)
+            CFrameMon = CFrame.new(165.1884765625, 76.058853149414, -12600.836914062)
+        elseif MyLevel <= 2399 then
+            Mon, LevelQuest, NameQuest, NameMon = "Candy Rebel", 2, "ChocQuest2", "Candy Rebel"
+            CFrameQuest = CFrame.new(150.50663757324, 30.693693161011, -12774.502929688)
+            CFrameMon = CFrame.new(134.86563110352, 77.247680664062, -12876.547851562)
+        elseif MyLevel <= 2424 then
+            Mon, LevelQuest, NameQuest, NameMon = "Candy Pirate", 1, "CandyQuest1", "Candy Pirate"
+            CFrameQuest = CFrame.new(-1150.0400390625, 20.378934860229, -14446.334960938)
+            CFrameMon = CFrame.new(-1310.5003662109, 26.016523361206, -14562.404296875)
+        elseif MyLevel <= 2449 then
+            Mon, LevelQuest, NameQuest, NameMon = "Snow Demon", 2, "CandyQuest1", "Snow Demon"
+            CFrameQuest = CFrame.new(-1150.0400390625, 20.378934860229, -14446.334960938)
+            CFrameMon = CFrame.new(-880.20062255859, 71.247764587402, -14538.609375)
+        elseif MyLevel <= 2474 then
+            Mon, LevelQuest, NameQuest, NameMon = "Isle Outlaw", 1, "TikiQuest1", "Isle Outlaw"
+            CFrameQuest = CFrame.new(-16547.748046875, 61.135334014893, -173.41360473633)
+            CFrameMon = CFrame.new(-16442.814453125, 116.13899993896, -264.46377563477)
+        elseif MyLevel <= 2524 then
+            Mon, LevelQuest, NameQuest, NameMon = "Island Boy", 2, "TikiQuest1", "Island Boy"
+            CFrameQuest = CFrame.new(-16547.748046875, 61.135334014893, -173.41360473633)
+            CFrameMon = CFrame.new(-16901.26171875, 84.067565917969, -192.88906860352)
+        elseif MyLevel <= 2550 then
+            Mon, LevelQuest, NameQuest, NameMon = "Isle Champion", 2, "TikiQuest2", "Isle Champion"
+            CFrameQuest = CFrame.new(-16539.078125, 55.686328887939, 1051.5738525391)
+            CFrameMon = CFrame.new(-16641.6796875, 235.78254699707, 1031.2829589844)
+        elseif MyLevel <= 2574 then
+            Mon, LevelQuest, NameQuest, NameMon = "Serpent Hunter", 1, "TikiQuest3", "Serpent Hunter"
+            CFrameQuest = CFrame.new(-16665.1914, 104.596405, 1579.69434)
+            CFrameMon = CFrame.new(-16521.0625, 106.09285, 1488.78467)
+        elseif MyLevel <= 2599 then
+            Mon, LevelQuest, NameQuest, NameMon = "Skull Slayer", 2, "TikiQuest3", "Skull Slayer"
+            CFrameQuest = CFrame.new(-16665.1914, 104.596405, 1579.69434)
+            CFrameMon = CFrame.new(-16855.043, 122.457253, 1478.15308)
+        elseif MyLevel <= 2624 then
+            Mon, LevelQuest, NameQuest, NameMon = "Reef Bandit", 1, "SubmergedQuest1", "Reef Bandits"
+            CFrameQuest = CFrame.new(10778.875, -2087.72437, 9265.18359)
+            CFrameMon = CFrame.new(11019.1318, -2146.06812, 9342.3916)
+        elseif MyLevel <= 2649 then
+            Mon, LevelQuest, NameQuest, NameMon = "Coral Pirate", 2, "SubmergedQuest1", "Coral Pirates"
+            CFrameQuest = CFrame.new(10778.875, -2087.72437, 9265.18359)
+            CFrameMon = CFrame.new(10808.6006, -2030.36145, 9364.2334)
+        elseif MyLevel <= 2674 then
+            Mon, LevelQuest, NameQuest, NameMon = "Sea Chanter", 1, "SubmergedQuest2", "Sea Chanters"
+            CFrameQuest = CFrame.new(10880.6855, -2086.20044, 10032.624)
+            CFrameMon = CFrame.new(10671.2715, -2057.59155, 10047.2588)
+        elseif MyLevel <= 2750 then
+            Mon, LevelQuest, NameQuest, NameMon = "Ocean Prophet", 2, "SubmergedQuest2", "Ocean Prophets"
+            CFrameQuest = CFrame.new(10880.6855, -2086.20044, 10032.624)
+            CFrameMon = CFrame.new(11008.5195, -2007.72839, 10223.0791)
+        else
+            Mon, LevelQuest, NameQuest, NameMon = "Ocean Prophet", 2, "SubmergedQuest2", "Ocean Prophets"
+            CFrameQuest = CFrame.new(10880.6855, -2086.20044, 10032.624)
+            CFrameMon = CFrame.new(11008.5195, -2007.72839, 10223.0791)
+        end
+    end
+end
+
+-- ============ HELPERS ============
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+-- ============ FLY SYSTEM (module: portals + float + movement, engine v3 + teleport portal) ============
+local FlySys = (function()
+    local function restoreFloat()
+        pcall(function()
+            local c = game.Players.LocalPlayer.Character
+            if not c then return end
+            local hum = c:FindFirstChildOfClass("Humanoid")
+            if hum then
+                if hum.PlatformStand then hum.PlatformStand = false end
+                if hum.JumpPower == 0 then
+                    hum.JumpPower = _G.AutoFarmSavedJP or 50
+                    _G.AutoFarmSavedJP = nil
+                end
+            end
+            local head = c:FindFirstChild("Head")
+            if head then
+                for _, n in ipairs({ "BodyClip", "eltrul" }) do
+                    local b = head:FindFirstChild(n)
+                    if b then b:Destroy() end
+                end
+            end
+            local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+            local f = r and r:FindFirstChild("FloatForce")
+            if f then f:Destroy() end
+            for _, v in ipairs(c:GetDescendants()) do
+                if v:IsA("BasePart") then v.CanCollide = true end
+            end
+        end)
+    end
+local function getPortals()
+    if World3 then
+        return {
+            Vector3.new(-12471, 374, -7551), Vector3.new(5659, 610, -253.9),
+            Vector3.new(-5058.7, 314.5, -3155.8), Vector3.new(-5060.4116, 318.502, -3193.2249), Vector3.new(-12463.8, 374.9, -7523.7),
+            Vector3.new(5314.5, 25.4, -125.9), Vector3.new(28282.5, 14896.8, 105.1),
+            Vector3.new(-11993.5, 334.7, -8844.1), Vector3.new(5756.8, 610.4, -253.9),
+            Vector3.new(5659, 1013, -341), Vector3.new(-16814, 58, 304),
+        }
+    elseif World2 then
+        return {
+            Vector3.new(-288.46, 306.13, 597.99), Vector3.new(2284.91, 15.15, 905.48),
+            Vector3.new(923.21, 126.97, 32852.83), Vector3.new(-6508.55, 89.03, -132.83),
+        }
+    else
+        return {
+            Vector3.new(-4652, 873, -1754), Vector3.new(-7895, 5547, -380),
+            Vector3.new(61164, 5, 1820), Vector3.new(3865, 5, -1926),
+            Vector3.new(61163.85, 11.76, 1819.78), Vector3.new(3876.28, 35.1, -1939.32),
+        }
+    end
+end
+
+local lastEntrance, entranceBrokenUntil = 0, 0
+local function requestEntrance(pos)
+    local now = tick()
+    -- cooldown 4s + khoa 30s khi server tu choi
+    if now - lastEntrance < 4 or now < entranceBrokenUntil then return false end
+    lastEntrance = now
+    local root = getRoot()
+    if not root then return false end
+    root.AssemblyLinearVelocity = Vector3.new() -- AnimateEntrance: zero velocity truoc khi goi
+    dbg("entrance -> " .. tostring(pos))
+    pcall(function() CommF:InvokeServer("GetUnlockables") end) -- AnimateEntrance cung goi truoc khi qua cong
+    local okI, ret = pcall(function() return CommF:InvokeServer("requestEntrance", pos) end)
+    dbg("entrance ret=" .. tostring(okI and ret) .. " type=" .. type(ret))
+    -- AnimateEntrance that: server TRA VECTOR3 -> client set CFrame = teleport that
+    if okI and typeof(ret) == "Vector3" and root and root.Parent then
+        root.CFrame = CFrame.new(ret)
+        return true
+    end
+    -- test live 10/10/2026: server LUON tra nil (goi tu xa / dung dung portal deu nil)
+    dbg("entrance FAIL -> bỏ portal 30s, bay thẳng")
+    entranceBrokenUntil = tick() + 30
+    return false
+end
+
+local function CheckNearestTeleporter(targetPos)
+    -- DISABLED (test live 10/10/2026): server LUON tra nil cho requestEntrance
+    -- goi tu xa (Manson/Hydra/89 studs/0 studs deu nil). Chi AnimateEntrance cua
+    -- game (Touched that vao portal) moi duoc server chap nhan -> hub goi tu xa vo nghia.
+    return nil
+end
+
+-- Submerged
+local DOCK = Vector3.new(-16269.4082, 23.9799957, 1371.66235)
+local SUB_LEAVE_NPC = Vector3.new(11427.9189, -2156.36401, 9726.24023)
+
+local function isSubmergedPos(pos)
+    if typeof(pos) == "CFrame" then pos = pos.Position end
+    return pos.Y < -1500 and pos.X > 9000 and pos.X < 13000
+end
+
+local function playerAtSubmerged()
+    local attr = plr:GetAttribute("CurrentLocation")
+    if attr == "SubmergedIsland" or attr == "Submerged Island" then return true end
+    local root = getRoot()
+    return root and isSubmergedPos(root.Position) or false
+end
+
+local function netRF(name)
+    local net = RS:WaitForChild("Modules"):WaitForChild("Net")
+    return net:FindFirstChild("RF/" .. name) or require(net):RemoteFunction(name)
+end
+
+local function travelToSubmerged()
+    dbg("NPC: TravelToSubmergedIsland")
+    pcall(function()
+        netRF("SubmarineWorkerSpeak"):InvokeServer("TravelToSubmergedIsland")
+        CommF:InvokeServer("SetLastSpawnPoint", "SubmergedIsland")
+    end)
+    task.wait(4)
+end
+
+local function leaveSubmerged()
+    dbg("NPC: leave Submerged -> Tiki Outpost")
+    pcall(function()
+        local rf = netRF("SubmarineTransportation")
+        rf:InvokeServer("GetAvailableLocations")
+        rf:InvokeServer("InitiateTeleport", "Tiki Outpost")
+    end)
+    task.wait(4)
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    -- BodyClip: giữ ZERO velocity toàn trục (VxezeHub_Fixed (1).lua:287)
+    -- thiếu residual velocity + gravity bị tween giằng -> giật/nhảy, không tới quái
+    if head and not head:FindFirstChild("BodyClip") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "BodyClip"
+        bv.Velocity = Vector3.zero
+        bv.MaxForce = Vector3.new(math.huge, math.huge, math.huge)
+        bv.P = 15000
+        bv.Parent = head
+    end
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+    -- khoá nhảy trong lúc farm (message10:3304 JumpPower=0, restore ở Stop)
+    local hum = char:FindFirstChildOfClass("Humanoid")
+    if hum and hum.JumpPower ~= 0 then
+        _G.AutoFarmSavedJP = _G.AutoFarmSavedJP or hum.JumpPower
+        hum.JumpPower = 0
+    end
+end
+
+-- ============ MOVEMENT: copy TweenService logic từ VxezeHub/kaitun ============
+-- 3nn-style: di chuyen per-frame (khong TweenService) + zero velocity + chong keo lai
+-- + snap Y trước (root.CFrame = CFrame.new(h.X, target.Y, h.Z)) + no-collide + eltrul
+local TS = game:GetService("TweenService")
+
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur, MoveSt.phase = nil, nil, nil, nil
+    pcall(function()
+        local c = game.Players.LocalPlayer.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+    if not AutoFarm.Enabled then restoreFloat() end
+end
+
+local function setMoveGoal(target)
+    if not target then cancelMove() return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    if ensureFloat then ensureFloat() end
+    -- 3nn toTarget: <150 studs -> snap ngay (het git o cu ly gan)
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    -- chi cap nhat dich moi; giu trang thai bam de stepMove phat hien ket
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove(dt)
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    if ensureFloat then ensureFloat() end
+
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+
+    local now = tick()
+    local dtx = dt or (now - (MoveSt.lastTick or now))
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    -- cruise: bay duong thang qua bien dai tai y~50 -> cancelMove -> roi xuong bien -> chet
+    -- nen bay cao 250, ha canh khi con 600 studs (mat phang) la dich
+    if MoveSt.phase == "cruise" then
+        local dxz = Vector3.new(goalPos.X - cur.X, 0, goalPos.Z - cur.Z).Magnitude
+        if dxz < 600 then MoveSt.phase = nil end
+    elseif (goalPos - cur).Magnitude >= 2000 and goalPos.Y < 150 and cur.Y < 150 then
+        MoveSt.phase = "cruise"
+    end
+    local flyGoal = MoveSt.phase == "cruise" and Vector3.new(goalPos.X, 250, goalPos.Z) or goalPos
+    local d = (flyGoal - cur).Magnitude
+    if d < 5 then
+        if MoveSt.phase == "cruise" then
+            MoveSt.phase = nil
+            MoveSt.u, MoveSt.uGoal = nil, nil -- giu boi canh, phase tiep theo = ha canh
+        else
+            root.CFrame = MoveGoal
+            root.AssemblyLinearVelocity = Vector3.zero
+            root.AssemblyAngularVelocity = Vector3.zero
+            cancelMove()
+            return
+        end
+    end
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - flyGoal).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, flyGoal
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+
+    local spd = AutoFarm.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+local function tweenTo(target)
+    if not target then return end
+    local root = getRoot()
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    local d = dist(cf.Position)
+    if d < 3 then
+        cancelMove()
+        root.CFrame = cf
+        return
+    end
+
+    -- Rời Underwater
+    if World1 and plr:GetAttribute("CurrentLocation") == "Underwater City" and d >= 3000 then
+        requestEntrance(Vector3.new(3864, 6, -1926))
+        return
+    end
+
+    -- Submerged 2 chiều
+    if SeaIndex == 3 then
+        local atSub = playerAtSubmerged()
+        local toSub = isSubmergedPos(cf.Position)
+        if toSub and not atSub then
+            if dist(DOCK) > 60 then return tweenTo(CFrame.new(DOCK)) end
+            cancelMove()
+            travelToSubmerged()
+            return
+        elseif atSub and not toSub then
+            if dist(SUB_LEAVE_NPC) > 30 then return tweenTo(CFrame.new(SUB_LEAVE_NPC)) end
+            cancelMove()
+            leaveSubmerged()
+            return
+        end
+    end
+
+    -- Portal nhanh (server teleport) - CHỈ return khi teleport THẬT SỰ xảy ra
+    -- cost model: entrance chi duoc chon khi tiet kiem > T_ENTER (xem CheckNearestTeleporter)
+    if tick() > entranceBrokenUntil and d >= 1500 then
+        local portal = CheckNearestTeleporter(cf.Position)
+        if portal and requestEntrance(portal) then return end
+    end
+
+    setMoveGoal(cf)  -- tween nhanh kiểu source (Speed studs/s)
+end
+
+    -- ==== fly API (cac feature "require" chung instance nay) ====
+    local conn = nil
+    local function ensureConn()
+        if conn and conn.Connected then return end
+        conn = RunService.Heartbeat:Connect(function(dt)
+            pcall(stepMove, dt)
+        end)
+    end
+
+    return {
+        To = function(target)
+            if target then ensureConn() end
+            return tweenTo(target)
+        end,
+        Move = function(target)
+            if not target then return cancelMove() end
+            ensureConn()
+            return setMoveGoal(target)
+        end,
+        Cancel = cancelMove,
+        Stop = function()
+            cancelMove()
+            restoreFloat()
+            if conn then conn:Disconnect() conn = nil end
+        end,
+        SetSpeed = function(v)
+            AutoFarm.Config.Speed = v
+        end,
+        IsFlying = function()
+            return MoveGoal ~= nil
+        end,
+    }
+end)()
+_G.FlySystem = FlySys
+print("[HUB] ck2: flysys module OK")
+
+-- ============ QUEST GUI ============
+local function getClaimQuest()
+    local ok, ret = pcall(function()
+        local q = plr.PlayerGui and plr.PlayerGui:FindFirstChild("Main")
+            and plr.PlayerGui.Main:FindFirstChild("Quest")
+        if not (q and q.Visible) then return nil end
+        local title = q.Container.QuestTitle.Title.Text
+        local mob = title:gsub("%s*Defeat%s*(%d*)%s*(.-)%s*%b()", "%2")
+        if type(mob) == "string" then mob = mob:gsub("Military ", "Mil. ") end
+        return mob, title
+    end)
+    if ok then return ret end
+    return nil
+end
+
+local function questMatch(claim)
+    if not claim or not Mon then return false end
+    local c, m, n = tostring(claim):lower(), tostring(Mon):lower(), tostring(NameMon or Mon):lower()
+    if c == m or c == n or c == m .. "s" or c == n .. "s" then return true end
+    if m ~= "" and (string.find(c, m, 1, true) or string.find(m, c, 1, true)) then return true end
+    if n ~= "" and (string.find(c, n, 1, true) or string.find(n, c, 1, true)) then return true end
+    return false
+end
+
+local function equipWeapon()
+    -- chon DUNG loai do theo Settings (khong chon ngau nhien Sword nua - kiem thieu stat se khong dam)
+    local want = AutoFarm.Config.Weapon or "Melee"
+    if AutoFarm.Mode == "Mastery" and AutoFarm.Config.Method == "Gun" then
+        want = "Gun"  -- Mastery Gun: can sung cho M1 + skill Z/X
+    end
+    local tip = want == "Fruit" and "Blox Fruit" or want
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChildOfClass("Tool")
+    if tool and tool.ToolTip == tip then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == tip then
+            local hum = c:FindFirstChildOfClass("Humanoid")
+            if hum then hum:EquipTool(t) end
+            return
+        end
+    end
+end
+
+local function getMonSorted()
+    local list = {}
+    for _, src in ipairs({ RS, workspace.Enemies }) do
+        for _, m in ipairs(src:GetChildren()) do
+            if m:FindFirstChild("Humanoid") and m:FindFirstChild("HumanoidRootPart") and m.Humanoid.Health > 0 then
+                table.insert(list, m)
+            end
+        end
+    end
+    local seaBeasts = workspace:FindFirstChild("SeaBeasts")
+    if seaBeasts then
+        for _, m in ipairs(seaBeasts:GetChildren()) do
+            if m:FindFirstChild("Humanoid") and m:FindFirstChild("HumanoidRootPart") and m.Humanoid.Health > 0 then
+                table.insert(list, m)
+            end
+        end
+    end
+    table.sort(list, function(a, b)
+        return dist(a.HumanoidRootPart.CFrame) < dist(b.HumanoidRootPart.CFrame)
+    end)
+    return list
+end
+
+local function findMob(name)
+    if not name then return nil end
+    for _, m in ipairs(getMonSorted()) do
+        if (m:GetAttribute("FailureCount") or 0) < 10
+            and (m.Name == name or m.Name == name .. "s" or string.find(m.Name, name, 1, true)) then
+            return m
+        end
+    end
+    return nil
+end
+
+-- ============ MOB FLY (copy từ VxezeHub/kaitun) ============
+-- Vxeze CaculateCircreDirection: điểm quay quanh quái (radius 40, +20°/lần), +35Y
+local circleAngle = 0
+local function circleTarget(mobCFrame)
+    circleAngle = (circleAngle + 20) % 360
+    local r = math.rad(circleAngle)
+    local h = mobCFrame.Position + Vector3.new(math.cos(r) * 40, 0, math.sin(r) * 40)
+    local p = Vector3.new(math.floor(h.X / 10) * 10, math.floor(h.Y / 10) * 10, math.floor(h.Z / 10) * 10)
+    return CFrame.new(p) + Vector3.new(0, 35, 0)
+end
+
+-- kaitun MobRegions: vùng spawn của quái (FortBuilderReplicatedSpawnPositionsFolder)
+local MobRegions = {}
+pcall(function()
+    local folder = RS:FindFirstChild("FortBuilderReplicatedSpawnPositionsFolder")
+    if folder then
+        for _, v in ipairs(folder:GetChildren()) do
+            MobRegions[v.Name] = MobRegions[v.Name] or {}
+            pcall(function() table.insert(MobRegions[v.Name], v:GetModelCFrame()) end)
+        end
+    end
+end)
+local SpawnIdx = 0
+
+-- ============ QUEST ACTIVE (message.txt): remote QuestUpdate, không phụ thuộc GUI ============
+local ActiveQuestMob, ActiveQuestName = "", ""
+pcall(function()
+    RS.Remotes.QuestUpdate.OnClientEvent:Connect(function(data)
+        if data and type(data) == "table" then
+            ActiveQuestMob = ""
+            if data.Progress then
+                for k in pairs(data.Progress) do
+                    ActiveQuestMob = tostring(k)
+                    break
+                end
+            end
+            ActiveQuestName = tostring(data.InternalQuestName or ActiveQuestName)
+        else
+            ActiveQuestMob, ActiveQuestName = "", ""
+        end
+        dbg("QuestUpdate -> " .. (ActiveQuestMob ~= "" and (ActiveQuestMob .. " (" .. ActiveQuestName .. ")") or "none"))
+    end)
+end)
+
+local function getActiveClaim()
+    if ActiveQuestMob ~= "" then return ActiveQuestMob end
+    return getClaimQuest()
+end
+
+-- gom quái kiểu message.txt: stack tối đa 3 con trong 180 studs (isnetworkowner)
+local function bringMob(name)
+    local root = getRoot()
+    if not root then return end
+    local targets = {}
+    for _, x in ipairs(workspace.Enemies:GetChildren()) do
+        local h = x:FindFirstChildOfClass("Humanoid")
+        if x.PrimaryPart and h and h.Health > 0
+            and (not name or x.Name == name)
+            and (x.PrimaryPart.Position - root.Position).Magnitude <= 180 then
+            targets[#targets + 1] = x
+            if #targets == 3 then break end
+        end
+    end
+    if #targets == 0 then return end
+    local t = targets[1].PrimaryPart.CFrame
+    for _, x in ipairs(targets) do
+        pcall(function()
+            if isnetworkowner(x.PrimaryPart) then x.PrimaryPart.CFrame = t end
+        end)
+    end
+end
+
+-- vùng spawn: FortBuilderReplicatedSpawnPositionsFolder + workspace._WorldOrigin.EnemySpawns
+local function getSpawnCFrames(name)
+    local out = {}
+    local regions = MobRegions[name]
+    if regions then
+        for _, c in ipairs(regions) do out[#out + 1] = c end
+    end
+    pcall(function()
+        local es = workspace._WorldOrigin:FindFirstChild("EnemySpawns")
+        if es then
+            for _, v in ipairs(es:GetChildren()) do
+                if v.Name == name then out[#out + 1] = v:GetPivot() end
+            end
+        end
+    end)
+    return out
+end
+
+local function seaTravel()
+    if not AutoFarm.Config.AutoSeaTravel then return end
+    if os.time() - LastTravel < 60 then return end
+    local lv = plr.Data.Level.Value
+    if World1 and lv >= 700 then
+        LastTravel = os.time()
+        dbg("sea travel: TravelDressrosa (lv " .. lv .. ")")
+        pcall(function() CommF:InvokeServer("TravelDressrosa") end)
+        task.wait(3)
+    elseif World2 and lv >= 1500 then
+        LastTravel = os.time()
+        pcall(function()
+            if not workspace.Map.IceCastle.Hall.LibraryDoor:FindFirstChild("PhoeyuDoor") then
+                dbg("sea travel: TravelZou (lv " .. lv .. ")")
+                CommF:InvokeServer("TravelZou")
+            end
+        end)
+        task.wait(3)
+    end
+end
+
+-- ============ AUTO M1 ============
+local _atkOnly = nil
+local _lastAtk = 0
+
+local function getEnemiesIn(range, only)
+    local root = getRoot()
+    if not root then return {} end
+    local targets = {}
+    local function scan(container)
+        for _, v in ipairs(container:GetChildren()) do
+            if only then
+                if v == only and v:FindFirstChild("Humanoid") and v:FindFirstChild("HumanoidRootPart")
+                    and v.Humanoid.Health > 0 then
+                    table.insert(targets, v)
+                end
+            else
+                local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChild("Humanoid")
+                if v ~= plr.Character and hrp and hum and hum.Health > 0
+                    and (hrp.Position - root.Position).Magnitude <= range then
+                    table.insert(targets, v)
+                end
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    if not only then
+        for _, folder in ipairs(workspace.Enemies:GetChildren()) do
+            if folder:IsA("Folder") then scan(folder) end
+        end
+    end
+    return targets
+end
+
+local function grabMobs(monName)
+    if not monName then return end
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+    local root = getRoot()
+    if not root then return end
+    local sum, count, list = Vector3.zero, 0, {}
+    for _, y in ipairs(workspace.Enemies:GetChildren()) do
+        if y.Name == monName or string.find(y.Name, tostring(monName), 1, true) then
+            local hum, hrp = y:FindFirstChild("Humanoid"), y:FindFirstChild("HumanoidRootPart")
+            if hum and hum.Health > 0 and hrp and not y:GetAttribute("IgnoreGrab")
+                and (y:GetAttribute("FailureCount") or 0) <= 12
+                and (hrp.Position - root.Position).Magnitude <= 350 then
+                sum = sum + hrp.Position
+                count = count + 1
+                table.insert(list, y)
+            end
+        end
+    end
+    if count == 0 then return end
+    local mid = CFrame.new(sum / count)
+    for _, y in ipairs(list) do
+        local hrp = y:FindFirstChild("HumanoidRootPart")
+        if hrp then
+            local bv = hrp:FindFirstChild("FarmingVelocity")
+                or Instance.new("BodyVelocity")
+            bv.Name = "FarmingVelocity"
+            bv.MaxForce = Vector3.new(4000, 4000, 4000)
+            bv.Velocity = Vector3.zero
+            bv.Parent = hrp
+            local bp = hrp:FindFirstChild("FarmingPosition")
+                or Instance.new("BodyPosition")
+            bp.Name = "FarmingPosition"
+            bp.MaxForce = Vector3.new(4000, 4000, 4000)
+            bp.P, bp.D = 4.12, 1000
+            bp.Position = mid.Position
+            bp.Parent = hrp
+            pcall(function() y.HumanoidRootPart.CFrame = mid end)
+        end
+    end
+end
+
+local function buildHitTable(targets)
+    local y = { [1] = nil, [2] = {}, [4] = "078da5141" }
+    for _, L in pairs(targets) do
+        pcall(function()
+            if not y[1] then y[1] = L.Head or L.HumanoidRootPart end
+            table.insert(y[2], { [1] = L, [2] = L.HumanoidRootPart })
+            table.insert(y[2], L)
+        end)
+    end
+    return y
+end
+
+-- ============ NEAREST MODE (message 10.txt:2890) ============
+local function getNearest()
+    local root = getRoot()
+    if not root then return nil end
+    local range = AutoFarm.Config.NearestRange or 3000
+    local best, bestD = nil, range
+    local function scan(container)
+        for _, v in ipairs(container:GetChildren()) do
+            local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChild("Humanoid")
+            if hrp and hum and hum.Health > 0 and v ~= plr.Character then
+                local d = (hrp.Position - root.Position).Magnitude
+                if d <= bestD then best, bestD = v, d end
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    for _, folder in ipairs(workspace.Enemies:GetChildren()) do
+        if folder:IsA("Folder") then scan(folder) end
+    end
+    pcall(function()
+        local seaBeasts = workspace:FindFirstChild("SeaBeasts")
+        if seaBeasts then scan(seaBeasts) end
+    end)
+    return best, bestD
+end
+
+local lastNearestNone = 0
+local function nearestStep()
+    local mob, d = getNearest()
+    if mob and mob.Parent and mob:FindFirstChild("HumanoidRootPart") then
+        _atkOnly = mob
+        local goal = mob.HumanoidRootPart.Position + (AutoFarm.Config.Weapon == "Fruit" and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 5))
+        grabMobs(mob.Name)
+        if dist(goal) < 8 then
+            FlySys.Cancel()
+            bringMob(mob.Name)
+            dbg(string.format("nearest: gom + đánh %s (%.0f studs)", mob.Name, d))
+        else
+            if d > 160 then
+                dbg(string.format("nearest: bay tới %s (%.0f studs)", mob.Name, d))
+            end
+            FlySys.Move(goal)
+        end
+    else
+        _atkOnly = nil
+        local now = tick()
+        if now - lastNearestNone > 5 then
+            lastNearestNone = now
+            dbg("nearest: không có quái trong " .. tostring(AutoFarm.Config.NearestRange) .. " studs")
+        end
+    end
+end
+
+print("[HUB] ck3: quest+helpers OK")
+-- ============ MATERIAL (3nn NameMaterials:211 + message:2330) ============
+local MaterialData = {
+    ["Angel Wings"] = {
+        mobs = { "God's Guard", "Shanda", "Royal Squad", "Royal Soldier", "Wysper", "Thunder God" },
+        spawn = { [1] = Vector3.new(-4698, 845, -1912) },
+    },
+    ["Leather"] = {
+        mobs = { "Brute", "Pirate", "Jungle Pirate", "Musketeer Pirate", "Forest Pirate", "Marine Captain" },
+        spawn = {
+            [1] = Vector3.new(-1145, 15, 4350),
+            [2] = Vector3.new(-2010, 73, -3327),
+            [3] = Vector3.new(-11976, 332, -10620),
+        },
+    },
+    ["Scrap Metal"] = {
+        mobs = { "Brute", "Pirate", "Jungle Pirate", "Marine Captain" },
+        spawn = {
+            [1] = Vector3.new(-1145, 15, 4350),
+            [2] = Vector3.new(-2010, 73, -3327),
+            [3] = Vector3.new(-11976, 332, -10620),
+        },
+    },
+    ["Magma Ore"] = {
+        mobs = { "Military Soldier", "Military Spy", "Magma Admiral", "Magma Ninja", "Lava Pirate" },
+        spawn = {
+            [1] = Vector3.new(-5815, 84, 8820),
+            [2] = Vector3.new(-5428, 78, -5959),
+        },
+    },
+    ["Fish Tail"] = {
+        mobs = { "Fishman Warrior", "Fishman Commando", "Fishman Lord", "Fishman Raider", "Fishman Captain" },
+        spawn = {
+            [1] = Vector3.new(61123, 19, 1569),
+            [3] = Vector3.new(-10993, 332, -8940),
+        },
+    },
+    ["Ectoplasm"] = {
+        mobs = { "Ship Deckhand", "Ship Engineer", "Ship Steward", "Ship Officer", "Cursed Captain" },
+        spawn = { [2] = Vector3.new(911, 126, 33160) },
+    },
+    ["Mystic Droplet"] = {
+        mobs = { "Sea Soldier", "Water Fighter" },
+        spawn = { [2] = Vector3.new(-3385, 239, -10542) },
+    },
+    ["Radioactive Material"] = {
+        mobs = { "Factory Staff" },
+        spawn = { [2] = Vector3.new(295, 73, -56) },
+    },
+    ["Vampire Fang"] = {
+        mobs = { "Vampire" },
+        spawn = { [2] = Vector3.new(-6033, 7, -1317) },
+    },
+    ["Conjured Cocoa"] = {
+        mobs = { "Cocoa Warrior", "Chocolate Bar Battler" },
+        spawn = { [3] = Vector3.new(620, 78, -12581) },
+    },
+    ["Dragon Scale"] = {
+        mobs = { "Dragon Crew Warrior", "Dragon Crew Archer" },
+        spawn = { [3] = Vector3.new(6594, 383, 139) },
+    },
+    ["Gunpowder"] = {
+        mobs = { "Pistol Billionaire" },
+        spawn = { [3] = Vector3.new(-469, 74, 5904) },
+    },
+    ["Mini Tusk"] = {
+        mobs = { "Mythological Pirate" },
+        spawn = { [3] = Vector3.new(-13545, 470, -6917) },
+    },
+    ["Bones"] = {
+        mobs = { "Reborn Skeleton", "Demonic Soul", "Living Zombie", "Posessed Mummy" },
+        spawn = { [3] = Vector3.new(-9515, 142, 5535) },
+    },
+    ["Demonic Wisp"] = {
+        mobs = { "Demonic Soul" },
+        spawn = { [3] = Vector3.new(-9515, 142, 5535) },
+    },
+}
+
+local matLastNone = 0
+local function materialStep()
+    local mat = AutoFarm.Config.SelectedMaterial
+    if not mat or mat == "" then
+        if tick() - matLastNone > 5 then
+            matLastNone = tick()
+            dbg("material: chua chon material trong dropdown")
+        end
+        return
+    end
+    local data = MaterialData[mat]
+    if not data then
+        dbg("material: khong co du lieu " .. tostring(mat))
+        return
+    end
+    local mobSet = {}
+    for _, n in ipairs(data.mobs) do mobSet[n] = true end
+
+    local root = getRoot()
+    local best, bestD = nil, 9e9
+    if root then
+        local function scan(container)
+            for _, v in ipairs(container:GetChildren()) do
+                if mobSet[v.Name] and v ~= plr.Character then
+                    local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChild("Humanoid")
+                    if hrp and hum and hum.Health > 0 then
+                        local d = (hrp.Position - root.Position).Magnitude
+                        if d < bestD then best, bestD = v, d end
+                    end
+                end
+            end
+        end
+        scan(workspace.Enemies)
+        for _, folder in ipairs(workspace.Enemies:GetChildren()) do
+            if folder:IsA("Folder") then scan(folder) end
+        end
+    end
+
+    if best then
+        _atkOnly = best
+        local goal = best.HumanoidRootPart.Position + (AutoFarm.Config.Weapon == "Fruit" and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 5))
+        grabMobs(best.Name)
+        if dist(goal) < 8 then
+            FlySys.Cancel()
+            bringMob(best.Name)
+            dbg(string.format("material: gom + danh %s (%.0f studs)", best.Name, bestD))
+        else
+            if bestD > 160 then
+                dbg(string.format("material: bay toi %s (%.0f studs)", best.Name, bestD))
+            end
+            FlySys.Move(goal)
+        end
+    else
+        _atkOnly = nil
+        local sp = data.spawn[SeaIndex]
+        local now = tick()
+        if not sp then
+            if now - matLastNone > 5 then
+                matLastNone = now
+                dbg("material: " .. mat .. " khong co o Sea" .. SeaIndex)
+            end
+            return
+        end
+        if now - matLastNone > 5 then
+            matLastNone = now
+            dbg("material: khong thay quai -> bay vung spawn " .. mat)
+        end
+        FlySys.To(CFrame.new(sp + Vector3.new(0, 25, 0)))
+    end
+end
+
+print("[HUB] ck4: material data OK")
+-- ============ AUTO MASTERY (Mode = "Mastery"): skill qua VIM + aimbot (message 10:4047) ============
+local SkillAimTarget = nil
+local castingSkill = false
+
+local function equipFruit()
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChildOfClass("Tool")
+    if tool and tool.ToolTip == "Blox Fruit" then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == "Blox Fruit" then
+            local hum = c:FindFirstChildOfClass("Humanoid")
+            if hum then hum:EquipTool(t) end
+            return
+        end
+        end
+    end
+
+-- Mastery: tim quai trong dam da gom co HP thap nhat (danh cho gate + skill)
+local function masteryLowTarget()
+    local root = getRoot()
+    if not root then return nil end
+    local range = AutoFarm.Config.AttackRange or 300
+    local best, bestPct = nil, math.huge
+    local function scan(c)
+        for _, v in ipairs(c:GetChildren()) do
+            local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChild("Humanoid")
+            if v ~= plr.Character and hrp and hum and hum.Health > 0
+                and (hrp.Position - root.Position).Magnitude <= range then
+                local pct = hum.Health / math.max(1, hum.MaxHealth)
+                if pct < bestPct then best, bestPct = v, pct end
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    for _, f in ipairs(workspace.Enemies:GetChildren()) do
+        if f:IsA("Folder") then scan(f) end
+    end
+    return best, bestPct
+end
+
+-- Neu dam quai gom duoc co con <= KillAt% -> chan toan bo M1 (mele + fruit), chi dung skill danh con do
+local function masteryMeleeBlocked()
+    if AutoFarm.Mode ~= "Mastery" then return false end
+    local _, pct = masteryLowTarget()
+    return pct ~= nil and pct <= AutoFarm.Config.KillAt / 100
+end
+
+-- dao farm mastery (ca 2 o Sea 3) - khong quest: bay toi dao -> farm quai quanh do
+local MASTERY_ISLANDS = {
+    ["Haunted Castle"] = Vector3.new(-9515, 142, 5535), -- lau dai bong toi
+    ["Chocolate Land"] = Vector3.new(379, 130, -12721),  -- doi socola
+}
+local lastMasteryWarn = 0
+local function warnMastery(msg)
+    local now = tick()
+    if now - lastMasteryWarn > 5 then
+        lastMasteryWarn = now
+        dbg(msg)
+    end
+end
+
+local function masteryStep()
+    -- chi farm o Sea 3 (neu dang o Sea 1/2 -> seaTravel tu dong len neu du level)
+    if SeaIndex ~= 3 then
+        seaTravel()
+        warnMastery("mastery: can Sea3 (hien Sea" .. tostring(SeaIndex) .. ")")
+        return
+    end
+    local islandPos = MASTERY_ISLANDS[AutoFarm.Config.Island]
+    if not islandPos then
+        warnMastery("mastery: sai ten dao " .. tostring(AutoFarm.Config.Island))
+        return
+    end
+    local root = getRoot()
+    if not root then return end
+
+    -- (1) CHUA TOI DAO -> bay toi truoc (copy kieu "bay toi NPC quest" - AutoMastery:1308)
+    -- leash 2500 > ban kinh tim quai 1500 -> khong bao gi bi keo lai trong luc dang farm
+    if dist(islandPos) > 2500 then
+        _atkOnly = nil
+        dbg(string.format("mastery: bay toi %s", AutoFarm.Config.Island))
+        FlySys.To(CFrame.new(islandPos + Vector3.new(0, 80, 0)))
+        return
+    end
+
+    -- (2) tim quai gan nhat quanh dao (copy getNearest, them cap vi tri dao)
+    local best, bestD = nil, math.huge
+    local function scan(container)
+        for _, v in ipairs(container:GetChildren()) do
+            local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChild("Humanoid")
+            if hrp and hum and hum.Health > 0 and v ~= plr.Character
+                and (hrp.Position - islandPos).Magnitude <= 1500 then
+                local d = (hrp.Position - root.Position).Magnitude
+                if d < bestD then best, bestD = v, d end
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    for _, folder in ipairs(workspace.Enemies:GetChildren()) do
+        if folder:IsA("Folder") then scan(folder) end
+    end
+
+    if best and best.Parent then
+        -- copy NGUYEN block FARM QUAI (AutoMastery farmStep:1268 / message.txt)
+        local part = best.PrimaryPart or best:FindFirstChild("HumanoidRootPart")
+        _atkOnly = best
+        local pos = part.Position
+        local goal = pos + (AutoFarm.Config.Weapon == "Fruit" and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 5))
+        local d = dist(pos)
+        grabMobs(best.Name)  -- gom tu 350 studs (BodyPosition)
+        if dist(goal) < 8 then
+            FlySys.Cancel()
+            bringMob(best.Name)  -- stack 3 con (isnetworkowner)
+            dbg("gom + dau " .. best.Name)
+        else
+            if d > 160 then
+                dbg(string.format("bay toi quai %s (%.0f studs)", best.Name, d))
+            end
+            FlySys.To(goal)
+        end
+        return
+    end
+
+    -- (3) copy source: chua thay quai -> bay vong vung spawn (MobRegions + EnemySpawns),
+    -- loc vung gan dao (AutoMastery farmStep:1289-1303)
+    _atkOnly = nil
+    local spawns = {}
+    local function addSpawn(c)
+        if c and (c.Position - islandPos).Magnitude <= 1500 then
+            spawns[#spawns + 1] = c
+        end
+    end
+    for _, regions in pairs(MobRegions) do
+        for _, c in ipairs(regions) do addSpawn(c) end
+    end
+    pcall(function()
+        local es = workspace._WorldOrigin:FindFirstChild("EnemySpawns")
+        if es then
+            for _, v in ipairs(es:GetChildren()) do addSpawn(v:GetPivot()) end
+        end
+    end)
+    if #spawns == 0 then
+        warnMastery("mastery: khong co quai quanh " .. AutoFarm.Config.Island)
+        return
+    end
+    SpawnIdx = SpawnIdx + 1
+    if SpawnIdx > #spawns then SpawnIdx = 1 end
+    local spawnGoal = spawns[SpawnIdx].Position + Vector3.new(0, 25, 0)
+    dbg("mastery: vung spawn quanh " .. AutoFarm.Config.Island)
+    FlySys.To(CFrame.new(spawnGoal))
+    if #spawns > 1 and dist(spawnGoal) < 15 then
+        SpawnIdx = SpawnIdx + 1  -- toi roi chua thay quai -> vung tiep
+    end
+end
+
+local function masterySkillStep()
+    pcall(function()
+        if AutoFarm.Mode ~= "Mastery" then return end
+        local t = masteryLowTarget()
+        if not (t and t.Parent and t:FindFirstChild("Humanoid")
+            and t:FindFirstChild("HumanoidRootPart")) then return end
+        if t.Humanoid.Health <= 0 then return end
+        if t.Humanoid.Health > t.Humanoid.MaxHealth * AutoFarm.Config.KillAt / 100 then return end
+        -- chi xay dung khi gan quai (3nn: <400) - tranh xay dung khi dang bay
+        if dist(t.HumanoidRootPart.Position) > 300 then return end
+        local keys = {}
+        for _, k in ipairs({ "Z", "X", "C", "V", "F" }) do
+            if AutoFarm.Config.Skills[k]
+                and (AutoFarm.Config.Method ~= "Gun" or k == "Z" or k == "X") then
+                keys[#keys + 1] = k
+            end
+        end
+        if #keys == 0 then return end
+        castingSkill = true
+        if AutoFarm.Config.Method == "Fruit" and AutoFarm.Config.AutoEquipFruit then
+            equipFruit()
+            task.wait(0.2)
+        end
+        for _, key in ipairs(keys) do
+            if not (t.Parent and t:FindFirstChild("Humanoid") and t.Humanoid.Health > 0) then break end
+            SkillAimTarget = (t:FindFirstChild("Head") or t.HumanoidRootPart).Position
+            pcall(function()
+                VIM:SendKeyEvent(true, key, false, game)
+                task.wait(AutoFarm.Config.Hold)
+                VIM:SendKeyEvent(false, key, false, game)
+            end)
+            task.wait(0.1)
+        end
+        SkillAimTarget = nil
+        castingSkill = false
+        task.wait(0.3)
+    end)
+    castingSkill = false
+    SkillAimTarget = nil
+end
+
+-- aim skill vao dau quai (3nn:19533; chi doi args cua remote aim 1 tham so: #args == 1)
+pcall(function()
+    if not AutoFarm.Config.SkillAimbot then return end
+    local gg = getrawmetatable(game)
+    local old = gg.__namecall
+    setreadonly(gg, false)
+    gg.__namecall = newcclosure(function(self, ...)
+        local args = { ... }
+        if tostring(getnamecallmethod()) == "FireServer"
+            and tostring(self) == "RemoteEvent"
+            and #args == 1
+            and (typeof(args[1]) == "Vector3" or typeof(args[1]) == "CFrame")
+            and SkillAimTarget then
+            args[1] = SkillAimTarget
+            return old(self, unpack(args))
+        end
+        return old(self, ...)
+    end)
+    setreadonly(gg, true)
+end)
+
+-- ============ THREADS ============
+local connAtk, thrFarm, thrBypass, thrSkill
+local lastQuestDebug = ""
+
+local function attackStep()
+    if not AutoFarm.Enabled then return end
+    local now = tick()
+    if now - _lastAtk < 0.05 then return end
+    pcall(function()
+        if castingSkill then return end
+        if masteryMeleeBlocked() then return end
+        equipWeapon()
+        local only = _atkOnly
+        if only and (not only.Parent or not only:FindFirstChild("Humanoid")
+            or only.Humanoid.Health <= 0) then
+            only, _atkOnly = nil, nil
+        end
+        local targets = {}
+        if only then
+            -- source: chỉ attack target quest khi < 150 (mob+35Y)
+            local d35 = dist(only.HumanoidRootPart.Position + Vector3.new(0, 35, 0))
+            if d35 < 150 then
+                targets = getEnemiesIn(AutoFarm.Config.AttackRange, only)
+            end
+        end
+        if #targets == 0 then return end
+        local y = buildHitTable(targets)
+        if not y[1] then return end
+        for _ = 1, 5 do
+            RegisterAttack:FireServer(0.1)
+            RegisterHit:FireServer(unpack(y))
+        end
+        _lastAtk = now
+        if now % 5 < 0.1 then
+            dbg(string.format("attack x5 (%d mob)", #targets))
+        end
+    end)
+end
+
+local function farmStep()
+    pcall(function()
+        if not getRoot() or not plr.Data then return end
+        if AutoFarm.Mode == "Nearest" then
+            nearestStep()
+            return
+        end
+        if AutoFarm.Mode == "Material" then
+            materialStep()
+            return
+        end
+        if AutoFarm.Mode == "Mastery" then
+            masteryStep()
+            return
+        end
+        seaTravel()
+        CheckQuest()
+        if not NameQuest then return end
+
+        local questKey = tostring(NameQuest) .. ":" .. tostring(Mon)
+        if questKey ~= lastQuestDebug then
+            lastQuestDebug = questKey
+            QuestNPCName = findQuestNPCName(NameQuest)
+            dbg(string.format("quest: %s | quái: %s (lv %s)", NameQuest, NameMon, LevelQuest))
+        end
+
+        local claimMob = getActiveClaim()
+
+        if claimMob and not questMatch(claimMob) then
+            -- đang nhận nhầm quest khác -> hủy (message.txt: AbandonQuest)
+            _atkOnly = nil
+            dbg("sai quest (" .. tostring(claimMob) .. ") -> abandon")
+            pcall(function() CommF:InvokeServer("AbandonQuest") end)
+            task.wait(0.5)
+        elseif claimMob then
+            -- ==== FARM QUÁI (message.txt): bay pivot+(0,20,5); tới nơi gom + đánh ====
+            local mob = findMob(claimMob) or findMob(Mon) or findMob(NameMon)
+            local part = mob and (mob.PrimaryPart or mob:FindFirstChild("HumanoidRootPart"))
+            if mob and part and mob:FindFirstChildOfClass("Humanoid")
+                and mob.Humanoid.Health > 0 then
+                _atkOnly = mob
+                local pos = part.Position
+                local goal = pos + (AutoFarm.Config.Weapon == "Fruit" and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 5))
+                local d = dist(pos)
+                grabMobs(claimMob)  -- gom từ 350 studs (BodyPosition)
+                if dist(goal) < 8 then
+                    FlySys.Cancel()
+                    bringMob(claimMob)  -- stack 3 con (isnetworkowner)
+                    dbg("gom + đánh " .. mob.Name)
+                else
+                    if d > 160 then
+                        dbg("bay tới quái " .. mob.Name)
+                    end
+                    FlySys.To(goal)
+                end
+            else
+                -- chưa thấy quái -> bay vòng vùng spawn (FortBuilder + EnemySpawns)
+                _atkOnly = nil
+                local spawns = getSpawnCFrames(claimMob)
+                if #spawns == 0 then spawns = getSpawnCFrames(Mon) end
+                if #spawns == 0 and CFrameMon then spawns = { CFrameMon } end
+                if #spawns > 0 then
+                    SpawnIdx = SpawnIdx + 1
+                    if SpawnIdx > #spawns then SpawnIdx = 1 end
+                    local goal = spawns[SpawnIdx].Position + Vector3.new(0, 25, 0)
+                    dbg("chưa thấy quái -> vùng spawn " .. tostring(claimMob))
+                    FlySys.To(CFrame.new(goal))
+                    if #spawns > 1 and dist(goal) < 15 then
+                        SpawnIdx = SpawnIdx + 1  -- tới nơi chưa có quái -> vùng tiếp
+                    end
+                end
+            end
+        else
+            -- chưa nhận quest -> bay NPC nhận
+            _atkOnly = nil
+            local dQuest = dist(CFrameQuest.Position)
+            if dQuest > AutoFarm.Config.QuestRange then
+                dbg(string.format("bay tới NPC quest (%.0f studs)", dQuest))
+                FlySys.To(CFrameQuest * CFrame.new(0, 5, 3))
+            else
+                task.wait(1)
+                dbg("StartQuest " .. tostring(NameQuest))
+                pcall(function() CommF:InvokeServer("StartQuest", NameQuest, LevelQuest) end)
+                task.wait(0.5)
+            end
+        end
+    end)
+end
+
+-- ============ API ============
+function AutoFarm.Start()
+    if AutoFarm.Enabled then
+        dbg("already running")
+        return
+    end
+    AutoFarm.Enabled = true
+    CheckQuest()
+    dbg(string.format("START | mode=%s | Sea%d | Lv.%d | %s | speed=%d",
+        AutoFarm.Mode, SeaIndex, plr.Data.Level.Value, tostring(NameMon), AutoFarm.Config.Speed))
+
+    thrBypass = task.spawn(function()
+        while AutoFarm.Enabled and task.wait(0.1) do
+            pcall(function()
+                _G.tapCooldown = 0
+                if getRoot() then sethiddenproperty(plr, "SimulationRadius", math.huge) end
+            end)
+        end
+    end)
+
+    connAtk = RunService.Heartbeat:Connect(attackStep)
+
+    thrSkill = task.spawn(function()
+        while AutoFarm.Enabled and task.wait(0.2) do
+            if AutoFarm.Mode == "Mastery" then masterySkillStep() end
+        end
+    end)
+
+    thrFarm = task.spawn(function()
+        while AutoFarm.Enabled and task.wait(0.2) do
+            farmStep()
+        end
+    end)
+end
+
+function AutoFarm.Stop()
+    if not AutoFarm.Enabled then
+        dbg("not running")
+        return
+    end
+    AutoFarm.Enabled = false
+    FlySys.Stop()
+    _atkOnly = nil
+    if connAtk then connAtk:Disconnect() connAtk = nil end
+    if thrFarm then task.cancel(thrFarm) thrFarm = nil end
+    if thrBypass then task.cancel(thrBypass) thrBypass = nil end
+    if thrSkill then task.cancel(thrSkill) thrSkill = nil end
+    castingSkill = false
+    SkillAimTarget = nil
+    -- trả lại JumpPower + gỡ BodyClip/eltrul (message10:3356 restore 50)
+    pcall(function()
+        local char = plr.Character
+        if char then
+            local hum = char:FindFirstChildOfClass("Humanoid")
+            if hum and hum.JumpPower == 0 then
+                hum.JumpPower = _G.AutoFarmSavedJP or 50
+            end
+            for _, n in ipairs({ "BodyClip", "eltrul" }) do
+                local h = char:FindFirstChild("Head")
+                if h then local b = h:FindFirstChild(n) if b then b:Destroy() end end
+            end
+        end
+        _G.AutoFarmSavedJP = nil
+    end)
+    dbg("STOP")
+end
+
+-- (khong auto-start: UI toggle se goi AutoFarm.Start())
+
+-- ==== AUTO HAKI (copy message 10:1974 AutoHaki + kaitun:622): join/respawn -> bat Aura ====
+task.spawn(function()
+    local lastHakiDbg = 0
+    while task.wait(1) do
+        pcall(function()
+            if not AutoFarm.Config.AutoHaki then return end
+            local c = plr.Character
+            if c and c:FindFirstChild("HumanoidRootPart") and not c:FindFirstChild("HasBuso") then
+                CommF:InvokeServer("Buso")
+                local now = tick()
+                if now - lastHakiDbg > 10 then
+                    lastHakiDbg = now
+                    dbg("haki: goi bat Aura (Buso)")
+                end
+            end
+        end)
+    end
+end)
+-- ==== AUTO M1: fruit -> LeftClickRemote, con lai register; dich = quai + player trong 60 studs ====
+task.spawn(function()
+    local lastM1Dbg = 0
+    while task.wait(0.1) do
+        pcall(function()
+            if not AutoFarm.Config.AutoM1 then return end
+            if castingSkill then return end
+            if masteryMeleeBlocked() then return end
+            local c = plr.Character
+            if not (c and c:FindFirstChild("HumanoidRootPart")) then return end
+            local hum = c:FindFirstChildOfClass("Humanoid")
+            if not hum or hum.Health <= 0 then return end
+            local enemies = getEnemiesIn(60)
+            -- M1 vs player: quet ca workspace.Characters (khong loc team/pvp - user request)
+            local targets = enemies
+            local chars = workspace:FindFirstChild("Characters")
+            if chars then
+                local rootPos = c.HumanoidRootPart.Position
+                for _, m in ipairs(chars:GetChildren()) do
+                    if m ~= c and m:IsA("Model") then
+                        local hrp2 = m:FindFirstChild("HumanoidRootPart")
+                        local hum2 = m:FindFirstChild("Humanoid")
+                        if hrp2 and hum2 and hum2.Health > 0
+                            and (hrp2.Position - rootPos).Magnitude <= 60 then
+                            table.insert(targets, m)
+                        end
+                    end
+                end
+            end
+            if #targets == 0 then return end
+            local tool = c:FindFirstChildOfClass("Tool")
+            local lcr = tool and tool:FindFirstChild("LeftClickRemote")
+            if lcr then
+                -- message31:633-641: direction = (dich - pivot).Unit, combo = chi so trong volley
+                local attackCount = 1
+                for _, e in ipairs(targets) do
+                    local hrp = e:FindFirstChild("HumanoidRootPart")
+                    if hrp then
+                        if tool.Name == "Mammoth-Mammoth" then
+                            -- 3nn:3961: Mammoth nhan vi tri (1 tham so)
+                            lcr:FireServer(hrp.Position)
+                        else
+                            lcr:FireServer((hrp.Position - c:GetPivot().Position).Unit, attackCount)
+                        end
+                        attackCount = attackCount + 1
+                    end
+                end
+                local nowL = tick()
+                if nowL - lastM1Dbg > 10 then
+                    lastM1Dbg = nowL
+                    dbg("m1: LCR x" .. (attackCount - 1))
+                end
+            else
+                -- khong co LCR (Melee/Sword...): register nhu truoc (message31 else-branch)
+                local ht = buildHitTable(targets)
+                if ht[1] then
+                    RegisterAttack:FireServer(0.1)
+                    RegisterHit:FireServer(unpack(ht))
+                end
+                local nowR = tick()
+                if nowR - lastM1Dbg > 10 then
+                    lastM1Dbg = nowR
+                    dbg("m1: register x" .. #targets)
+                end
+            end
+        end)
+    end
+end)
+-- ==== ANTI-AFK: chong kick Roblox (~20p idle) + chong handler kick cua Blox Fruits ====
+-- source: VxezeKaitun:196 + Xeno Safe Chest Farm BF (disable TAT CA Idled cu, lap 45s) + ccc.lua:5811
+-- BF ket noi LocalPlayer.Idled rieng de kick -> phai Disable handler cua game truoc, khong chi dap lai
+local vu = game:GetService("VirtualUser")
+local function antiAfkTick()
+    pcall(function()
+        vu:CaptureController()
+        vu:ClickButton2(Vector2.new())
+    end)
+end
+pcall(function()
+    -- handler cua minh: Idled co xay ra thi dap lai ngay (khong bi khoi phia game kick truoc)
+    local myConn = plr.Idled:Connect(function() antiAfkTick() end)
+    -- disable handler Idled cua game/BF (tru cua minh); game co the ket noi lai sau respawn -> tiep tuc tat
+    task.spawn(function()
+        while true do
+            task.wait(45)
+            pcall(function()
+                for _, conn in ipairs(getconnections(plr.Idled)) do
+                    if conn ~= myConn then conn:Disable() end
+                end
+            end)
+            antiAfkTick() -- van gui input dinh ky de Roblox khong kick sau ~20p idle
+        end
+    end)
+end)
+_G.HubAntiAfkTick = antiAfkTick
+print("[HUB] Anti-AFK: disable game Idled + periodic VirtualUser OK")
+print("[HUB] ck5: farm/nearest/material steps OK")
+-- ===== SERVER HOP API (3nn ServerHopFewest) =====
+-- _G.HubHop("ly do", maxPlayers) -> true = da nhan lenh hop (chay ngam), false = cooldown
+-- quet API cong khai -> chay server con cho trong, it nguoi nhat, bo server da ghe (reset moi gio)
+-- teleport bang __ServerBrowser cua Blox Fruits, fallback TeleportService
+do
+    local HOP_FILE = "ServerHopVisited.json"
+    local hopLastAt = 0
+    local hopFired = false       -- chong goi 2 lan khi hop dang chay (BF kick 267)
+    local hopLoadedAt = tick()   -- grace: khong hop ngay sau khi vao/execute (du lieu chua day du)
+    local hopVisited = {}
+    pcall(function()
+        hopVisited = game:GetService("HttpService"):JSONDecode(readfile(HOP_FILE))
+    end)
+    if type(hopVisited) ~= "table" then hopVisited = {} end
+
+    local function hopSaveVisited()
+        pcall(function()
+            writefile(HOP_FILE, game:GetService("HttpService"):JSONEncode(hopVisited))
+        end)
+    end
+
+    local function hopFetchServers(maxPages)
+        local HttpService = game:GetService("HttpService")
+        local servers, cursor = {}, ""
+        for page = 1, maxPages do
+            local url = "https://games.roblox.com/v1/games/" .. game.PlaceId ..
+                "/servers/Public?sortOrder=Asc&limit=100&excludeFullGames=true"
+            if cursor ~= "" then url = url .. "&cursor=" .. cursor end
+            local ok, res = pcall(function()
+                return HttpService:JSONDecode(game:HttpGet(url))
+            end)
+            if not ok or type(res) ~= "table" or type(res.data) ~= "table" then
+                warn("[Hop] loi lay API trang " .. page)
+                break
+            end
+            for _, s in pairs(res.data) do servers[#servers + 1] = s end
+            cursor = res.nextPageCursor
+            if not cursor or cursor == "null" then break end
+        end
+        return servers
+    end
+
+    local function hopPick(servers, cap)
+        local best, bestN = nil, math.huge
+        for _, s in pairs(servers) do
+            local id = tostring(s.id)
+            local n = tonumber(s.playing) or 0
+            local mx = tonumber(s.maxPlayers) or 0
+            if n < mx and n <= cap and n < bestN
+                and hopVisited[id] ~= true and id ~= game.JobId then
+                best, bestN = s, n
+            end
+        end
+        return best
+    end
+
+    _G.HubHop = function(reason, maxPlayers)
+        reason = tostring(reason or "hop")
+        maxPlayers = tonumber(maxPlayers) or 3
+        local now = tick()
+        if now - hopLastAt < 10 then
+            print("[HUB] hop: " .. reason .. " - cooldown 10s, bo qua")
+            return false
+        end
+        if hopFired then
+            print("[HUB] hop: " .. reason .. " - da gui hop roi, cho lan sau")
+            return false
+        end
+        if not game:IsLoaded() then
+            print("[HUB] hop: " .. reason .. " - game chua load xong, bo qua (tran kick)")
+            return false
+        end
+        if now - hopLoadedAt < 10 then
+            print("[HUB] hop: " .. reason .. " - vua vao server, cho them 10s (tran kick)")
+            return false
+        end
+        hopLastAt = now
+        local hour = os.date("!*t").hour
+        if hopVisited._hour ~= hour then
+            hopVisited = { _hour = hour }
+        end
+        print("[HUB] hop: " .. reason .. " - dang tim server it nguoi nhat...")
+        task.spawn(function()
+            -- kiem tra trang thai truoc khi teleport (BF kick khi chet/o ghe)
+            local c = game:GetService("Players").LocalPlayer.Character
+            local hum = c and c:FindFirstChildOfClass("Humanoid")
+            if hum then
+                if hum.Health <= 0 then
+                    print("[HUB] hop: " .. reason .. " - dang chet, huy hop (tran kick)")
+                    return
+                end
+                if hum.Sit then
+                    hum.Sit = false -- di xuong ghe/thuyen truoc khi hop (tran kick)
+                    task.wait(0.6)
+                end
+            end
+            local servers = hopFetchServers(5)
+            local target = hopPick(servers, maxPlayers)
+            if not target then target = hopPick(servers, math.huge) end
+            if not target and #servers > 0 then
+                hopVisited = { _hour = hour }
+                hopSaveVisited()
+                target = hopPick(servers, math.huge)
+            end
+            if not target then
+                warn("[Hop] " .. reason .. " - khong tim thay server moi -> teleport ngau nhien")
+                hopFired = true
+                local okR = pcall(function() game:GetService("TeleportService"):Teleport(game.PlaceId) end)
+                if not okR then hopFired = false end
+                return
+            end
+            local id = tostring(target.id)
+            hopVisited[id] = true
+            hopSaveVisited()
+            print(string.format("[HUB] hop: %s -> server %s (%s nguoi)", reason, id, tostring(target.playing)))
+            hopFired = true
+            local ok = pcall(function()
+                local btn = game:GetService("ReplicatedStorage"):FindFirstChild("__ServerBrowser")
+                assert(btn, "no __ServerBrowser")
+                btn:InvokeServer("teleport", id)
+            end)
+            if not ok then
+                local ok2 = pcall(function()
+                    game:GetService("TeleportService"):TeleportToPlaceInstance(game.PlaceId, id)
+                end)
+                if not ok2 then hopFired = false end
+            end
+        end)
+        return true
+    end
+    print("[HUB] ckhop: server-hop API (fewest) OK")
+end
+-- ===== ANTI-KICK AFK =====
+-- moi 7-12 phut dung di chuyen 6-15s (random) -> gianh mach; luc nghi van gui input Anti-AFK
+_G.HubAFKPause = false
+task.spawn(function()
+    while true do
+        task.wait(math.random(420, 720))
+        _G.HubAFKPause = true
+        local pauseEnd = tick() + math.random(6, 15)
+        while tick() < pauseEnd do
+            if _G.HubAntiAfkTick then pcall(_G.HubAntiAfkTick) end
+            task.wait(3)
+        end
+        _G.HubAFKPause = false
+    end
+end)
+print("[HUB] ckafk: anti-kick pause OK")
+-- ==== BananaCat farming modules: auto-start stripped, UI drives Start/Stop ====
+-- [stripped] Auto Kill Mob.txt -> _G.KillMob
+do local okM, errM = pcall(function()
+-- Auto Kill Mob - Banana Cat "Auto Kill Mob" (3nn_main:8478) - execute là chạy
+-- Copy từ 3nn: TableMob (8479 - list quái từ Quests + EnemySpawns) + FarmSelectMob (8524)
+-- API: _G.KillMob { Config.Mobs = {name,...}, Config.UseSkill=false, Start(), Stop(), Refresh() }
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+local TS = game:GetService("TweenService")
+local VIM = game:GetService("VirtualInputManager")
+
+local plr = Players.LocalPlayer
+local Net = require(RS:WaitForChild("Modules"):WaitForChild("Net"))
+local RegisterAttack = Net:RemoteEvent("RegisterAttack", true)
+local RegisterHit = Net:RemoteEvent("RegisterHit", true)
+
+local KillMob = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        Mobs = {},          -- { "Monkey", "Banana Guard", ... } (để rỗng = list gợi ý từ Quests)
+        Speed = 350,
+        UseSkill = false,
+        Skills = { "Z", "X", "C" },
+        Hold = 0.4,
+        Debug = true,
+    },
+}
+_G.KillMob = KillMob
+
+local lastDbg = 0
+local function dbg(msg)
+    if not KillMob.Config.Debug then return end
+    local now = tick()
+    if now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[KillMob] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+end
+
+-- ============ MOVEMENT ============
+
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = game.Players.LocalPlayer.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function toTarget(target)
+    if not target then cancelMove() return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    if ensureFloat then ensureFloat() end
+    -- 3nn toTarget: <150 studs -> snap ngay (het git o cu ly gan)
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    -- chi cap nhat dich moi; giu trang thai bam de stepMove phat hien ket
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove()
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    if ensureFloat then ensureFloat() end
+
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+
+    local now = tick()
+    local dtx = dt or (now - (MoveSt.lastTick or now))
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+
+    local spd = KillMob.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- ============ LIST QUÁI (3nn TableMob:8479) ============
+function KillMob.Refresh()
+    local list, seen = {}, {}
+    pcall(function()
+        local Quests = require(RS.Quests)
+        for _, a in pairs(Quests) do
+            for _, b in pairs(a) do
+                if b.Task then
+                    for name, count in pairs(b.Task) do
+                        if count > 1 and not seen[name] then
+                            seen[name] = true
+                            list[#list + 1] = name
+                        end
+                    end
+                end
+            end
+        end
+    end)
+    pcall(function()
+        local spawns = workspace._WorldOrigin.EnemySpawns
+        for _, v in ipairs(spawns:GetChildren()) do
+            if v:IsA("BasePart") and not string.find(v.Name, "Boss") and not seen[v.Name] then
+                seen[v.Name] = true
+                list[#list + 1] = v.Name
+            end
+        end
+    end)
+    if #KillMob.Config.Mobs == 0 then
+        KillMob.Config.Mobs = { list[1] or "Monkey" }
+    end
+    dbg("refresh: " .. tostring(#list) .. " tên quái | đang chọn: " .. table.concat(KillMob.Config.Mobs, ", "))
+    return list
+end
+
+-- ============ TÌM QUÁI / VÙNG SPAWN ============
+local function findMob(name)
+    local best, bestD = nil, 9e9
+    local root = getRoot()
+    if not root then return nil end
+    local function scan(container)
+        for _, v in ipairs(container:GetChildren()) do
+            if v:IsA("Model") and (v.Name == name or string.find(v.Name, name, 1, true)) then
+                local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChildOfClass("Humanoid")
+                if hrp and hum and hum.Health > 0 and v ~= plr.Character then
+                    local d = (hrp.Position - root.Position).Magnitude
+                    if d < bestD then best, bestD = v, d end
+                end
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    for _, folder in ipairs(workspace.Enemies:GetChildren()) do
+        if folder:IsA("Folder") then scan(folder) end
+    end
+    return best, bestD
+end
+
+local function getSpawnParts(name)
+    local out = {}
+    pcall(function()
+        for _, v in ipairs(workspace._WorldOrigin.EnemySpawns:GetChildren()) do
+            if v:IsA("BasePart") and (v.Name == name or string.find(v.Name, name, 1, true)) then
+                table.insert(out, v)
+            end
+        end
+    end)
+    return out
+end
+
+local function detectParts(name)
+    local parts = getSpawnParts(name)
+    if #parts == 0 then
+        pcall(function()
+            for _, v in ipairs(workspace:GetDescendants()) do
+                if v:IsA("BasePart") and v.Name == name and not v:GetAttribute("Ignored") then
+                    table.insert(parts, v)
+                end
+            end
+        end)
+    end
+    return parts
+end
+
+-- ============ GOM + ĐÁNH (3nn FarmSelectMob:8524) ============
+local function grabMobs(monName)
+    if not monName then return end
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+    local root = getRoot()
+    if not root then return end
+    local sum, count, list = Vector3.zero, 0, {}
+    for _, y in ipairs(workspace.Enemies:GetChildren()) do
+        if y.Name == monName or string.find(y.Name, tostring(monName), 1, true) then
+            local hum, hrp = y:FindFirstChild("Humanoid"), y:FindFirstChild("HumanoidRootPart")
+            if hum and hum.Health > 0 and hrp and (hrp.Position - root.Position).Magnitude <= 350 then
+                sum = sum + hrp.Position
+                count = count + 1
+                list[#list + 1] = y
+            end
+        end
+    end
+    if count == 0 then return end
+    local mid = CFrame.new(sum / count)
+    for _, y in ipairs(list) do
+        local hrp = y:FindFirstChild("HumanoidRootPart")
+        if hrp then
+            local bp = hrp:FindFirstChild("FarmingPosition") or Instance.new("BodyPosition")
+            bp.Name = "FarmingPosition"
+            bp.MaxForce = Vector3.new(4000, 4000, 4000)
+            bp.P, bp.D = 4.12, 1000
+            bp.Position = mid.Position
+            bp.Parent = hrp
+            pcall(function() y.HumanoidRootPart.CFrame = mid end)
+        end
+    end
+end
+
+local _atkOnly = nil
+local _lastAtk = 0
+
+local function getEnemiesIn(range, only)
+    local root = getRoot()
+    if not root then return {} end
+    local targets = {}
+    local function scan(container)
+        for _, v in ipairs(container:GetChildren()) do
+            if only then
+                if v == only and v:FindFirstChild("Humanoid") and v:FindFirstChild("HumanoidRootPart")
+                    and v.Humanoid.Health > 0 then
+                    targets[#targets + 1] = v
+                end
+            else
+                local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChild("Humanoid")
+                if v ~= plr.Character and hrp and hum and hum.Health > 0
+                    and (hrp.Position - root.Position).Magnitude <= range then
+                    targets[#targets + 1] = v
+                end
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    if not only then
+        for _, folder in ipairs(workspace.Enemies:GetChildren()) do
+            if folder:IsA("Folder") then scan(folder) end
+        end
+    end
+    return targets
+end
+
+local function equipWeapon()
+    -- chon do theo Settings > Select Weapon (Melee/Sword/Gun/Fruit)
+    local want = "Melee"
+    pcall(function()
+        local af = _G.AutoFarmNM
+        if af and af.Config then want = af.Config.Weapon or "Melee" end
+    end)
+    local tip = want == "Fruit" and "Blox Fruit" or want
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChildOfClass("Tool")
+    if tool and tool.ToolTip == tip then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    local hum = c:FindFirstChildOfClass("Humanoid")
+    if not hum then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == tip then
+            hum:EquipTool(t)
+            return
+        end
+    end
+end
+
+local function buildHitTable(targets)
+    local y = { [1] = nil, [2] = {}, [4] = "078da5141" }
+    for _, L in pairs(targets) do
+        pcall(function()
+            if not y[1] then y[1] = L.Head or L.HumanoidRootPart end
+            table.insert(y[2], { [1] = L, [2] = L.HumanoidRootPart })
+            table.insert(y[2], L)
+        end)
+    end
+    return y
+end
+
+local _casting = false
+
+local function attackStep()
+    if not KillMob.Enabled then return end
+    local now = tick()
+    if now - _lastAtk < 0.05 then return end
+    pcall(function()
+        if _casting then return end
+        equipWeapon()
+        local only = _atkOnly
+        if only and (not only.Parent or not only:FindFirstChild("Humanoid")
+            or only.Humanoid.Health <= 0) then
+            only, _atkOnly = nil, nil
+        end
+        local targets = {}
+        if only then
+            local d35 = dist(only.HumanoidRootPart.Position + Vector3.new(0, 35, 0))
+            if d35 < 150 then
+                targets = getEnemiesIn(300, only)
+            end
+        end
+        if #targets == 0 then return end
+        local y = buildHitTable(targets)
+        if not y[1] then return end
+        for _ = 1, 5 do
+            RegisterAttack:FireServer(0.1)
+            RegisterHit:FireServer(unpack(y))
+        end
+        _lastAtk = now
+    end)
+end
+
+local function skillStep()
+    if not KillMob.Config.UseSkill then return end
+    pcall(function()
+        local t = _atkOnly
+        if not (t and t.Parent and t:FindFirstChild("Humanoid")
+            and t.Humanoid.Health > 0 and t:FindFirstChild("HumanoidRootPart")) then return end
+        if dist(t.HumanoidRootPart.Position) > 300 then return end
+        _casting = true
+        for _, key in ipairs(KillMob.Config.Skills) do
+            if not (t.Parent and t:FindFirstChild("Humanoid") and t.Humanoid.Health > 0) then break end
+            pcall(function()
+                VIM:SendKeyEvent(true, key, false, game)
+                task.wait(KillMob.Config.Hold)
+                VIM:SendKeyEvent(false, key, false, game)
+            end)
+            task.wait(0.1)
+        end
+        _casting = false
+        task.wait(0.3)
+    end)
+    _casting = false
+end
+
+-- ============ FARM LOOP (3nn FarmSelectMob:8524) ============
+local SpawnIdx = 0
+
+local function farmOne(name)
+    local mob, d = findMob(name)
+    if mob then
+        _atkOnly = mob
+        local goal = mob.HumanoidRootPart.Position + ((_G.AutoFarmNM and _G.AutoFarmNM.Config.Weapon == "Fruit") and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 5))
+        grabMobs(name)
+        if dist(goal) < 8 then
+            cancelMove()
+            dbg(string.format("gom + đánh %s (%.0f studs)", mob.Name, d))
+        else
+            if d > 160 then dbg("bay tới " .. mob.Name) end
+            toTarget(goal)
+        end
+        return true
+    end
+    _atkOnly = nil
+    local parts = detectParts(name)
+    if #parts > 0 then
+        SpawnIdx = SpawnIdx + 1
+        if SpawnIdx > #parts then SpawnIdx = 1 end
+        local part = parts[SpawnIdx]
+        dbg("chưa thấy -> vùng spawn " .. name)
+        toTarget(part.CFrame * CFrame.new(0, 60, 0))
+        if dist(part.Position) <= 100 then task.wait(1) end
+    else
+        dbg("không thấy quái/spawn: " .. name)
+        task.wait(2)
+    end
+    return false
+end
+
+local function step()
+    pcall(function()
+        if not getRoot() then return end
+        local mobs = KillMob.Config.Mobs
+        if #mobs == 0 then
+            dbg("Config.Mobs rỗng -> lấy list gợi ý")
+            KillMob.Refresh()
+            return
+        end
+        for _, name in ipairs(mobs) do
+            if not KillMob.Enabled then return end
+            local mob = findMob(name)
+            if mob then
+                farmOne(name)
+                return
+            end
+        end
+        farmOne(mobs[1])
+    end)
+end
+
+-- ============ API ============
+local connMove, connAtk, thrLoop, thrSkill
+
+function KillMob.Start()
+    if KillMob.Enabled then
+        dbg("already running")
+        return
+    end
+    KillMob.Enabled = true
+    KillMob.Status = "running"
+    if #KillMob.Config.Mobs == 0 then KillMob.Refresh() end
+    dbg("START | mobs: " .. table.concat(KillMob.Config.Mobs, ", "))
+    connMove = RunService.Heartbeat:Connect(function()
+        if not KillMob.Enabled then return end
+        pcall(stepMove)
+    end)
+    connAtk = RunService.Heartbeat:Connect(attackStep)
+    thrLoop = task.spawn(function()
+        while KillMob.Enabled and task.wait(0.2) do
+            pcall(step)
+        end
+    end)
+    thrSkill = task.spawn(function()
+        while KillMob.Enabled and task.wait(0.4) do
+            pcall(skillStep)
+        end
+    end)
+end
+
+function KillMob.Stop()
+    if not KillMob.Enabled then
+        dbg("not running")
+        return
+    end
+    KillMob.Enabled = false
+    KillMob.Status = "idle"
+    cancelMove()
+    _atkOnly = nil
+    if connMove then connMove:Disconnect() connMove = nil end
+    if connAtk then connAtk:Disconnect() connAtk = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    if thrSkill then task.cancel(thrSkill) thrSkill = nil end
+    _casting = false
+    dbg("STOP")
+end
+end)
+if not okM then warn("[HUB] module KillMob load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.KillMob.Config.Debug = false end)
+-- [stripped] Auto Kill Boss.txt -> _G.KillBoss
+do local okM, errM = pcall(function()
+-- Auto Kill Boss - Banana Cat "Auto Boss" (3nn_main:8596) - execute là chạy
+-- Copy từ 3nn: danh sách boss (8597) + TableBoss (8639) + AutoKillBoss (8674) + Hop Server Find Boss
+-- API: _G.KillBoss { Config.Boss="Dough King", Config.KillAll=false, Config.HopIfNotFound=false,
+--                    Start(), Stop(), Refresh() -> {tên boss đang có} }
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+local TS = game:GetService("TweenService")
+
+local plr = Players.LocalPlayer
+local Net = require(RS:WaitForChild("Modules"):WaitForChild("Net"))
+local RegisterAttack = Net:RemoteEvent("RegisterAttack", true)
+local RegisterHit = Net:RemoteEvent("RegisterHit", true)
+local CommF = RS.Remotes.CommF_
+
+-- danh sách boss chuẩn (3nn:8597)
+local BOSS_LIST = {
+    "Gorilla King", "Bobby", "The Saw", "Yeti", "Mob Leader", "Vice Admiral",
+    "Saber Expert", "Warden", "Chief Warden", "Swan", "Magma Admiral",
+    "Fishman Lord", "Wysper", "Thunder God", "Cyborg", "Ice Admiral",
+    "Diamond", "Jeremy", "Orbitus", "Don Swan", "Smoke Admiral",
+    "Awakened Ice Admiral", "Tide Keeper", "Stone", "Island Empress",
+    "Kilo Admiral", "Captain Elephant", "Beautiful Pirate", "Longma",
+    "Cake Queen", "GreyBeard", "Order", "Cursed Captain", "Darkbeard",
+    "Soul Reaper", "rip_indra True Form", "Mihawk", "Cake Prince", "Dough King",
+}
+
+local KillBoss = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        Boss = "Dough King",   -- tên trong BOSS_LIST
+        KillAll = false,       -- đánh boss bất kỳ đang có
+        HopIfNotFound = false, -- không thấy boss -> hop server
+        Speed = 350,
+        Debug = true,
+    },
+}
+_G.KillBoss = KillBoss
+
+local lastDbg = 0
+local function dbg(msg)
+    if not KillBoss.Config.Debug then return end
+    local now = tick()
+    if now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[KillBoss] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+end
+
+-- ============ MOVEMENT ============
+
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = game.Players.LocalPlayer.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function toTarget(target)
+    if not target then cancelMove() return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    if ensureFloat then ensureFloat() end
+    -- 3nn toTarget: <150 studs -> snap ngay (het git o cu ly gan)
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    -- chi cap nhat dich moi; giu trang thai bam de stepMove phat hien ket
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove()
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    if ensureFloat then ensureFloat() end
+
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+
+    local now = tick()
+    local dtx = dt or (now - (MoveSt.lastTick or now))
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+
+    local spd = KillBoss.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- ============ TÌM BOSS (3nn TableBoss:8639 - Enemies + ReplicatedStorage) ============
+local function findBossIn(container, name)
+    for _, v in ipairs(container:GetChildren()) do
+        if v:IsA("Model") and (name == nil or v.Name == name) then
+            local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChildOfClass("Humanoid")
+            if hrp and hum and hum.Health > 0 and v ~= plr.Character then
+                return v
+            end
+        end
+    end
+    return nil
+end
+
+function KillBoss.Refresh()
+    local present = {}
+    local seen = {}
+    local function scan(container)
+        for _, v in ipairs(container:GetChildren()) do
+            if v:IsA("Model") and not seen[v.Name] then
+                local hum = v:FindFirstChildOfClass("Humanoid")
+                if hum and hum.Health > 0 and table.find(BOSS_LIST, v.Name) then
+                    seen[v.Name] = true
+                    present[#present + 1] = v.Name
+                end
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    scan(RS)
+    dbg("boss hiện có: " .. (#present > 0 and table.concat(present, ", ") or "không có"))
+    return present
+end
+
+local function getTargetBoss()
+    if KillBoss.Config.KillAll then
+        local list = KillBoss.Refresh()
+        if #list > 0 then return list[1] end
+        return nil
+    end
+    local b = KillBoss.Config.Boss
+    local m = findBossIn(workspace.Enemies, b) or findBossIn(RS, b)
+    return m and m.Name or nil
+end
+
+-- ============ ĐÁNH ============
+local _atkOnly = nil
+local _lastAtk = 0
+local _casting = false
+
+local function getEnemiesIn(range, only)
+    local root = getRoot()
+    if not root then return {} end
+    local targets = {}
+    local function scan(container)
+        for _, v in ipairs(container:GetChildren()) do
+            if only then
+                if v == only and v:FindFirstChild("Humanoid") and v:FindFirstChild("HumanoidRootPart")
+                    and v.Humanoid.Health > 0 then
+                    targets[#targets + 1] = v
+                end
+            else
+                local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChild("Humanoid")
+                if v ~= plr.Character and hrp and hum and hum.Health > 0
+                    and (hrp.Position - root.Position).Magnitude <= range then
+                    targets[#targets + 1] = v
+                end
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    if not only then
+        for _, folder in ipairs(workspace.Enemies:GetChildren()) do
+            if folder:IsA("Folder") then scan(folder) end
+        end
+    end
+    return targets
+end
+
+local function equipWeapon()
+    -- chon do theo Settings > Select Weapon (Melee/Sword/Gun/Fruit)
+    local want = "Melee"
+    pcall(function()
+        local af = _G.AutoFarmNM
+        if af and af.Config then want = af.Config.Weapon or "Melee" end
+    end)
+    local tip = want == "Fruit" and "Blox Fruit" or want
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChildOfClass("Tool")
+    if tool and tool.ToolTip == tip then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    local hum = c:FindFirstChildOfClass("Humanoid")
+    if not hum then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == tip then
+            hum:EquipTool(t)
+            return
+        end
+    end
+end
+
+local function buildHitTable(targets)
+    local y = { [1] = nil, [2] = {}, [4] = "078da5141" }
+    for _, L in pairs(targets) do
+        pcall(function()
+            if not y[1] then y[1] = L.Head or L.HumanoidRootPart end
+            table.insert(y[2], { [1] = L, [2] = L.HumanoidRootPart })
+            table.insert(y[2], L)
+        end)
+    end
+    return y
+end
+
+local function attackStep()
+    if not KillBoss.Enabled then return end
+    local now = tick()
+    if now - _lastAtk < 0.05 then return end
+    pcall(function()
+        if _casting then return end
+        equipWeapon()
+        local only = _atkOnly
+        if only and (not only.Parent or not only:FindFirstChild("Humanoid")
+            or only.Humanoid.Health <= 0) then
+            only, _atkOnly = nil, nil
+        end
+        local targets = {}
+        if only then
+            local d35 = dist(only.HumanoidRootPart.Position + Vector3.new(0, 35, 0))
+            if d35 < 150 then
+                targets = getEnemiesIn(350, only)
+            end
+        end
+        if #targets == 0 then return end
+        local y = buildHitTable(targets)
+        if not y[1] then return end
+        for _ = 1, 5 do
+            RegisterAttack:FireServer(0.1)
+            RegisterHit:FireServer(unpack(y))
+        end
+        _lastAtk = now
+    end)
+end
+
+local lastHop = 0
+
+local function step()
+    pcall(function()
+        if not getRoot() then return end
+        local name = getTargetBoss()
+        if name then
+            local m = findBossIn(workspace.Enemies, name) or findBossIn(RS, name)
+            if m and m:FindFirstChild("HumanoidRootPart") then
+                _atkOnly = m
+                local goal = m.HumanoidRootPart.Position + ((_G.AutoFarmNM and _G.AutoFarmNM.Config.Weapon == "Fruit") and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 7))
+                -- gom boss về (3nn sizepart/BringMob) nếu ở gần
+                if dist(m.HumanoidRootPart.Position) < 350 then
+                    pcall(function()
+                        local bp = m.HumanoidRootPart:FindFirstChild("FarmingPosition")
+                            or Instance.new("BodyPosition")
+                        bp.Name = "FarmingPosition"
+                        bp.MaxForce = Vector3.new(4000, 4000, 4000)
+                        bp.P, bp.D = 4.12, 1000
+                        bp.Position = getRoot().Position
+                        bp.Parent = m.HumanoidRootPart
+                    end)
+                end
+                if dist(goal) < 8 then
+                    cancelMove()
+                    dbg("đánh boss " .. name)
+                else
+                    toTarget(goal)
+                end
+                return
+            end
+        end
+        _atkOnly = nil
+        if KillBoss.Config.HopIfNotFound and tick() - lastHop > 10 then
+            lastHop = tick()
+            dbg("không thấy boss -> hop server")
+            if _G.HubHop then _G.HubHop("boss", 3) end
+        else
+            dbg("chưa thấy " .. (KillBoss.Config.KillAll and "boss nào" or KillBoss.Config.Boss))
+            task.wait(3)
+        end
+    end)
+end
+
+-- ============ API ============
+local connMove, connAtk, thrLoop
+
+function KillBoss.Start()
+    if KillBoss.Enabled then
+        dbg("already running")
+        return
+    end
+    KillBoss.Enabled = true
+    KillBoss.Status = "running"
+    dbg("START | boss: " .. (KillBoss.Config.KillAll and "ALL" or KillBoss.Config.Boss))
+    connMove = RunService.Heartbeat:Connect(function()
+        if not KillBoss.Enabled then return end
+        pcall(stepMove)
+    end)
+    connAtk = RunService.Heartbeat:Connect(attackStep)
+    thrLoop = task.spawn(function()
+        while KillBoss.Enabled and task.wait(0.2) do
+            pcall(step)
+        end
+    end)
+end
+
+function KillBoss.Stop()
+    if not KillBoss.Enabled then
+        dbg("not running")
+        return
+    end
+    KillBoss.Enabled = false
+    KillBoss.Status = "idle"
+    cancelMove()
+    _atkOnly = nil
+    if connMove then connMove:Disconnect() connMove = nil end
+    if connAtk then connAtk:Disconnect() connAtk = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    dbg("STOP")
+end
+KillBoss.BossList = BOSS_LIST
+end)
+if not okM then warn("[HUB] module KillBoss load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.KillBoss.Config.Debug = false end)
+-- [stripped] AutoKillBoss.txt -> _G.AutoKillBoss
+do local okM, errM = pcall(function()
+-- AutoKillBoss - Banana Cat "Boss Rip Indra / Soul Reaper / Dough King / Darkbeard" (3nn:5749-5854)
+-- Copy từ: VxezeHub_Fixed.lua:1907 (SpawnDarkbeard) + :3384 (SpawnSoulReaper)
+--          message.txt:4348-4360 (Summon Rip Indra) + :4404 (Elite) + message 10:3515 (Dough)
+-- API: _G.AutoKillBoss.Start() / .Stop() / .Config { EliteHunter, SoulReaper, DoughKing, Darkbeard, RipIndra, Attack }
+-- Chạy nền: summon theo cờ + attack boss xuất hiện trong workspace.Enemies
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+local TS = game:GetService("TweenService")
+
+local plr = Players.LocalPlayer
+local CommF = RS:WaitForChild("Remotes"):WaitForChild("CommF_")
+local Net = require(RS:WaitForChild("Modules"):WaitForChild("Net"))
+local RegisterAttack = Net:RemoteEvent("RegisterAttack", true)
+local RegisterHit = Net:RemoteEvent("RegisterHit", true)
+
+local AutoKillBoss = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        EliteHunter = false,   -- Auto Elite Hunter (Sea 3)
+        SoulReaper = false,    -- Summon Soul Reaper (Hallow Essence -> bàn thờ)
+        DoughKing = false,     -- Summon Dough King (Sweet Chalice -> CakePrinceSpawner)
+        Darkbeard = false,     -- Summon Darkbeard (Fist of Darkness -> Dark Arena)
+        RipIndra = false,      -- Summon Rip Indra (3 pad Haki + God's Chalice)
+        Attack = true,         -- đánh boss khi xuất hiện
+        Speed = 350,
+        Debug = true,
+    },
+}
+_G.AutoKillBoss = AutoKillBoss
+
+local ELITES = { "Tyrant of the Skies", "Diablo", "Urban", "Deandre" }
+local BOSSES = { "Soul Reaper", "Dough King", "Darkbeard", "Rip Indra" }
+
+local lastDbg = 0
+local function dbg(msg)
+    if not AutoKillBoss.Config.Debug then return end
+    local now = tick()
+    if now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[AutoKillBoss] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function seaIndex()
+    local id = game.PlaceId
+    if id == 2753915549 or id == 85211729168715 then return 1 end
+    if id == 4442272183 or id == 79091703265657 then return 2 end
+    return 3
+end
+local Sea = seaIndex()
+
+-- ============ HELPERS ============
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+local function hasTool(name)
+    local c = plr.Character
+    if c and c:FindFirstChild(name) then return true end
+    local bp = plr:FindFirstChild("Backpack")
+    return bp and bp:FindFirstChild(name) or false
+end
+
+local function equipToolName(name)
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChild(name)
+    if tool then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    local t = bp:FindFirstChild(name)
+    if t and t:IsA("Tool") then
+        local hum = c:FindFirstChildOfClass("Humanoid")
+        if hum then hum:EquipTool(t) end
+    end
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+end
+
+-- ============ MOVEMENT ============
+
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = game.Players.LocalPlayer.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function setMoveGoal(target)
+    if not target then cancelMove() return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    if ensureFloat then ensureFloat() end
+    -- 3nn toTarget: <150 studs -> snap ngay (het git o cu ly gan)
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    -- chi cap nhat dich moi; giu trang thai bam de stepMove phat hien ket
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove()
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    if ensureFloat then ensureFloat() end
+
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+
+    local now = tick()
+    local dtx = dt or (now - (MoveSt.lastTick or now))
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+
+    local spd = AutoKillBoss.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- ============ FIND BOSS ============
+local function findTarget()
+    local root = getRoot()
+    if not root then return nil end
+    local best, bestD = nil, 9e9
+    local function consider(m)
+        if m:FindFirstChild("Humanoid") and m:FindFirstChild("HumanoidRootPart")
+            and m.Humanoid.Health > 0 then
+            local d = (m.HumanoidRootPart.Position - root.Position).Magnitude
+            if d < bestD then best, bestD = m, d end
+        end
+    end
+    for _, m in ipairs(workspace.Enemies:GetChildren()) do
+        if m:IsA("Model") and m:GetAttribute("Level") and table.find(ELITES, m.Name) then
+            consider(m)  -- elite (message.txt:4411)
+        elseif table.find(BOSSES, m.Name) then
+            consider(m)
+        end
+    end
+    return best, bestD
+end
+
+-- ============ ATTACK (M1 FireServer) ============
+local _atkOnly, _lastAtk = nil, 0
+
+local function equipWeapon()
+    -- chon do theo Settings > Select Weapon (Melee/Sword/Gun/Fruit)
+    local want = "Melee"
+    pcall(function()
+        local af = _G.AutoFarmNM
+        if af and af.Config then want = af.Config.Weapon or "Melee" end
+    end)
+    local tip = want == "Fruit" and "Blox Fruit" or want
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChildOfClass("Tool")
+    if tool and tool.ToolTip == tip then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    local hum = c:FindFirstChildOfClass("Humanoid")
+    if not hum then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == tip then
+            hum:EquipTool(t)
+            return
+        end
+    end
+end
+
+local function buildHitTable(targets)
+    local y = { [1] = nil, [2] = {}, [4] = "078da5141" }
+    for _, L in pairs(targets) do
+        pcall(function()
+            if not y[1] then y[1] = L.Head or L.HumanoidRootPart end
+            table.insert(y[2], { [1] = L, [2] = L.HumanoidRootPart })
+            table.insert(y[2], L)
+        end)
+    end
+    return y
+end
+
+local function attackStep()
+    if not AutoKillBoss.Enabled or not AutoKillBoss.Config.Attack then return end
+    local now = tick()
+    if now - _lastAtk < 0.05 then return end
+    pcall(function()
+        equipWeapon()
+        local only = _atkOnly
+        if only and (not only.Parent or not only:FindFirstChild("Humanoid")
+            or only.Humanoid.Health <= 0) then
+            only, _atkOnly = nil, nil
+        end
+        if not only then return end
+        local d35 = dist(only.HumanoidRootPart.Position + Vector3.new(0, 35, 0))
+        if d35 >= 150 then return end
+        local y = buildHitTable({ only })
+        if not y[1] then return end
+        for _ = 1, 5 do
+            RegisterAttack:FireServer(0.1)
+            RegisterHit:FireServer(unpack(y))
+        end
+        _lastAtk = now
+        if now % 5 < 0.1 then
+            dbg("attack " .. only.Name)
+        end
+    end)
+end
+
+-- ============ SUMMON (copy source) ============
+local lastSummon = {}
+
+local function throttle(key, sec)
+    if lastSummon[key] and tick() - lastSummon[key] < sec then return false end
+    lastSummon[key] = tick()
+    return true
+end
+
+-- Soul Reaper: Hallow Essence -> bàn thờ Haunted Castle (Vxeze:3384)
+local ALTAR_SOUL = Vector3.new(-8932.32, 146.83, 6062.55)
+local function summonSoulReaper()
+    if Sea ~= 3 or not throttle("soul", 5) then return end
+    if workspace.Enemies:FindFirstChild("Soul Reaper") then return end
+    if hasTool("Hallow Essence") then
+        if dist(ALTAR_SOUL) > 8 then
+            setMoveGoal(CFrame.new(ALTAR_SOUL))
+            return
+        end
+        cancelMove()
+        equipToolName("Hallow Essence")
+        task.wait(0.5)
+        pcall(function()
+            local t = plr.Character and plr.Character:FindFirstChild("Hallow Essence")
+            if t and t:FindFirstChild("Handle") then t.Activated:Fire() end
+        end)
+        dbg("summon Soul Reaper (Hallow Essence)")
+        task.wait(1)
+    else
+        dbg("cần Hallow Essence (farm xương Haunted Castle trước)")
+    end
+end
+
+-- Dough King: Sweet Chalice -> CakePrinceSpawner (Vxeze:2377 + message10:3515)
+local function summonDoughKing()
+    if Sea ~= 3 or not throttle("dough", 5) then return end
+    if workspace.Enemies:FindFirstChild("Dough King") then return end
+    if hasTool("Sweet Chalice") then
+        pcall(function() CommF:InvokeServer("CakePrinceSpawner") end)
+        dbg("summon Dough King (CakePrinceSpawner)")
+    elseif hasTool("God's Chalice") then
+        pcall(function() CommF:InvokeServer("SweetChaliceNpc") end)  -- đổi chalice -> Sweet (cần 10 Conjured Cocoa)
+        dbg("đổi God's Chalice -> Sweet Chalice (cần 10 Conjured Cocoa)")
+    else
+        dbg("cần Sweet Chalice (10 Conjured Cocoa + God's Chalice)")
+    end
+end
+
+-- Darkbeard: Fist of Darkness -> Dark Arena (3777.63, 14.97, -3499.05) (Vxeze:1907)
+local ALTAR_DARK = Vector3.new(3777.63, 14.97, -3499.05)
+local function summonDarkbeard()
+    if Sea ~= 2 or not throttle("dark", 5) then return end
+    if workspace.Enemies:FindFirstChild("Darkbeard") then return end
+    if hasTool("Fist of Darkness") then
+        if dist(ALTAR_DARK) > 20 then
+            setMoveGoal(CFrame.new(ALTAR_DARK))
+            return
+        end
+        cancelMove()
+        equipToolName("Fist of Darkness")
+        task.wait(0.5)
+        pcall(function()
+            local arena = workspace.Map:FindFirstChild("Dark Arena")
+                or workspace.Map:FindFirstChild("Boat Castle")
+            local det = arena and arena:FindFirstChild("Detection")
+            local root = getRoot()
+            if det and root then
+                firetouchinterest(det, root, 0)
+                firetouchinterest(det, root, 1)
+            end
+        end)
+        dbg("summon Darkbeard (Fist of Darkness)")
+        task.wait(1)
+    else
+        dbg("cần Fist of Darkness (farm rương -> AutoChest)")
+    end
+end
+
+-- Rip Indra: 3 pad Haki (color ~= 99,95,98) + God's Chalice -> Summoner.Detection (message:4348)
+local function summonRipIndra()
+    if Sea ~= 3 or not throttle("rip", 5) then return end
+    if workspace.Enemies:FindFirstChild("Rip Indra") then return end
+    if not hasTool("God's Chalice") then
+        dbg("cần God's Chalice")
+        return
+    end
+    local ok, summoner = pcall(function()
+        return workspace.Map:FindFirstChild("Boat Castle") and workspace.Map["Boat Castle"]:FindFirstChild("Summoner")
+    end)
+    if not ok or not summoner then return end
+    -- đếm pad đã kích (message.txt:4351: màu khác 99,95,98)
+    local lit = 0
+    for _, v in ipairs(summoner:GetChildren()) do
+        if v:IsA("BasePart") and v.Name == "Part" then
+            if v.Color ~= Color3.fromRGB(99, 95, 98) then lit = lit + 1 end
+            if v:FindFirstChild("ProximityPrompt") then
+                pcall(function() fireproximityprompt(v.ProximityPrompt) end)
+            end
+        end
+    end
+    if lit < 3 then
+        dbg("pad Haki " .. lit .. "/3 -> kích ProximityPrompt (cần bật Buso)")
+        return
+    end
+    equipToolName("God's Chalice")
+    task.wait(0.5)
+    pcall(function()
+        local det = summoner:FindFirstChild("Detection")
+        local root = getRoot()
+        if det and root then
+            firetouchinterest(det, root, 0)
+            firetouchinterest(det, root, 1)
+        end
+    end)
+    dbg("summon Rip Indra (God's Chalice)")
+    task.wait(1)
+end
+
+-- Elite Hunter: có elite -> đánh; chưa có -> Invoke("EliteHunter") (message.txt:4404)
+local function eliteStep()
+    if Sea ~= 3 then return end
+    if _G.AutoElite and _G.AutoElite.Enabled then return end -- Auto Elite dang so sanh -> khong tranh quest
+    if not throttle("elite", 5) then return end
+    local hasElite = false
+    for _, m in ipairs(workspace.Enemies:GetChildren()) do
+        if m:IsA("Model") and table.find(ELITES, m.Name) and m:FindFirstChild("Humanoid")
+            and m.Humanoid.Health > 0 then
+            hasElite = true
+            break
+        end
+    end
+    if hasElite then return end
+    pcall(function() CommF:InvokeServer("EliteHunter") end)
+    dbg("EliteHunter: check/reroll")
+end
+
+-- ============ LOOP ============
+local function bossStep()
+    if AutoKillBoss.Config.SoulReaper then summonSoulReaper() end
+    if AutoKillBoss.Config.DoughKing then summonDoughKing() end
+    if AutoKillBoss.Config.Darkbeard then summonDarkbeard() end
+    if AutoKillBoss.Config.RipIndra then summonRipIndra() end
+    if AutoKillBoss.Config.EliteHunter then eliteStep() end
+
+    local mob, d = findTarget()
+    if mob and AutoKillBoss.Config.Attack then
+        _atkOnly = mob
+        local goal = mob.HumanoidRootPart.Position + ((_G.AutoFarmNM and _G.AutoFarmNM.Config.Weapon == "Fruit") and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 5))
+        if dist(goal) < 8 then
+            cancelMove()
+            dbg(string.format("đánh %s (%.0f studs)", mob.Name, d))
+        else
+            if d > 160 then dbg(string.format("bay tới %s (%.0f)", mob.Name, d)) end
+            setMoveGoal(goal)
+        end
+    else
+        _atkOnly = nil
+    end
+end
+
+-- ============ API ============
+local connAtk, connMove, thrLoop, thrBypass
+
+function AutoKillBoss.Start()
+    if AutoKillBoss.Enabled then
+        dbg("already running")
+        return
+    end
+    AutoKillBoss.Enabled = true
+    AutoKillBoss.Status = "running"
+    dbg(string.format("START | Sea%d", Sea))
+
+    thrBypass = task.spawn(function()
+        while AutoKillBoss.Enabled and task.wait(0.1) do
+            pcall(function()
+                _G.tapCooldown = 0
+                if getRoot() then sethiddenproperty(plr, "SimulationRadius", math.huge) end
+            end)
+        end
+    end)
+
+    connMove = RunService.Heartbeat:Connect(function()
+        if not AutoKillBoss.Enabled then return end
+        pcall(stepMove)
+    end)
+    connAtk = RunService.Heartbeat:Connect(attackStep)
+
+    thrLoop = task.spawn(function()
+        while AutoKillBoss.Enabled and task.wait(1) do
+            pcall(bossStep)
+        end
+    end)
+end
+
+function AutoKillBoss.Stop()
+    if not AutoKillBoss.Enabled then
+        dbg("not running")
+        return
+    end
+    AutoKillBoss.Enabled = false
+    AutoKillBoss.Status = "idle"
+    cancelMove()
+    _atkOnly = nil
+    if connAtk then connAtk:Disconnect() connAtk = nil end
+    if connMove then connMove:Disconnect() connMove = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    if thrBypass then task.cancel(thrBypass) thrBypass = nil end
+    dbg("STOP")
+end
+end)
+if not okM then warn("[HUB] module AutoKillBoss load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.AutoKillBoss.Config.Debug = false end)
+-- [stripped] Auto Elite.txt -> _G.AutoElite
+do local okM, errM = pcall(function()
+-- Auto Elite - standalone Elite Hunter (Sea 3) - rieng voi AutoKillBoss
+-- Scan ca ReplicatedStorage + workspace.Enemies (message.txt:4384 / getElite:1178)
+-- Progress: CommF:InvokeServer("EliteHunter","Progress") = tong so elite da giet /30 (ddddd:4298)
+-- Quest gate: khong co quest -> goi EliteHunter = tu nhan quest (message 10:3757)
+-- Quest khac khong ten elite -> AbandonQuest + nhan lai (3nn:16843) - chi danh khi co elite quest
+-- Hop khi khong co quest (message 10:3758) - co toggle rieng
+-- API: _G.AutoElite.Start() / .Stop() / .Config { Hop, Attack, Speed, Debug }
+-- Elite: Tyrant of the Skies / Diablo / Urban / Deandre (message.txt:4381)
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+local TS = game:GetService("TeleportService")
+
+local plr = Players.LocalPlayer
+local CommF = RS:WaitForChild("Remotes"):WaitForChild("CommF_")
+local Net = require(RS:WaitForChild("Modules"):WaitForChild("Net"))
+local RegisterAttack = Net:RemoteEvent("RegisterAttack", true)
+local RegisterHit = Net:RemoteEvent("RegisterHit", true)
+
+local AutoElite = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        Hop = false,       -- hop server khi khong co quest (toggle rieng)
+        Attack = true,
+        Speed = 350,
+        Debug = true,
+    },
+}
+_G.AutoElite = AutoElite
+
+local ELITES = { "Tyrant of the Skies", "Diablo", "Urban", "Deandre" }
+
+local lastDbg = 0
+local function dbg(msg, force)
+    if not AutoElite.Config.Debug then return end
+    local now = tick()
+    if not force and now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[AutoElite] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function seaIndex()
+    local id = game.PlaceId
+    if id == 2753915549 or id == 85211729168715 then return 1 end
+    if id == 4442272183 or id == 79091703265657 then return 2 end
+    return 3
+end
+local Sea = seaIndex()
+
+-- ===== HELPERS =====
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+end
+
+-- ===== MOVEMENT (copy AutoKillBoss) =====
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = plr.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function setMoveGoal(target)
+    if not target then cancelMove() return end
+    local root = getRoot()
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    ensureFloat()
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove()
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = getRoot()
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    ensureFloat()
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+    local now = tick()
+    local dtx = now - (MoveSt.lastTick or now)
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+    local spd = AutoElite.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- ===== FIND ELITE (ReplicatedStorage + workspace) =====
+local function stripLv(n)
+    return string.match(n, "^(.-)%s*%[") or n -- "Deandre [Lv. 2100]" -> "Deandre" (ddddd:2073)
+end
+local function matchElite(n)
+    return table.find(ELITES, stripLv(n)) ~= nil
+end
+local rsSignal = false -- RS chi la tin hieu template (message:1180), khong phai muc tieu bay
+local rsPos, rsName = nil, nil -- vi tri that tu RS pivot (server set, replicate ca khi world chua stream)
+local function findElite(want)
+    local root = getRoot()
+    if not root then return nil end
+    local best, bestD, fb, fbD = nil, 9e9, nil, 9e9
+    local function consider(m)
+        if m:FindFirstChild("Humanoid") and m:FindFirstChild("HumanoidRootPart")
+            and m.Humanoid.Health > 0 then
+            local base = stripLv(m.Name)
+            local d = (m.HumanoidRootPart.Position - root.Position).Magnitude
+            if not want then
+                if d < bestD then best, bestD = m, d end
+            elseif base == want then
+                if d < bestD then best, bestD = m, d end
+            elseif d < fbD then
+                fb, fbD = m, d
+            end
+        end
+    end
+    local function scan(container)
+        for _, m in ipairs(container:GetChildren()) do
+            if m:IsA("Model") and matchElite(m.Name) then
+                consider(m)
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    for _, f in ipairs(workspace.Enemies:GetChildren()) do
+        if f:IsA("Folder") then scan(f) end
+    end
+    rsSignal = false
+    rsPos, rsName = nil, nil
+    pcall(function()
+        for _, m in ipairs(RS:GetChildren()) do
+            if m:IsA("Model") and matchElite(m.Name) then
+                rsSignal = true
+                if (not want or stripLv(m.Name) == want)
+                    and m:FindFirstChild("Humanoid") and m.Humanoid.Health > 0
+                    and m:FindFirstChild("HumanoidRootPart") then
+                    local p = m.HumanoidRootPart.Position
+                    if p.Magnitude > 10 and p.Magnitude < 100000 then
+                        rsPos, rsName = p, stripLv(m.Name)
+                    end
+                end
+            end
+        end
+    end)
+    if best then return best, bestD end
+    if want then return nil end -- khong dung fb khi co quest (tranh abandon nham)
+    return fb, fbD
+end
+
+-- diem spawn cua quai (Auto Kill Mob:250) - cho dung cho tai do, elite ra la danh ngay
+local function getEliteSpawnPos(name)
+    if not name then return nil end
+    local pos = nil
+    pcall(function()
+        for _, v in ipairs(workspace._WorldOrigin.EnemySpawns:GetChildren()) do
+            if v:IsA("BasePart") and string.find(v.Name, name, 1, true) then
+                pos = v.Position
+                break
+            end
+        end
+    end)
+    return pos
+end
+
+-- keu client tai vung quanh vi tri (BF StreamingEnabled: khoang xa thi model khong replicate vao workspace)
+local lastStream = 0
+local function streamAround(pos)
+    if not pos then return end
+    if tick() - lastStream < 4 then return end
+    lastStream = tick()
+    task.spawn(function()
+        pcall(function()
+            plr:RequestStreamAroundAsync(pos, 8)
+        end)
+    end)
+end
+
+-- ===== ATTACK (register M1) =====
+local _atkOnly, _lastAtk = nil, 0
+
+local function equipWeapon()
+    -- chon do theo Settings > Select Weapon (Melee/Sword/Gun/Fruit)
+    local want = "Melee"
+    pcall(function()
+        local af = _G.AutoFarmNM
+        if af and af.Config then want = af.Config.Weapon or "Melee" end
+    end)
+    local tip = want == "Fruit" and "Blox Fruit" or want
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChildOfClass("Tool")
+    if tool and tool.ToolTip == tip then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    local hum = c:FindFirstChildOfClass("Humanoid")
+    if not hum then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == tip then
+            hum:EquipTool(t)
+            return
+        end
+    end
+end
+
+local function buildHitTable(targets)
+    local y = { [1] = nil, [2] = {}, [4] = "078da5141" }
+    for _, L in pairs(targets) do
+        pcall(function()
+            if not y[1] then y[1] = L.Head or L.HumanoidRootPart end
+            table.insert(y[2], { [1] = L, [2] = L.HumanoidRootPart })
+            table.insert(y[2], L)
+        end)
+    end
+    return y
+end
+
+local function attackStep()
+    if not AutoElite.Enabled or not AutoElite.Config.Attack then return end
+    local now = tick()
+    if now - _lastAtk < 0.05 then return end
+    pcall(function()
+        equipWeapon()
+        local only = _atkOnly
+        if only and (not only.Parent or not only:FindFirstChild("Humanoid")
+            or only.Humanoid.Health <= 0) then
+            only, _atkOnly = nil, nil
+        end
+        if not only then return end
+        local d35 = dist(only.HumanoidRootPart.Position + Vector3.new(0, 35, 0))
+        if d35 >= 150 then return end
+        local y = buildHitTable({ only })
+        if not y[1] then return end
+        for _ = 1, 5 do
+            RegisterAttack:FireServer(0.1)
+            RegisterHit:FireServer(unpack(y))
+        end
+        _lastAtk = now
+        if now % 5 < 0.1 then
+            dbg("attack " .. only.Name)
+        end
+    end)
+end
+
+-- ===== STATUS + PROGRESS + HOP =====
+local lastStatus = ""
+local function setStatus(txt)
+    if txt == lastStatus then return end
+    lastStatus = txt
+    if _G.StatusLabel then _G.StatusLabel.Text = txt end
+end
+
+local lastProg = 0
+local function updateProgress()
+    local now = tick()
+    if now - lastProg < 5 then return end
+    lastProg = now
+    pcall(function()
+        local p = CommF:InvokeServer("EliteHunter", "Progress")
+        setStatus("Elite: " .. tostring(p or "?") .. "/30")
+    end)
+end
+
+local lastHop, noHopUntil = 0, 0
+local function hopElite()
+    if not AutoElite.Config.Hop then return end
+    if tick() < noHopUntil then return end -- server moi abandon -> cho "come back later"
+    if tick() - lastHop < 30 then return end
+    lastHop = tick()
+    setStatus("Elite: hop server (no quest)")
+    dbg("hop server - khong co quest elite")
+    if _G.HubHop then _G.HubHop("elite", 3) end
+end
+
+-- ===== QUEST GATE (3nn:16832 / message 10:3717) =====
+-- Remote QuestUpdate: doc quest truc tiep tu server -> nhan/tim elite tu xa,
+-- khong phu thuoc vao PlayerGui.Main.Quest.Visible (AF:1067 cung doc cai nay)
+local curQuestMob = ""
+pcall(function()
+    RS.Remotes.QuestUpdate.OnClientEvent:Connect(function(data)
+        if type(data) == "table" and data.Progress then
+            local k = next(data.Progress)
+            curQuestMob = k and tostring(k) or ""
+        else
+            curQuestMob = ""
+        end
+    end)
+end)
+
+local function questInfo()
+    -- (1) remote: co quest = dung, ten mob = ten elite (vd "Deandre")
+    if curQuestMob ~= "" then return true, curQuestMob end
+    -- (2) fallback GUI neu event chua ve
+    local vis = false
+    pcall(function()
+        local main = plr:FindFirstChild("PlayerGui") and plr.PlayerGui:FindFirstChild("Main")
+        local q = main and main:FindFirstChild("Quest")
+        vis = (q and q.Visible) == true
+    end)
+    if not vis then return false, "" end
+    local title = ""
+    pcall(function()
+        local q = plr.PlayerGui.Main.Quest
+        title = tostring(q.Container.QuestTitle.Title.Text or "")
+    end)
+    if title == "" then
+        dbg("quest vis nhung doc title that bai")
+    end
+    return true, title
+end
+
+local function titleElite(title)
+    if title == "" then return nil end
+    for _, n in ipairs(ELITES) do
+        if string.find(title, n, 1, true) then return n end
+    end
+    return nil
+end
+
+-- ===== STEP =====
+local lastTurn, lastReroll = 0, 0
+local waitSince = nil
+local function eliteStep()
+    if Sea ~= 3 then
+        setStatus("Elite: need Sea 3")
+        return
+    end
+    local vis, title = questInfo()
+    if not vis then
+        -- Chua co quest -> tu nhan/turn-in (message 10:3757)
+        _atkOnly = nil
+        if tick() - lastTurn >= 2 then
+            lastTurn = tick()
+            local resp
+            pcall(function() resp = CommF:InvokeServer("EliteHunter") end)
+            updateProgress()
+            if type(resp) == "string" and string.find(resp, "I don't have anything", 1, true) then
+                hopElite()  -- chi hop khi Config.Hop (toggle rieng)
+            else
+                dbg("nhan quest elite resp=" .. tostring(resp))
+            end
+        end
+        return
+    end
+    local want = titleElite(title)
+    if want == nil and title ~= "" then
+        -- Quest doc duoc nhung khong phai elite quest -> huy + nhan lai (3nn:16843)
+        _atkOnly = nil
+        cancelMove()
+        if tick() - lastReroll >= 3 then
+            lastReroll = tick()
+            pcall(function() CommF:InvokeServer("AbandonQuest") end)
+            noHopUntil = tick() + 12 -- server tra "come back later" -> hop sau
+            local resp
+            pcall(function() resp = CommF:InvokeServer("EliteHunter") end)
+            setStatus("Elite: re-roll quest")
+            dbg("quest \"" .. title .. "\" khong phai elite -> nhan lai resp=" .. tostring(resp))
+            if type(resp) == "string" and string.find(resp, "I don't have anything", 1, true) then
+                hopElite()
+            end
+        end
+        return
+    end
+    if want == nil then
+        dbg("quest vis nhung title rong -> danh elite gan nhat")
+    end
+    local elite, d = findElite(want)
+    if not elite then
+        -- Co quest nhung elite chua xuat hien trong world -> bay toi vi tri (RS pivot/EnemySpawns) + keu stream
+        _atkOnly = nil
+        setStatus("Elite: waiting spawn")
+        if want then
+            waitSince = waitSince or tick()
+            if tick() - waitSince > 60 and tick() - waitSince < 63 then
+                dbg("cho spawn qua 60s: " .. want .. " van khong xuat hien trong world")
+            end
+            local sp = nil
+            if rsPos and rsName == want then
+                sp = rsPos -- vi tri that tu RS pivot - server set, khong phai template
+            else
+                sp = getEliteSpawnPos(want)
+            end
+            streamAround(sp) -- ep load vung quanh elite de model replicate vao workspace
+            if sp then
+                if dist(sp) > 15 then
+                    setMoveGoal(sp + Vector3.new(0, 20, 5))
+                    dbg(string.format("cho spawn: %s -> bay vung spawn (%.0f)", want, dist(sp)))
+                else
+                    cancelMove()
+                    dbg("cho spawn: " .. want .. " (dang tai vung spawn)")
+                end
+            else
+                cancelMove()
+                dbg("cho spawn: " .. want .. (rsSignal and " (RS co template, world chua co)" or ""))
+            end
+        end
+        return
+    end
+    waitSince = nil
+    if want and stripLv(elite.Name) ~= want then
+        -- khong xay ra nua (findElite chi tra ve elite khop want) - giu lam cham phong
+        _atkOnly = nil
+        cancelMove()
+        dbg("mismatch " .. tostring(want) .. " vs " .. elite.Name)
+        return
+    end
+    _atkOnly = elite
+    setStatus("Elite: " .. elite.Name)
+    local goal = elite.HumanoidRootPart.Position + ((_G.AutoFarmNM and _G.AutoFarmNM.Config.Weapon == "Fruit") and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 5))
+    if dist(goal) < 8 then
+        cancelMove()
+        dbg(string.format("danh %s (%.0f studs)", elite.Name, d))
+    else
+        if d > 160 then dbg(string.format("bay toi %s (%.0f)", elite.Name, d)) end
+        setMoveGoal(goal)
+    end
+end
+
+-- ===== API =====
+local connAtk, connMove, thrLoop, thrBypass, eliteThread
+
+function AutoElite.Start()
+    if AutoElite.Enabled then
+        dbg("already running", true)
+        return
+    end
+    AutoElite.Enabled = true
+    AutoElite.Status = "running"
+    dbg(string.format("START | Sea%d", Sea), true)
+
+    thrBypass = task.spawn(function()
+        while AutoElite.Enabled and task.wait(0.1) do
+            pcall(function()
+                if getRoot() then sethiddenproperty(plr, "SimulationRadius", math.huge) end
+            end)
+        end
+    end)
+
+    connMove = RunService.Heartbeat:Connect(function()
+        if not AutoElite.Enabled then return end
+        pcall(stepMove)
+    end)
+    connAtk = RunService.Heartbeat:Connect(attackStep)
+
+    thrLoop = task.spawn(function()
+        local stuckN = 0
+        while AutoElite.Enabled and task.wait(1) do
+            if eliteThread and coroutine.status(eliteThread) ~= "dead" then
+                stuckN = stuckN + 1
+                if stuckN >= 5 then
+                    -- eliteStep kec o InvokeServer (remote khong tra loi) -> huy, chay lai
+                    dbg("eliteStep stuck remote -> cancel", true)
+                    pcall(task.cancel, eliteThread)
+                    eliteThread, stuckN = nil, 0
+                end
+            else
+                stuckN = 0
+                eliteThread = task.spawn(function() pcall(eliteStep) end)
+            end
+        end
+        if eliteThread then pcall(task.cancel, eliteThread) eliteThread = nil end
+    end)
+end
+
+function AutoElite.Stop()
+    -- restore luon: eltrul tren Head + CanCollide=false ma ensureFloat dat
+    -- neu khong g -> char treo lo lung tren khong, reset moi di chuyen duoc
+    pcall(function()
+        local c = plr.Character
+        if c then
+            local head = c:FindFirstChild("Head")
+            local e = head and head:FindFirstChild("eltrul")
+            if e then e:Destroy() end
+            local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+            local f = r and r:FindFirstChild("FloatForce")
+            if f then f:Destroy() end
+            local h = c:FindFirstChildOfClass("Humanoid")
+            if h and h.PlatformStand then h.PlatformStand = false end
+            for _, v in ipairs(c:GetDescendants()) do
+                if v:IsA("BasePart") then
+                    v.CanCollide = true
+                end
+            end
+        end
+    end)
+    if not AutoElite.Enabled then
+        dbg("not running", true)
+        return
+    end
+    AutoElite.Enabled = false
+    AutoElite.Status = "idle"
+    cancelMove()
+    _atkOnly = nil
+    if connAtk then connAtk:Disconnect() connAtk = nil end
+    if connMove then connMove:Disconnect() connMove = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    if thrBypass then task.cancel(thrBypass) thrBypass = nil end
+    if eliteThread then pcall(task.cancel, eliteThread) eliteThread = nil end
+    dbg("STOP", true)
+end
+end)
+if not okM then warn("[HUB] module AutoElite load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.AutoElite.Config.Debug = true end)
+-- [stripped] AutoFishing.txt -> _G.AutoFishing
+do local okM, errM = pcall(function()
+-- AutoFishing - Banana Cat "Fishing" (3nn_main:6893) - execute là chạy
+-- Copy từ 3nn: fishStep (7057) + computeCast (7015) + DetectRod (7040)
+--              + Change Size Reel (6898) + FishingRemote auto Catch (7100)
+-- Flow: equipt rod -> StartCasting -> CastLineAtLocation -> SpawnFishOnBob -> Catch -> ReeledIn
+-- API: _G.AutoFishing.Start() / .Stop() / .Config { ChangeReel, AutoSpot, Power, Debug }
+-- Chưa có: Select Bait (cần equip bait riêng), Save Position Fishing
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+local TS = game:GetService("TweenService")
+local CS = game:GetService("CollectionService")
+
+local plr = Players.LocalPlayer
+local Net = require(RS:WaitForChild("Modules"):WaitForChild("Net"))
+
+local AutoFishing = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        ChangeReel = true,   -- ReelZone size 0.98 (3nn Change Size Reel)
+        AutoSpot = false,    -- bay tới GoldenVortex gần nhất
+        Power = 98,          -- lực casting (3nn dùng 98)
+        Speed = 350,
+        Debug = true,
+    },
+}
+_G.AutoFishing = AutoFishing
+
+local lastDbg = 0
+local function dbg(msg)
+    if not AutoFishing.Config.Debug then return end
+    local now = tick()
+    if now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[AutoFishing] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+-- ============ FISHING DEPS (3nn:7009) ============
+local FishingRequest = RS:WaitForChild("FishReplicated"):WaitForChild("FishingRequest")
+local FishingRemote = Net:RemoteEvent("FishingRemote", true)
+local GetWaterHeight = require(RS.Util:WaitForChild("GetWaterHeightAtLocation"))
+local FishConfig = require(RS.FishReplicated.FishingClient.Config)
+local WATER_TAG = FishConfig.WATER_BODY_TAG
+local ROD_CONFIG = FishConfig.Rod
+pcall(function()
+    require(RS.FishReplicated.FishingClient.Components)
+end)
+pcall(function()
+    require(RS.FishReplicated.FishingClient.Components.CatchingMinigame)
+end)
+
+local function detectRod()
+    local char = plr.Character
+    if not char then return nil end
+    local inChar = char:FindFirstChild("FishingRodData", true)
+    if inChar then return inChar.Parent end
+    local bp = plr:FindFirstChild("Backpack")
+    if bp then
+        for _, t in ipairs(bp:GetChildren()) do
+            if t:FindFirstChild("FishingRodData") then return t end
+        end
+    end
+    return nil
+end
+
+local function equiptool(name)
+    local char = plr.Character
+    if not char then return end
+    local tool = char:FindFirstChild(name)
+    if tool then return end
+    local bp = plr:FindFirstChild("Backpack")
+    local t = bp and bp:FindFirstChild(name)
+    if t and t:IsA("Tool") then
+        local hum = char:FindFirstChildOfClass("Humanoid")
+        if hum then hum:EquipTool(t) end
+    end
+end
+
+local function equipMelee()
+    -- chon do theo Settings > Select Weapon; khong co do da chon -> ve Melee/Sword
+    local want = "Melee"
+    pcall(function()
+        local af = _G.AutoFarmNM
+        if af and af.Config then want = af.Config.Weapon or "Melee" end
+    end)
+    local tip = want == "Fruit" and "Blox Fruit" or want
+    local char = plr.Character
+    if not char then return end
+    local hum = char:FindFirstChildOfClass("Humanoid")
+    if not hum then return end
+    local cur = char:FindFirstChildOfClass("Tool")
+    if cur and cur.ToolTip == tip then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == tip then
+            hum:EquipTool(t)
+            return
+        end
+    end
+    -- khong co do da chon -> cam Melee/Sword (dam bao thoat can cau)
+    for _, pref in ipairs({ "Melee", "Sword" }) do
+        for _, t in ipairs(bp:GetChildren()) do
+            if t:IsA("Tool") and t.ToolTip == pref then
+                hum:EquipTool(t)
+                return
+            end
+        end
+    end
+end
+
+-- tính vị trí thả câu (3nn:7015 C)
+local function computeCastPos(hrp, rod, power)
+    local waterY = GetWaterHeight(hrp.Position)
+    local headPos = hrp.Parent.Head.Position
+    local launch = hrp.CFrame.LookVector
+        * (rod:GetAttribute("MaxLaunchDistance") or ROD_CONFIG.MaxLaunchDistance)
+        * (0.5 + power / 201)
+    local _, aimPos = workspace:FindPartOnRayWithIgnoreList(
+        Ray.new(headPos, launch),
+        { hrp.Parent, workspace.Characters, workspace.Enemies })
+    local wPart, wPos = workspace:FindPartOnRayWithIgnoreList(
+        Ray.new(aimPos + Vector3.new(0, 3, 0), Vector3.new(0, -500, 0)),
+        { hrp.Parent, workspace.Characters, workspace.Enemies })
+    if not wPos then return nil end
+    local castPos = Vector3.new(aimPos.X, math.max(wPos.Y, waterY), aimPos.Z)
+    local inWater = (wPart and CS:HasTag(wPart, WATER_TAG)) or castPos.Y <= waterY
+    return castPos, inWater
+end
+
+-- auto Catch khi cá cắn (FishingRemote, 3nn:7100)
+local remoteHooked = false
+local function hookRemote()
+    if remoteHooked then return end
+    remoteHooked = true
+    FishingRemote.OnClientEvent:Connect(function(plrArg, ev, ...)
+        if not AutoFishing.Enabled then return end
+        if plrArg ~= plr then return end
+        if ev == "SpawnFishOnBob" then
+            task.wait(0.2)
+            pcall(function() FishingRequest:InvokeServer("Catching", true, { fastBite = true }) end)
+            task.wait(2)
+            pcall(function()
+                FishingRequest:InvokeServer("Catch", 1, 1, 1)
+                FishingRequest:InvokeServer("Catch", 1, 0, 1)
+            end)
+            dbg("Catch!")
+        end
+    end)
+end
+
+-- ============ MAIN STEP ============
+local bitingSince = nil
+local lastStatus = ""
+
+local function fishStep()
+    local char = plr.Character
+    local hrp = char and char:FindFirstChild("HumanoidRootPart")
+    local rod = detectRod()
+    if not hrp or not rod then
+        dbg("không có cần câu")
+        return
+    end
+    if rod.Parent == plr:FindFirstChild("Backpack") then
+        equiptool(rod.Name)
+        task.wait(0.5)
+        return
+    end
+    hookRemote()
+
+    local state = rod:GetAttribute("ServerState")
+    if state and state ~= lastStatus then
+        lastStatus = state
+        dbg("Status Fishing: " .. tostring(state))
+    end
+
+    -- sạc skill (3nn:7069)
+    local alpha = rod:GetAttribute("SkillChargeAlpha")
+    if alpha and alpha >= 1 then
+        pcall(function()
+            local rf = Net:FindFirstChild("RF/JobToolAbilities")
+            if rf then rf:InvokeServer("Z", true) end
+        end)
+    end
+
+    if not state or state == "ReeledIn" then
+        bitingSince = nil
+        pcall(function() FishingRequest:InvokeServer("StartCasting") end)
+        task.wait(0.7)
+        local pos, inWater = computeCastPos(hrp, rod, AutoFishing.Config.Power)
+        if not pos then return end
+        local ok, success = pcall(function()
+            return FishingRequest:InvokeServer("CastLineAtLocation", pos, AutoFishing.Config.Power, inWater)
+        end)
+        if ok and not success then
+            equipMelee()
+            return
+        end
+        dbg("thả câu")
+    elseif state == "Biting" then
+        if not bitingSince then bitingSince = tick() end
+        if tick() - bitingSince >= 5 then
+            -- kẹt Biting >5s -> đổi về melee để cast lại (3nn:7124)
+            equipMelee()
+            task.wait(1)
+            bitingSince = nil
+        end
+    else
+        bitingSince = nil
+    end
+end
+
+-- Change Size Reel (3nn:6898)
+local function changeReel()
+    if not AutoFishing.Config.ChangeReel then return end
+    pcall(function()
+        local gui = plr.PlayerGui:FindFirstChild("Fishing_Reeling")
+        if gui then
+            gui.Minigame.Container.ReelZone.Size = UDim2.new(0.98, 0, 0.13, 0)
+        end
+    end)
+end
+
+-- ============ MOVEMENT (Auto Tween To Event Fishing Spot, 3nn:7160) ============
+
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+local connMove = nil
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = game.Players.LocalPlayer.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function toTarget(target)
+    if not target then cancelMove() return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    if ensureFloat then ensureFloat() end
+    -- 3nn toTarget: <150 studs -> snap ngay (het git o cu ly gan)
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    -- chi cap nhat dich moi; giu trang thai bam de stepMove phat hien ket
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove(dt)
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    if ensureFloat then ensureFloat() end
+
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+
+    local now = tick()
+    local dtx = dt or (now - (MoveSt.lastTick or now))
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+
+    local spd = AutoFishing.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+local function nearestVortex()
+    local root = plr.Character and plr.Character:FindFirstChild("HumanoidRootPart")
+    local spots = workspace:FindFirstChild("ActiveFishingSpots")
+    if not root or not spots then return nil end
+    local best, bestD = nil, 9e9
+    for _, s in ipairs(spots:GetChildren()) do
+        if s.Name == "GoldenVortex" then
+            local d = (s.Position - root.Position).Magnitude
+            if d < bestD then best, bestD = s, d end
+        end
+    end
+    return best
+end
+
+local function spotStep()
+    if not AutoFishing.Config.AutoSpot then return end
+    local v = nearestVortex()
+    if v then
+        toTarget(v.CFrame)
+        dbg("bay tới GoldenVortex")
+    end
+end
+
+-- ============ API ============
+local thrLoop, thrReel, thrSpot
+
+function AutoFishing.Start()
+    if AutoFishing.Enabled then
+        dbg("already running")
+        return
+    end
+    AutoFishing.Enabled = true
+    connMove = game:GetService("RunService").Heartbeat:Connect(function()
+        if AutoFishing.Enabled then pcall(stepMove) end
+    end)
+    AutoFishing.Status = "running"
+    dbg("START")
+    thrLoop = task.spawn(function()
+        while AutoFishing.Enabled and task.wait(0.3) do
+            pcall(fishStep)
+        end
+    end)
+    thrReel = task.spawn(function()
+        while AutoFishing.Enabled and task.wait(0.2) do
+            pcall(changeReel)
+        end
+    end)
+    thrSpot = task.spawn(function()
+        while AutoFishing.Enabled and task.wait(1) do
+            pcall(spotStep)
+        end
+    end)
+end
+
+function AutoFishing.Stop()
+    if not AutoFishing.Enabled then
+        dbg("not running")
+        return
+    end
+    AutoFishing.Enabled = false
+    cancelMove()
+    if connMove then connMove:Disconnect() connMove = nil end
+    AutoFishing.Status = "idle"
+    cancelMove()
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    if thrReel then task.cancel(thrReel) thrReel = nil end
+    if thrSpot then task.cancel(thrSpot) thrSpot = nil end
+    dbg("STOP")
+end
+end)
+if not okM then warn("[HUB] module AutoFishing load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.AutoFishing.Config.Debug = false end)
+-- [stripped] AutoChest.txt -> _G.AutoChest
+do local okM, errM = pcall(function()
+-- AutoChest - Banana Cat "Farm Chest" (3nn_main:8094) - execute là chạy
+-- Copy từ message.txt:1250 (GetNearestChests) + message.txt:4021 (AutoChest)
+-- Bay tới rương bằng _G.FlySystem (cách của main), tới nơi mới dính lên rương -> Touched + nhận tiền
+-- API: _G.AutoChest.Start() / .Stop() / .Config { Interval, StopIfHasItem, Debug }
+
+local Players = game:GetService("Players")
+local plr = Players.LocalPlayer
+
+local AutoChest = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        Interval = 0.2,        -- delay mỗi lượt (source: task.wait 0.2)
+        StopIfHasItem = true,  -- dừng nếu đang cầm God's Chalice / Fist of Darkness / Sweet Chalice
+        Debug = true,
+    },
+}
+_G.AutoChest = AutoChest
+
+local lastDbg = 0
+local function dbg(msg)
+    if not AutoChest.Config.Debug then return end
+    local now = tick()
+    if now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[AutoChest] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function getFly()
+    local f = _G.FlySystem
+    if f and f.To and f.IsFlying and f.Cancel then return f end
+    return nil
+end
+
+local skipChests = {}   -- rương không mở được -> bỏ qua 15s
+local currentChest = nil
+local flyPhase = false          -- true = đang bay tới rương, false = đang đứng trên rương chờ nhặt
+local arriveT, flyT, lastIssue = 0, 0, 0
+
+-- cache danh sach ruong - GetDescendants moi loop gay FPS drop (map BF hang nghin instance)
+local chestCache, chestCacheT = {}, 0
+local CHEST_CACHE_INTERVAL = 3.0  -- rescan moi 3s, giua 2 lan scan chi doc property tren cache
+
+local function scanChests()
+    local list = {}
+    for _, v in ipairs(workspace:GetDescendants()) do
+        if v:IsA("BasePart")
+            and v.Name:find("Chest", 1, true)
+            and (v.Name:match("%d+") or v.Name:find("Frag", 1, true))
+            and v.CanTouch
+            and not skipChests[v] then
+            table.insert(list, v)
+        end
+    end
+    return list
+end
+
+-- rương hợp lệ: ten co Chest + (so hoac Frag) + CanTouch (message.txt:1250)
+local function getNearestChest()
+    local root = getRoot()
+    if not root then return nil end
+    -- dang bay/thu ruong hien tai -> giu, khong rescan (tranh FPS drop giua 2 ruong)
+    if currentChest and currentChest.Parent and currentChest.CanTouch
+        and not skipChests[currentChest] then
+        local d = (currentChest:GetPivot().Position - root.Position).Magnitude
+        return currentChest, d
+    end
+    -- chi rescan khi can (moi 3s hoac cache rong)
+    local now = tick()
+    if now - chestCacheT > CHEST_CACHE_INTERVAL or #chestCache == 0 then
+        chestCache = scanChests()
+        chestCacheT = now
+    end
+    local best, bestD = nil, 9e9
+    local rootPos = root.Position
+    for _, v in ipairs(chestCache) do
+        if v.Parent and v.CanTouch and not skipChests[v] then
+            local d = (v:GetPivot().Position - rootPos).Magnitude
+            if d < bestD then
+                best, bestD = v, d
+            end
+        end
+    end
+    return best, bestD
+end
+
+-- ==== fallback: diem spawn ruong (3nn PathFindChest:6248 + vxeze:10409) ====
+-- _WorldOrigin luon replicate ca khi cac dao ruong o rat xa (BF StreamingEnabled)
+local marker, markerPos, markerSince, lastStream = nil, nil, 0, 0
+-- vi tri ruong cuoi cung con thay: ruong mat do streaming van bay toi cho no tai lai
+local ghostPos, ghostSeen = nil, 0
+local function streamAround(pos)
+    if not pos then return end
+    if tick() - lastStream < 4 then return end
+    lastStream = tick()
+    task.spawn(function()
+        pcall(function() plr:RequestStreamAroundAsync(pos, 8) end)
+    end)
+end
+-- chon diem spawn gan nhat chua tham (co Part, chua bi danh Ignored)
+local function getSpawnMarker()
+    local root = getRoot()
+    if not root then return nil, nil, 9e9 end
+    local bestM, bestP, bestD = nil, nil, 9e9
+    pcall(function()
+        for _, m in ipairs(workspace._WorldOrigin.PlayerSpawns.Pirates:GetChildren()) do
+            if m:IsA("Model") and m:FindFirstChild("Part") and not m:FindFirstChild("Ignored") then
+                local d = (m.Part.Position - root.Position).Magnitude
+                if d < bestD then bestM, bestP, bestD = m, m.Part.Position, d end
+            end
+        end
+    end)
+    return bestM, bestP, bestD
+end
+local function markMarker(m)
+    pcall(function()
+        if m and m.Parent and not m:FindFirstChild("Ignored") then
+            Instance.new("IntValue", m).Name = "Ignored"
+        end
+    end)
+end
+local function resetMarkers()
+    pcall(function()
+        for _, m in ipairs(workspace._WorldOrigin.PlayerSpawns.Pirates:GetChildren()) do
+            local ig = m:FindFirstChild("Ignored")
+            if ig then ig:Destroy() end
+        end
+    end)
+end
+
+-- check vật phẩm đặc biệt (message.txt:4021)
+local function hasSpecialItem()
+    for _, container in ipairs({ plr.Character, plr:FindFirstChild("Backpack") }) do
+        if container then
+            for _, it in ipairs(container:GetChildren()) do
+                if it.Name == "God's Chalice" or it.Name == "Fist of Darkness"
+                    or it.Name == "Sweet Chalice" then
+                    return true
+                end
+            end
+        end
+    end
+    return false
+end
+
+local function skipChest(chest, reason)
+    skipChests[chest] = true
+    currentChest = nil
+    flyPhase = false
+    ghostPos = nil -- da bo qua ruong nay -> khong bay tiep vi tri cu
+    dbg(string.format("%s (%s) -> bỏ qua 15s", chest.Name, reason))
+    task.spawn(function()
+        task.wait(15)
+        skipChests[chest] = nil
+    end)
+end
+
+local function chestStep()
+    if AutoChest.Config.StopIfHasItem and hasSpecialItem() then
+        dbg("đang cầm God's Chalice/Fist of Darkness -> STOP")
+        AutoChest.Stop()
+        return
+    end
+    local chest, d = getNearestChest()
+    local root = getRoot()
+    if not root then
+        return
+    end
+    if not chest then
+        local nowM = tick()
+        -- (1) ruong vua mat do streaming -> bay tiep vi tri cuoi cung con thay (khong dao nguoc)
+        if ghostPos and nowM - ghostSeen < 6 then
+            streamAround(ghostPos)
+            if (ghostPos - root.Position).Magnitude > 15 then
+                local fly = getFly()
+                if fly then
+                    if not fly.IsFlying() and nowM - lastIssue > 1.0 then
+                        lastIssue = nowM
+                        fly.To(CFrame.new(ghostPos))
+                    end
+                else
+                    pcall(function() root.CFrame = CFrame.new(ghostPos) end)
+                end
+                task.wait(AutoChest.Config.Interval)
+                return
+            end
+            ghostPos = nil -- den ma van khong thay ruong -> chon diem spawn
+        end
+        -- (2) diem spawn: CHON 1 LAN khi marker == nil (khong chon lai moi loop -> khong con uon dau A/B)
+        if not marker then
+            local m, mpos, md = getSpawnMarker()
+            if not m then
+                resetMarkers()
+                dbg("khong co ruong, khong thay diem spawn")
+                task.wait(0.5)
+                return
+            end
+            marker, markerPos, markerSince = m, mpos, tick()
+            dbg(string.format("khong co ruong trong map -> bay diem spawn (%.0f studs)", md or 0))
+        end
+        if tick() - markerSince > 25 then
+            --25s van khong toi -> diem nay kho di/tai sao do, bo qua chon diem khac
+            dbg("diem spawn khong den duoc sau 25s -> bo qua")
+            markMarker(marker)
+            marker = nil
+            return
+        end
+        streamAround(markerPos) -- keu client tai vung de ruong replicate vao workspace
+        if (markerPos - root.Position).Magnitude > 15 then
+            local fly = getFly()
+            if fly then
+                if not fly.IsFlying() and tick() - lastIssue > 1.0 then
+                    lastIssue = tick()
+                    fly.To(CFrame.new(markerPos))
+                end
+            else
+                pcall(function() root.CFrame = CFrame.new(markerPos) end)
+            end
+            task.wait(AutoChest.Config.Interval)
+            return
+        end
+        -- toi diem: cho stream ruong toi 2s, khong co -> danh dau bo qua diem nay
+        if tick() - markerSince < 2 then
+            task.wait(AutoChest.Config.Interval)
+            return
+        end
+        markMarker(marker)
+        marker = nil
+        return
+    end
+    marker = nil
+    local now = tick()
+    if chest ~= currentChest then
+        currentChest = chest
+        flyPhase = true
+        arriveT, flyT, lastIssue = now, now, 0
+        dbg(string.format("bay tới rương %s (%.0f studs)", chest.Name, d or 0))
+    end
+    local pos = chest:GetPivot().Position
+    ghostPos, ghostSeen = pos, now -- ruong dang thay -> luu vi tri de bay tiep neu mat streaming
+
+    -- PHASE 1: bay tới bằng FlySys (tween từng frame kiểu main, KHÔNG CFrame teleport thẳng)
+    if flyPhase then
+        local fly = getFly()
+        local dr = (pos - root.Position).Magnitude
+        if dr > 6 then
+            if now - flyT > 8 then
+                if fly then pcall(fly.Cancel) end
+                skipChest(chest, "không tới được")
+                return
+            end
+            if fly then
+                -- bắn lại goal nếu engine vừa auto-arrive/stuck-cancel/portal
+                if not fly.IsFlying() and now - lastIssue > 1.0 then
+                    lastIssue = now
+                    fly.To(CFrame.new(pos))
+                end
+            else
+                -- fallback: FlySys chưa nạp -> CFrame như cũ (không lý tưởng)
+                pcall(function() root.CFrame = CFrame.new(pos) end)
+                flyPhase = false
+            end
+            task.wait(AutoChest.Config.Interval)
+            return
+        end
+        -- tới nơi: dừng bay + dính thẳng lên tâm rương để Touched kích hoạt
+        if fly then pcall(fly.Cancel) end
+        pcall(function() root.CFrame = CFrame.new(pos) end)
+        flyPhase = false
+        arriveT = now
+        dbg(string.format("đứng trên rương %s -> chờ nhặt", chest.Name))
+    end
+
+    -- PHASE 2: đứng yên chờ server cộng tiền
+    if not chest.Parent or not chest.CanTouch then
+        dbg(string.format("đã nhặt rương %s", chest.Name))
+        currentChest = nil
+        return
+    end
+    -- rương vẫn còn sau 1.5s -> không nhặt được, bỏ qua 15s rồi chọn rương khác
+    if now - arriveT > 1.5 then
+        skipChest(chest, "không mở được")
+        return
+    end
+    task.wait(AutoChest.Config.Interval)
+end
+
+-- ============ API ============
+local thrLoop
+
+function AutoChest.Start()
+    if AutoChest.Enabled then
+        dbg("already running")
+        return
+    end
+    AutoChest.Enabled = true
+    AutoChest.Status = "running"
+    chestCache, chestCacheT = {}, 0  -- reset cache khi start lai
+    dbg("START")
+    thrLoop = task.spawn(function()
+        while AutoChest.Enabled do
+            pcall(chestStep)
+            task.wait(0.25)
+        end
+    end)
+end
+
+function AutoChest.Stop()
+    if not AutoChest.Enabled then
+        dbg("not running")
+        return
+    end
+    AutoChest.Enabled = false
+    AutoChest.Status = "idle"
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    -- dang bay do -> dung luon goal tren FlySys (ruong, diem spawn hoac ghost)
+    if flyPhase or marker or ghostPos then pcall(function() local f = getFly() if f then f.Cancel() end end) end
+    flyPhase = false
+    currentChest = nil
+    marker = nil
+    ghostPos = nil
+    chestCache, chestCacheT = {}, 0
+    dbg("STOP")
+end
+end)
+if not okM then warn("[HUB] module AutoChest load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.AutoChest.Config.Debug = false end)
+-- [stripped] AutoBerry.txt -> _G.AutoBerry
+do local okM, errM = pcall(function()
+-- AutoBerry - Banana Cat "Berry" (3nn_main:8054) - execute là chạy
+-- Copy từ 3nn: DetectBerry (8023) + Auto Collect Berry loop (8061) + Hop Find Berry (8055)
+-- Quét CollectionService tag "BerryBush" -> bay tới -> fireproximityprompt
+-- API: _G.AutoBerry.Start() / .Stop() / .Config { Hop, Speed, Debug }
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+local TS = game:GetService("TweenService")
+local CS = game:GetService("CollectionService")
+
+local plr = Players.LocalPlayer
+
+local AutoBerry = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        Hop = false,   -- hết berry -> hop server tìm berry khác
+        Speed = 350,
+        Debug = true,
+    },
+}
+_G.AutoBerry = AutoBerry
+
+local lastDbg = 0
+local function dbg(msg)
+    if not AutoBerry.Config.Debug then return end
+    local now = tick()
+    if now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[AutoBerry] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+end
+
+-- ============ MOVEMENT ============
+
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = game.Players.LocalPlayer.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function toTarget(target)
+    if not target then cancelMove() return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    if ensureFloat then ensureFloat() end
+    -- 3nn toTarget: <150 studs -> snap ngay (het git o cu ly gan)
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    -- chi cap nhat dich moi; giu trang thai bam de stepMove phat hien ket
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove()
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    if ensureFloat then ensureFloat() end
+
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+
+    local now = tick()
+    local dtx = dt or (now - (MoveSt.lastTick or now))
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+
+    local spd = AutoBerry.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- ============ BERRY (3nn:8023) ============
+local function detectBerry()
+    for _, bush in ipairs(CS:GetTagged("BerryBush")) do
+        if bush.Parent then return bush end
+    end
+    return nil
+end
+
+local function detectModelBerry(bush)
+    -- model con chứa berry + prompt (3nn DetectModelBerry)
+    if bush:IsA("Model") then
+        local child = bush:FindFirstChildOfClass("Model")
+            or bush:FindFirstChildWhichIsA("BasePart", true)
+        if child then return child end
+        return bush
+    end
+    return bush
+end
+
+local function collectBerry()
+    local bush = detectBerry()
+    if not bush then
+        dbg("Waiting Berry spawn")
+        if AutoBerry.Config.Hop then _G.HubHop("berry", 3) end
+        task.wait(5)
+        return
+    end
+    local target = detectModelBerry(bush)
+    local pos = (target.WorldPivot and target:IsA("Model")) and target.WorldPivot
+        or (target:IsA("BasePart") and target.CFrame)
+        or (bush:IsA("Model") and bush:GetPivot())
+        or nil
+    if not pos then return end
+    if dist(pos) > 8 then
+        toTarget(pos)
+        dbg("bay tới berry")
+    else
+        cancelMove()
+        local prompt = bush:FindFirstChild("ProximityPrompt", true)
+            or target:FindFirstChild("ProximityPrompt", true)
+        if prompt then
+            fireproximityprompt(prompt)
+            dbg("collect berry")
+        else
+            -- không có prompt -> chạm trực tiếp
+            local root = getRoot()
+            if root then root.CFrame = CFrame.new(pos.Position + Vector3.new(0, 3, 0)) end
+            dbg("chạm berry")
+        end
+        task.wait(0.5)
+    end
+end
+
+-- hop server (neu bat Hop Find Berry) -> dung API chung _G.HubHop
+
+-- ============ API ============
+local connMove, thrLoop
+
+function AutoBerry.Start()
+    if AutoBerry.Enabled then
+        dbg("already running")
+        return
+    end
+    AutoBerry.Enabled = true
+    AutoBerry.Status = "running"
+    dbg("START")
+    connMove = RunService.Heartbeat:Connect(function()
+        if not AutoBerry.Enabled then return end
+        pcall(stepMove)
+    end)
+    thrLoop = task.spawn(function()
+        while AutoBerry.Enabled and task.wait(0.1) do
+            pcall(collectBerry)
+        end
+    end)
+end
+
+function AutoBerry.Stop()
+    if not AutoBerry.Enabled then
+        dbg("not running")
+        return
+    end
+    AutoBerry.Enabled = false
+    AutoBerry.Status = "idle"
+    cancelMove()
+    if connMove then connMove:Disconnect() connMove = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    dbg("STOP")
+end
+end)
+if not okM then warn("[HUB] module AutoBerry load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.AutoBerry.Config.Debug = false end)
+-- [stripped] FarmObservation.txt -> _G.FarmObservation
+do local okM, errM = pcall(function()
+-- FarmObservation - Banana Cat "Farm Observation" (3nn_main:8252) - execute là chạy
+-- Copy từ 3nn FarmObservation() + message.txt hop server (__ServerBrowser)
+-- Logic:Blur OFF -> bấm E kích observation + bay ra chỗ Marine Captain/Commodore;
+--       Blur ON (đang train) -> đứng gần quái cho tới khi xong
+-- API: _G.FarmObservation.Start() / .Stop() / .Config { Hop, Speed, Debug }
+-- Chưa có: "Auto UP Observation V2" (CitizenQuest/Captain Elephant) - batch sau
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+local TS = game:GetService("TweenService")
+local Lighting = game:GetService("Lighting")
+local VIM = game:GetService("VirtualInputManager")
+
+local plr = Players.LocalPlayer
+local CommF = RS:WaitForChild("Remotes"):WaitForChild("CommF_")
+
+local FarmObservation = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        Hop = true,        -- không kích được observation -> hop server (3nn Hop Server)
+        Speed = 350,
+        Debug = true,
+    },
+}
+_G.FarmObservation = FarmObservation
+
+local lastDbg = 0
+local function dbg(msg)
+    if not FarmObservation.Config.Debug then return end
+    local now = tick()
+    if now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[FarmObservation] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+local function isBlurOn()
+    local blur = Lighting:FindFirstChild("Blur")
+    return blur and blur.Enabled or false
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+end
+
+-- ============ MOVEMENT ============
+
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = game.Players.LocalPlayer.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function setMoveGoal(target)
+    if not target then cancelMove() return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    if ensureFloat then ensureFloat() end
+    -- 3nn toTarget: <150 studs -> snap ngay (het git o cu ly gan)
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    -- chi cap nhat dich moi; giu trang thai bam de stepMove phat hien ket
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove()
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    if ensureFloat then ensureFloat() end
+
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+
+    local now = tick()
+    local dtx = dt or (now - (MoveSt.lastTick or now))
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+
+    local spd = FarmObservation.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- ============ MOB (3nn DetectMob) ============
+local MOB_NAMES = { "Marine Captain", "Marine Commodore" }  -- 3nn: PlaceId2 ? Captain : Commodore
+
+local function getMob()
+    local root = getRoot()
+    if not root then return nil end
+    local best, bestD = nil, 9e9
+    for _, m in ipairs(workspace.Enemies:GetChildren()) do
+        if table.find(MOB_NAMES, m.Name) and m:FindFirstChild("Humanoid")
+            and m:FindFirstChild("HumanoidRootPart") and m.Humanoid.Health > 0 then
+            local d = (m.HumanoidRootPart.Position - root.Position).Magnitude
+            if d < bestD then best, bestD = m, d end
+        end
+    end
+    return best
+end
+
+local function getSpawnCFrame(name)
+    local out = nil
+    pcall(function()
+        local es = workspace._WorldOrigin:FindFirstChild("EnemySpawns")
+        if es then
+            for _, v in ipairs(es:GetChildren()) do
+                if v.Name == name then out = v:GetPivot() return end
+            end
+        end
+        local fb = RS:FindFirstChild("FortBuilderReplicatedSpawnPositionsFolder")
+        if fb and fb:FindFirstChild(name) then out = fb[name]:GetModelCFrame() end
+    end)
+    return out
+end
+
+-- ============ OBSERVATION (copy 3nn:8254) ============
+local lastE = 0
+local function pressE()
+    local now = tick()
+    if now - lastE < 3 then return end
+    lastE = now
+    pcall(function()
+        VIM:SendKeyEvent(true, "E", false, game)
+        VIM:SendKeyEvent(false, "E", false, game)
+    end)
+    dbg("bấm E (kích observation)")
+end
+
+local blurOffSince = nil
+
+local function obsStep()
+    local mob = getMob()
+    if not isBlurOn() then
+        -- chưa train: bấm E + bay ra chỗ quái (offset 50) như 3nn
+        pressE()
+        local goal
+        if mob then
+            goal = mob.HumanoidRootPart.CFrame * CFrame.new(0, 0, 50)
+        else
+            local spawn = getSpawnCFrame(MOB_NAMES[1]) or getSpawnCFrame(MOB_NAMES[2])
+            goal = spawn and (spawn * CFrame.new(0, 60, 0)) or CFrame.new(0, 60, 0)
+            dbg("chưa thấy quái -> bay vùng spawn")
+        end
+        setMoveGoal(goal)
+        -- vẫn chưa Blur sau 15s -> hop server (nếu bật)
+        if not blurOffSince then blurOffSince = tick() end
+        if FarmObservation.Config.Hop and tick() - blurOffSince > 15 then
+            dbg("observation chưa kích được sau 15s -> hop server")
+            blurOffSince = nil
+            _G.HubHop("observation", 3)
+        end
+    else
+        -- đang train: đứng gần quái (offset 3)
+        blurOffSince = nil
+        if mob then
+            setMoveGoal(mob.HumanoidRootPart.CFrame * CFrame.new(0, 0, 3))
+        end
+    end
+end
+
+-- hop server (message.txt hopLowServer) -> dung API chung _G.HubHop
+
+-- ============ API ============
+local connMove, thrLoop
+
+function FarmObservation.Start()
+    if FarmObservation.Enabled then
+        dbg("already running")
+        return
+    end
+    FarmObservation.Enabled = true
+    FarmObservation.Status = "running"
+    dbg("START")
+    connMove = RunService.Heartbeat:Connect(function()
+        if not FarmObservation.Enabled then return end
+        pcall(stepMove)
+    end)
+    thrLoop = task.spawn(function()
+        while FarmObservation.Enabled and task.wait(0.5) do
+            pcall(obsStep)
+        end
+    end)
+end
+
+function FarmObservation.Stop()
+    if not FarmObservation.Enabled then
+        dbg("not running")
+        return
+    end
+    FarmObservation.Enabled = false
+    FarmObservation.Status = "idle"
+    cancelMove()
+    if connMove then connMove:Disconnect() connMove = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    dbg("STOP")
+end
+end)
+if not okM then warn("[HUB] module FarmObservation load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.FarmObservation.Config.Debug = false end)
+-- [stripped] Devil Fruit.txt -> _G.DevilFruit
+do local okM, errM = pcall(function()
+-- Devil Fruit - Banana Cat "Devil Fruit" (3nn_main:8717 + 5709) - execute là chạy
+-- Copy từ 3nn: StoreFruit (9266) + DetectFruitShop/BuyFruitShop (9289) + Teleport To Fruit (6823)
+-- API: _G.DevilFruit { Config { Store=true, BuySniper=false, Sniper={"Dough Fruit",...},
+--                                TeleportFruit=true, HopIfNoFruit=false },
+--                       Start(), Stop() }
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+local TS = game:GetService("TweenService")
+local VIM = game:GetService("VirtualInputManager")
+
+local plr = Players.LocalPlayer
+local CommF = RS.Remotes.CommF_
+
+local DevilFruit = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        Store = true,           -- Auto Store Fruit (8725)
+        BuySniper = false,      -- Buy Blox Fruit Sniper Shop (8743)
+        Sniper = {},            -- { "Dough Fruit", "Dragon Fruit", ... }
+        TeleportFruit = true,   -- Teleport To Fruit (5721)
+        HopIfNoFruit = false,   -- Teleport To Fruit [ Hop Server ] (5730)
+        Speed = 350,
+        Debug = true,
+    },
+}
+_G.DevilFruit = DevilFruit
+
+local lastDbg = 0
+local function dbg(msg)
+    if not DevilFruit.Config.Debug then return end
+    local now = tick()
+    if now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[DevilFruit] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+end
+
+-- ============ MOVEMENT ============
+
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = game.Players.LocalPlayer.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function toTarget(target)
+    if not target then cancelMove() return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    if ensureFloat then ensureFloat() end
+    -- 3nn toTarget: <150 studs -> snap ngay (het git o cu ly gan)
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    -- chi cap nhat dich moi; giu trang thai bam de stepMove phat hien ket
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove()
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    if ensureFloat then ensureFloat() end
+
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+
+    local now = tick()
+    local dtx = dt or (now - (MoveSt.lastTick or now))
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+
+    local spd = DevilFruit.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- ============ STORE FRUIT (3nn StoreFruit:9266) ============
+local function storeFruit(container)
+    if not container then return end
+    for _, tool in ipairs(container:GetChildren()) do
+        if tool:IsA("Tool") and string.find(tool.Name, "Fruit") and not tool:FindFirstChild("Ignored") then
+            local base = string.gsub(tool.Name, " Fruit", "")
+            local id = tool:GetAttribute("OriginalName") or base .. "-" .. base
+            pcall(function()
+                CommF:InvokeServer("StoreFruit", id, tool)
+            end)
+            local mark = Instance.new("IntValue")
+            mark.Name = "Ignored"
+            mark.Parent = tool
+            dbg("store " .. tool.Name)
+            task.wait(2)
+        end
+    end
+end
+
+local function storeStep()
+    storeFruit(plr:FindFirstChild("Backpack"))
+    storeFruit(plr.Character)
+end
+
+-- ============ SNIPER BUY (3nn DetectFruitShop/BuyFruitShop:9289) ============
+local function detectFruitShop()
+    local ok, fruits = pcall(function()
+        return CommF:InvokeServer("GetFruits", false)
+    end)
+    if not ok or type(fruits) ~= "table" then return nil end
+    for _, f in pairs(fruits) do
+        if table.find(DevilFruit.Config.Sniper, f.Name) and f.OnSale then
+            return f.Name
+        end
+    end
+    return nil
+end
+
+local lastBuy = 0
+local function buyStep()
+    if tick() - lastBuy < 3 then return end
+    local held = plr.Data and plr.Data.DevilFruit and plr.Data.DevilFruit.Value or ""
+    if held ~= "" and table.find(DevilFruit.Config.Sniper, held) then return end
+    local want = detectFruitShop()
+    if want then
+        lastBuy = tick()
+        dbg("mua " .. want)
+        pcall(function() CommF:InvokeServer("PurchaseRawFruit", want) end)
+    end
+end
+
+-- ============ TELEPORT TO FRUIT (3nn GetPathFruit:5859 + 6823) ============
+local function getPathFruit()
+    for _, v in ipairs(workspace:GetChildren()) do
+        if (v:IsA("Tool") or v:IsA("Model")) and string.find(v.Name, "Fruit") and v:FindFirstChild("Handle") then
+            return v
+        end
+    end
+    return nil
+end
+
+local lastHop = 0
+local function tpStep()
+    local f = getPathFruit()
+    if f and f.Handle then
+        if dist(f.Handle.Position) <= 5 then
+            -- nhảy nhặt (3nn:8623 VIM Space)
+            pcall(function()
+                VIM:SendKeyEvent(true, "Space", false, game)
+                task.wait()
+                VIM:SendKeyEvent(false, "Space", false, game)
+            end)
+            dbg("nhặt " .. f.Name)
+        else
+            toTarget(f.Handle.CFrame)
+        end
+        return true
+    end
+    if DevilFruit.Config.HopIfNoFruit and tick() - lastHop > 8 then
+        lastHop = tick()
+        dbg("không có fruit -> hop server")
+        if _G.HubHop then _G.HubHop("fruit", 3) end
+    end
+    return false
+end
+
+-- ============ API ============
+local connMove, thrLoop
+
+function DevilFruit.Start()
+    if DevilFruit.Enabled then
+        dbg("already running")
+        return
+    end
+    DevilFruit.Enabled = true
+    DevilFruit.Status = "running"
+    dbg(string.format("START | store=%s sniper=%s tp=%s",
+        tostring(DevilFruit.Config.Store), tostring(DevilFruit.Config.BuySniper),
+        tostring(DevilFruit.Config.TeleportFruit)))
+    connMove = RunService.Heartbeat:Connect(function()
+        if not DevilFruit.Enabled then return end
+        pcall(stepMove)
+    end)
+    thrLoop = task.spawn(function()
+        while DevilFruit.Enabled and task.wait(0.5) do
+            pcall(function()
+                if DevilFruit.Config.Store then storeStep() end
+                if DevilFruit.Config.BuySniper and #DevilFruit.Config.Sniper > 0 then buyStep() end
+                if DevilFruit.Config.TeleportFruit then tpStep() end
+            end)
+        end
+    end)
+end
+
+function DevilFruit.Stop()
+    if not DevilFruit.Enabled then
+        dbg("not running")
+        return
+    end
+    DevilFruit.Enabled = false
+    DevilFruit.Status = "idle"
+    cancelMove()
+    if connMove then connMove:Disconnect() connMove = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    dbg("STOP")
+end
+end)
+if not okM then warn("[HUB] module DevilFruit load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.DevilFruit.Config.Debug = false end)
+-- [stripped] AutoRaid.txt -> _G.AutoRaid
+do local okM, errM = pcall(function()
+-- AutoRaid - Banana Cat "Auto Raid" (3nn_main:8906) - execute là chạy
+-- Copy từ message.txt:3839-3970 (CheckCanDungeon + AutoDungeon) + VxezeHub:3052 (RaidsNpc Select)
+-- Flow: mua chip (RaidsNpc Select) -> bay bàn summon (RaidSummon2 ClickDetector)
+--       -> join (Raids OnClientEvent StartTimer) -> clear quái + nhảy đảo Island 5..1
+-- API: _G.AutoRaid.Start() / .Stop() / .Config { Chip, AutoBuy, Speed, Debug }
+-- Lưu ý: cần lv đúng raid (Sea2/Sea3); chip mặc định "Dark" (đổi qua Config.Chip)
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+local TS = game:GetService("TweenService")
+
+local plr = Players.LocalPlayer
+local CommF = RS:WaitForChild("Remotes"):WaitForChild("CommF_")
+local Net = require(RS:WaitForChild("Modules"):WaitForChild("Net"))
+local RegisterAttack = Net:RemoteEvent("RegisterAttack", true)
+local RegisterHit = Net:RemoteEvent("RegisterHit", true)
+
+local AutoRaid = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        Chip = "Dark",      -- Flame/Ice/Quake/Light/Dark/String/Rubber/Magma/Human/Dragon...
+        AutoBuy = true,     -- tự mua chip bằng Beli (>=100k)
+        BuyChipWithFruit = false,  -- mua chip bằng trái rẻ trong kho (MoneyPrice < FruitMaxValue)
+        FruitMaxValue = 1000000,   -- giới hạn giá trái khi mua chip (tránh phí trái xịn)
+        Speed = 350,
+        Debug = true,
+    },
+}
+_G.AutoRaid = AutoRaid
+
+local lastDbg = 0
+local function dbg(msg)
+    if not AutoRaid.Config.Debug then return end
+    local now = tick()
+    if now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[AutoRaid] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function seaIndex()
+    local id = game.PlaceId
+    if id == 2753915549 or id == 85211729168715 then return 1 end
+    if id == 4442272183 or id == 79091703265657 then return 2 end
+    return 3
+end
+local Sea = seaIndex()
+
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+end
+
+-- ============ MOVEMENT ============
+
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = game.Players.LocalPlayer.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function setMoveGoal(target)
+    if not target then cancelMove() return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    if ensureFloat then ensureFloat() end
+    -- 3nn toTarget: <150 studs -> snap ngay (het git o cu ly gan)
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    -- chi cap nhat dich moi; giu trang thai bam de stepMove phat hien ket
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove()
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = (type(getRoot) == "function" and getRoot())
+        or (plr and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart"))
+        or (game.Players.LocalPlayer.Character
+            and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart"))
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    if ensureFloat then ensureFloat() end
+
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+
+    local now = tick()
+    local dtx = dt or (now - (MoveSt.lastTick or now))
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+
+    local spd = AutoRaid.Config.Speed
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- ============ RAID STATE (message.txt:3855) ============
+local isRaiding = false
+pcall(function()
+    local remotes = RS:WaitForChild("Remotes")
+    if remotes:FindFirstChild("Raids") then
+        remotes.Raids.OnClientEvent:Connect(function(a)
+            if a == "StartTimer" then
+                isRaiding = true
+                dbg("raid StartTimer")
+            else
+                isRaiding = false
+                dbg("raid end")
+            end
+        end)
+    end
+end)
+
+local function hasChip()
+    local c = plr.Character
+    return (c and c:FindFirstChild("Special Microchip"))
+        or (plr:FindFirstChild("Backpack") and plr.Backpack:FindFirstChild("Special Microchip"))
+        or false
+end
+
+local function holdingFruit()
+    local c = plr.Character
+    local bp = plr:FindFirstChild("Backpack")
+    for _, src in ipairs({ c, bp }) do
+        if src then
+            for _, t in ipairs(src:GetChildren()) do
+                if t:IsA("Tool") and string.find(t.Name, "Fruit") then
+                    return t.Name
+                end
+            end
+        end
+    end
+    return nil
+end
+
+-- message.txt:3813 getUseableFruit: lay trai trong kho co MoneyPrice < FruitMaxValue (dưới 1M -> không phí trái xịn)
+local function getUseableFruit()
+    local ok, key = pcall(function()
+        local KEYS = require(RS:WaitForChild("ItemReplicationService"):WaitForChild("KEYS"))
+        local IRS = require(RS:WaitForChild("ItemReplicationService"))
+        local MATCH = require(RS:WaitForChild("ItemConfig"):WaitForChild("Storage")).match
+        local data = IRS:GetItems(KEYS.QUANTITY)
+        for _, v in next, data do
+            local item = MATCH(v.ItemId)._ok
+            if item.Display.Category == "Blox Fruit"
+                and item.Quality.MoneyPrice < (AutoRaid.Config.FruitMaxValue or 1000000) then
+                return item.Index.StorageKey
+            end
+        end
+    end)
+    if ok then return key end
+    return nil
+end
+
+local function selectChip()
+    local ok, res = pcall(function()
+        return CommF:InvokeServer("RaidsNpc", "Select", AutoRaid.Config.Chip)
+    end)
+    if ok then
+        dbg("mua chip " .. tostring(AutoRaid.Config.Chip) .. " -> " .. tostring(res))
+    end
+    task.wait(0.5)
+    return hasChip()
+end
+
+-- mua chip: (1) Beli >=100k (message.txt:3879) -> (2) trái rẻ trong kho (message.txt:3884-3888 LoadFruit + Select)
+local function ensureChip()
+    if hasChip() then return true end
+    if AutoRaid.Config.AutoBuy then
+        if selectChip() then return true end
+    end
+    if AutoRaid.Config.BuyChipWithFruit then
+        local held = holdingFruit()
+        local key = held or getUseableFruit()
+        if key then
+            local prevStore = nil
+            pcall(function()
+                if _G.DevilFruit and _G.DevilFruit.Config then
+                    prevStore = _G.DevilFruit.Config.Store
+                    _G.DevilFruit.Config.Store = false
+                end
+            end)
+            if not held then
+                pcall(function() CommF:InvokeServer("LoadFruit", key) end)
+                dbg("lay trai tu kho: " .. tostring(key))
+                task.wait(0.5)
+            end
+            local got = selectChip()
+            pcall(function()
+                if _G.DevilFruit and _G.DevilFruit.Config and prevStore ~= nil then
+                    _G.DevilFruit.Config.Store = prevStore
+                end
+            end)
+            if got then return true end
+        else
+            dbg("khong co trai re trong kho (MoneyPrice < " .. tostring(AutoRaid.Config.FruitMaxValue or 1000000) .. ")")
+        end
+    end
+    if not AutoRaid.Config.AutoBuy and not AutoRaid.Config.BuyChipWithFruit then
+        dbg("khong co Special Microchip (bat AutoBuy hoac BuyChipWithFruit de mua)")
+    end
+    return hasChip()
+end
+
+-- ============ ATTACK (M1) ============
+local _atkOnly, _lastAtk = nil, 0
+
+local function equipWeapon()
+    -- chon do theo Settings > Select Weapon (Melee/Sword/Gun/Fruit)
+    local want = "Melee"
+    pcall(function()
+        local af = _G.AutoFarmNM
+        if af and af.Config then want = af.Config.Weapon or "Melee" end
+    end)
+    local tip = want == "Fruit" and "Blox Fruit" or want
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChildOfClass("Tool")
+    if tool and tool.ToolTip == tip then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    local hum = c:FindFirstChildOfClass("Humanoid")
+    if not hum then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == tip then
+            hum:EquipTool(t)
+            return
+        end
+    end
+end
+
+local function buildHitTable(targets)
+    local y = { [1] = nil, [2] = {}, [4] = "078da5141" }
+    for _, L in pairs(targets) do
+        pcall(function()
+            if not y[1] then y[1] = L.Head or L.HumanoidRootPart end
+            table.insert(y[2], { [1] = L, [2] = L.HumanoidRootPart })
+            table.insert(y[2], L)
+        end)
+    end
+    return y
+end
+
+local function attackStep()
+    if not AutoRaid.Enabled then return end
+    local now = tick()
+    if now - _lastAtk < 0.05 then return end
+    pcall(function()
+        equipWeapon()
+        local only = _atkOnly
+        if only and (not only.Parent or not only:FindFirstChild("Humanoid")
+            or only.Humanoid.Health <= 0) then
+            only, _atkOnly = nil, nil
+        end
+        if not only then return end
+        local d = dist(only.HumanoidRootPart.Position)
+        if d >= 150 then return end
+        local y = buildHitTable({ only })
+        if not y[1] then return end
+        for _ = 1, 5 do
+            RegisterAttack:FireServer(0.1)
+            RegisterHit:FireServer(unpack(y))
+        end
+        _lastAtk = now
+    end)
+end
+
+-- ============ RAID LOOP ============
+local lastJoinTry = 0
+local joinDeadline = 0   -- sau khi bam altar: cho StartTimer toi da 30s (reference StopTween)
+
+-- da bi teleport vao ban do raid chua? (Island 1..5 trong vong 6000 studs)
+local function inRaidMap()
+    local loc = workspace:FindFirstChild("_WorldOrigin")
+        and workspace._WorldOrigin:FindFirstChild("Locations")
+    local root = getRoot()
+    if not loc or not root then return false end
+    for i = 1, 5 do
+        local isl = loc:FindFirstChild("Island " .. i)
+        if isl and (isl:GetPivot().Position - root.Position).Magnitude <= 6000 then
+            return true
+        end
+    end
+    return false
+end
+
+local function nearestRaidMob()
+    local root = getRoot()
+    if not root then return nil end
+    local best, bestD = nil, 2000
+    for _, v in ipairs(workspace.Enemies:GetChildren()) do
+        local hrp, hum = v:FindFirstChild("HumanoidRootPart"), v:FindFirstChild("Humanoid")
+        if hrp and hum and hum.Health > 0 then
+            local d = (hrp.Position - root.Position).Magnitude
+            if d < bestD then best, bestD = v, d end
+        end
+    end
+    return best
+end
+
+local function clickAltar()
+    -- Sea2: CircleIsland / Sea3: Boat Castle - RaidSummon2 (message.txt:3881-3890)
+    local ok, res = pcall(function()
+        local map = workspace.Map
+        local node = nil
+        if Sea == 2 then
+            node = map:FindFirstChild("CircleIsland")
+            if node and not (plr.Character and node:IsDescendantOf(game)) then node = nil end
+        elseif Sea == 3 then
+            local root = getRoot()
+            if root and dist(Vector3.new(-5018, 315, -2828)) > 100 then
+                setMoveGoal(CFrame.new(-5018, 315, -2828))  -- điểm dừng trước Boat Castle
+                return false
+            end
+            node = map:FindFirstChild("Boat Castle")
+        end
+        if not node then return false end
+        local summon = node:FindFirstChild("RaidSummon2")
+        local cd = summon and summon:FindFirstChildWhichIsA("ClickDetector", true)
+        if cd then
+            fireclickdetector(cd)
+            dbg("bấm RaidSummon2")
+            return true
+        end
+        return false
+    end)
+    return ok and res == true
+end
+
+local function raidStep()
+    if Sea < 2 then
+        dbg("raid chỉ có ở Sea 2/3")
+        AutoRaid.Stop()
+        return
+    end
+    if isRaiding or (joinDeadline > 0 and inRaidMap()) then
+        if isRaiding then joinDeadline = 0 AutoRaid.Status = "running" end
+        -- CLEAR RAID: đánh quái trong 2000 studs (message.txt:3917)
+        local mob = nearestRaidMob()
+        if mob then
+            _atkOnly = mob
+            local goal = mob.HumanoidRootPart.Position + ((_G.AutoFarmNM and _G.AutoFarmNM.Config.Weapon == "Fruit") and Vector3.new(0, 5, 5) or Vector3.new(0, 28, 15))
+            if dist(goal) < 8 then
+                cancelMove()
+                dbg("đánh " .. mob.Name)
+            else
+                setMoveGoal(goal)
+            end
+        else
+            _atkOnly = nil
+            -- hết quái -> nhảy đảo Island 5..1 (message.txt:3942)
+            local loc = workspace:FindFirstChild("_WorldOrigin")
+                and workspace._WorldOrigin:FindFirstChild("Locations")
+            if loc then
+                for i = 5, 1, -1 do
+                    local isl = loc:FindFirstChild("Island " .. i)
+                    if isl then
+                        local p = isl:GetPivot().Position
+                        if dist(p) <= 6000 and dist(p) > 300 then
+                            setMoveGoal(isl:GetPivot() * CFrame.new(100, 70, 100))
+                            dbg("đảo Island " .. i)
+                        end
+                        break
+                    end
+                end
+            end
+        end
+    elseif joinDeadline > 0 and tick() < joinDeadline then
+        -- DANG JOIN: server teleport ~5s + spawn enemy ~5s -> dung bay, khong mua chip, khong bam altar
+        cancelMove()
+        _atkOnly = nil
+        AutoRaid.Status = "joining"
+        dbg("dang join raid - cho StartTimer")
+    else
+        -- CHUẨN BỊ: chip -> bàn summon -> join
+        AutoRaid.Status = "running"
+        if not ensureChip() then return end
+        if tick() - lastJoinTry > 3 then
+            lastJoinTry = tick()
+            if clickAltar() then
+                joinDeadline = tick() + 30
+                dbg("đã bấm altar - chờ join tối đa 30s")
+            end
+        end
+    end
+end
+
+-- ============ API ============
+local connAtk, connMove, thrLoop, thrBypass
+
+function AutoRaid.Start()
+    if AutoRaid.Enabled then
+        dbg("already running")
+        return
+    end
+    AutoRaid.Enabled = true
+    AutoRaid.Status = "running"
+    dbg(string.format("START | chip=%s | Sea%d", AutoRaid.Config.Chip, Sea))
+
+    thrBypass = task.spawn(function()
+        while AutoRaid.Enabled and task.wait(0.1) do
+            pcall(function()
+                _G.tapCooldown = 0
+                if getRoot() then sethiddenproperty(plr, "SimulationRadius", math.huge) end
+            end)
+        end
+    end)
+
+    connMove = RunService.Heartbeat:Connect(function()
+        if not AutoRaid.Enabled then return end
+        pcall(stepMove)
+    end)
+    connAtk = RunService.Heartbeat:Connect(attackStep)
+
+    thrLoop = task.spawn(function()
+        while AutoRaid.Enabled and task.wait(0.5) do
+            pcall(raidStep)
+        end
+    end)
+end
+
+function AutoRaid.Stop()
+    if not AutoRaid.Enabled then
+        dbg("not running")
+        return
+    end
+    AutoRaid.Enabled = false
+    AutoRaid.Status = "idle"
+    cancelMove()
+    _atkOnly = nil
+    if connAtk then connAtk:Disconnect() connAtk = nil end
+    if connMove then connMove:Disconnect() connMove = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    if thrBypass then task.cancel(thrBypass) thrBypass = nil end
+    dbg("STOP")
+end
+end)
+if not okM then warn("[HUB] module AutoRaid load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.AutoRaid.Config.Debug = false end)
+-- [stripped] Race Quest.txt -> _G.RaceQuest
+do local okM, errM = pcall(function()
+-- Race Quest - Auto Race V2 (Alchemist) + Race V3 (Wenlocktoad/Arowe) - Sea 2
+-- Sources: 3nn UpgradeRaceV2AndV3(13707-13830) + CheckRace(13636-13650)
+--          message.txt DoRaceV2(2583-2638) + DoRaceV3(2646-2704)
+--          SpeedHubX Auto V2/V3(5763-5830), VxezeHub Wenlocktoad(2024-2160)
+-- Alchemist "1": -2 = V2 done, 0 = not accepted, 1 = collecting flowers, 2 = turn in
+-- Wenlocktoad "1": -2 = V3 done, -1 = need 2,000,000 Beli, 0 = not accepted,
+--                  1 = race objective running, 2 = objective done (pay with "3")
+-- V2: accept -> Flower 1 + Flower 2 (world parts) + Flower 3 (Zombie / Swan Pirate drop)
+--     -> turn in Alchemist "3"
+-- V3: accept -> per race: Human = kill Jeremy/Diamond/Orbitus, Rabbit/Mink = open 30 chests,
+--     Shark/Fishman = kill wild Sea Beast (manual - can thuyen ra bien), other races = manual
+-- V4 (Ancient One trial) - CHUA LAM (research only, theo yeu cau)
+-- API: _G.RaceQuest.Start() / .Stop() / .Config { Debug }
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local RS = game:GetService("ReplicatedStorage")
+
+local plr = Players.LocalPlayer
+local CommF = RS:WaitForChild("Remotes"):WaitForChild("CommF_")
+local Net = require(RS:WaitForChild("Modules"):WaitForChild("Net"))
+local RegisterAttack = Net:RemoteEvent("RegisterAttack", true)
+local RegisterHit = Net:RemoteEvent("RegisterHit", true)
+
+local RaceQuest = {
+    Enabled = false,
+    Status = "idle",
+    Config = { Debug = false },
+}
+_G.RaceQuest = RaceQuest
+
+local lastDbg = 0
+local function dbg(msg, force)
+    if not RaceQuest.Config.Debug then return end
+    local now = tick()
+    if not force and now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[RaceQuest] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local lastSay = ""
+local function say(txt)
+    if txt == lastSay then return end
+    lastSay = txt
+    print("[HUB] race: " .. txt)
+    if _G.StatusLabel then _G.StatusLabel.Text = txt end
+end
+
+local function seaIndex()
+    local id = game.PlaceId
+    if id == 2753915549 or id == 85211729168715 then return 1 end
+    if id == 4442272183 or id == 79091703265657 then return 2 end
+    return 3
+end
+
+-- ===== HELPERS =====
+local function getRoot()
+    local c = plr.Character
+    return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function dist(a, b)
+    b = b or (getRoot() and getRoot().Position)
+    if not a or not b then return 9e9 end
+    if typeof(a) == "CFrame" then a = a.Position end
+    if typeof(b) == "CFrame" then b = b.Position end
+    return (a - b).Magnitude
+end
+
+local function hasItem(name)
+    local c = plr.Character
+    if c and c:FindFirstChild(name) then return true end
+    local bp = plr:FindFirstChild("Backpack")
+    return bp ~= nil and bp:FindFirstChild(name) ~= nil
+end
+
+local function beli()
+    local ok, v = pcall(function() return plr.Data.Beli.Value end)
+    if ok and type(v) == "number" then return v end
+    return 0
+end
+
+local function inv(k1, k2)
+    local ok, r = pcall(function() return CommF:InvokeServer(k1, k2) end)
+    if ok then return r end
+    return nil
+end
+
+local function ensureFloat()
+    local char = plr.Character
+    if not char then return end
+    for _, v in ipairs(char:GetDescendants()) do
+        if v:IsA("BasePart") then v.CanCollide = false end
+    end
+    local head = char:FindFirstChild("Head")
+    if head and not head:FindFirstChild("eltrul") then
+        local bv = Instance.new("BodyVelocity")
+        bv.Name = "eltrul"
+        bv.MaxForce = Vector3.new(0, math.huge, 0)
+        bv.Velocity = Vector3.zero
+        bv.Parent = head
+    end
+end
+
+-- ===== MOVEMENT (copy Auto Elite) =====
+local MoveGoal = nil
+local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+
+local function cancelMove()
+    MoveGoal = nil
+    MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+    pcall(function()
+        local c = plr.Character
+        if not c then return end
+        local h = c:FindFirstChildOfClass("Humanoid")
+        if h and h.PlatformStand then h.PlatformStand = false end
+        local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+        local f = r and r:FindFirstChild("FloatForce")
+        if f then f:Destroy() end
+    end)
+end
+
+local function setMoveGoal(target)
+    if not target then cancelMove() return end
+    local root = getRoot()
+    if not root then return end
+    local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+    cf = CFrame.new(cf.Position)
+    local W = (cf.Position - root.Position).Magnitude
+    ensureFloat()
+    if W < 150 then
+        cancelMove()
+        root.CFrame = cf
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        return
+    end
+    if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+        MoveGoal = cf
+        MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+    end
+end
+
+local function stepMove()
+    if _G.HubAFKPause then return end -- anti-kick: nghi ngau nhien
+    if not MoveGoal then return end
+    local root = getRoot()
+    if not root then cancelMove() return end
+    local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+    if not hum or hum.Health <= 0 then cancelMove() return end
+    if hum.Sit then hum.Sit = false end
+    ensureFloat()
+    pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+    if not hum.PlatformStand then hum.PlatformStand = true end
+    if not root:FindFirstChild("FloatForce") then
+        local fv = Instance.new("BodyVelocity")
+        fv.Name = "FloatForce"
+        fv.Velocity = Vector3.zero
+        fv.MaxForce = Vector3.new(100000, 100000, 100000)
+        fv.P = 10000
+        fv.Parent = root
+    end
+    local now = tick()
+    local dtx = now - (MoveSt.lastTick or now)
+    MoveSt.lastTick = now
+    dtx = math.min(math.max(dtx, 0), 0.1)
+    if dtx <= 0 then return end
+    local goalPos = MoveGoal.Position
+    local cur = root.Position
+    local d = (goalPos - cur).Magnitude
+    if d < 5 then
+        root.CFrame = MoveGoal
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+        cancelMove()
+        return
+    end
+    if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+        MoveSt.u, MoveSt.uGoal = cur, goalPos
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+        MoveSt.prevCur = nil
+    end
+    local spd = 350
+    if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+        MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+        MoveSt.u = cur
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif d < MoveSt.lastDist - 5 then
+        MoveSt.lastDist, MoveSt.lastImprove = d, now
+    elseif now - MoveSt.lastImprove > 2.5 then
+        cancelMove()
+        return
+    end
+    MoveSt.prevCur = cur
+    if now >= MoveSt.nextRaise then
+        MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+        MoveSt.nextRaise = now + 1.5
+    end
+    local step = math.min(spd, MoveSt.cap) * dtx
+    step = math.min(step, 18)
+    local j = goalPos - MoveSt.u
+    local jm = j.Magnitude
+    if jm <= 0.05 or step >= jm then
+        MoveSt.u = goalPos
+    else
+        MoveSt.u = MoveSt.u + j * (step / jm)
+    end
+    root.CFrame = CFrame.new(MoveSt.u)
+    root.AssemblyLinearVelocity = Vector3.zero
+    root.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- ===== ATTACK (register M1 - copy Auto Elite) =====
+local _atkOnly, _lastAtk = nil, 0
+
+local function equipWeapon()
+    local want = "Melee"
+    pcall(function()
+        local af = _G.AutoFarmNM
+        if af and af.Config then want = af.Config.Weapon or "Melee" end
+    end)
+    local tip = want == "Fruit" and "Blox Fruit" or want
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChildOfClass("Tool")
+    if tool and tool.ToolTip == tip then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    local hum = c:FindFirstChildOfClass("Humanoid")
+    if not hum then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == tip then
+            hum:EquipTool(t)
+            return
+        end
+    end
+end
+
+local function buildHitTable(targets)
+    local y = { [1] = nil, [2] = {}, [4] = "078da5141" }
+    for _, L in pairs(targets) do
+        pcall(function()
+            if not y[1] then y[1] = L.Head or L.HumanoidRootPart end
+            table.insert(y[2], { [1] = L, [2] = L.HumanoidRootPart })
+            table.insert(y[2], L)
+        end)
+    end
+    return y
+end
+
+local function attackStep()
+    if not RaceQuest.Enabled then return end
+    local now = tick()
+    if now - _lastAtk < 0.05 then return end
+    pcall(function()
+        equipWeapon()
+        local only = _atkOnly
+        if only and (not only.Parent or not only:FindFirstChild("Humanoid")
+            or only.Humanoid.Health <= 0) then
+            only, _atkOnly = nil, nil
+        end
+        if not only then return end
+        local d35 = dist(only.HumanoidRootPart.Position + Vector3.new(0, 35, 0))
+        if d35 >= 150 then return end
+        local y = buildHitTable({ only })
+        if not y[1] then return end
+        for _ = 1, 5 do
+            RegisterAttack:FireServer(0.1)
+            RegisterHit:FireServer(unpack(y))
+        end
+        _lastAtk = now
+    end)
+end
+
+-- ===== FIND MOB / FLOWER / SPAWN =====
+local function stripLv(n)
+    return string.match(n, "^(.-)%s*%[") or n
+end
+
+local function findAlive(want)
+    local root = getRoot()
+    if not root then return nil end
+    local best, bestD = nil, 9e9
+    local function consider(m)
+        if m:IsA("Model") and stripLv(m.Name) == want
+            and m:FindFirstChild("Humanoid") and m:FindFirstChild("HumanoidRootPart")
+            and m.Humanoid.Health > 0 then
+            local d = (m.HumanoidRootPart.Position - root.Position).Magnitude
+            if d < bestD then best, bestD = m, d end
+        end
+    end
+    local function scan(folder)
+        for _, m in ipairs(folder:GetChildren()) do
+            if m:IsA("Model") then
+                consider(m)
+            elseif m:IsA("Folder") then
+                scan(m)
+            end
+        end
+    end
+    pcall(function() scan(workspace.Enemies) end)
+    return best
+end
+
+local function findFlower(k)
+    local wf = nil
+    pcall(function()
+        wf = workspace:FindFirstChild("Flower" .. k) or workspace:FindFirstChild("Flower " .. k)
+    end)
+    if not wf then return nil end
+    local cf = nil
+    pcall(function()
+        if wf:IsA("BasePart") then
+            if wf.Transparency >= 1 then return end -- flower da lay/se bi an
+            cf = wf.CFrame
+        else
+            cf = wf:GetPivot()
+        end
+    end)
+    return cf
+end
+
+local function spawnPos(name)
+    local pos = nil
+    pcall(function()
+        for _, v in ipairs(workspace._WorldOrigin.EnemySpawns:GetChildren()) do
+            if v:IsA("BasePart") and string.find(v.Name, name, 1, true) then
+                pos = v.Position
+                break
+            end
+        end
+    end)
+    return pos
+end
+
+local function engage(m)
+    _atkOnly = m
+    local goal = m.HumanoidRootPart.Position + ((_G.AutoFarmNM and _G.AutoFarmNM.Config.Weapon == "Fruit") and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 5))
+    if dist(goal) < 8 then
+        cancelMove()
+    else
+        setMoveGoal(goal)
+    end
+end
+
+-- ===== NPC / WAYPOINT =====
+local ALCH_NPC = CFrame.new(-2777.6001, 72.9661407, -3571.42285) -- Alchemist (3nn:13783)
+local ZOMBIE_SPOT = CFrame.new(-5685.9233, 48.4801, -853.2372)   -- Zombie Island (message:2631)
+local HUMAN_SPOTS = {                                             -- spawn Jeremy/Diamond/Orbitus (message:2666-2680)
+    CFrame.new(2333.2092, 449.2427, 699.5129),
+    CFrame.new(-1713.5590, 198.9955, -104.3158),
+    CFrame.new(-2148.7568, 73.2783, -4304.4131),
+}
+local FLOWER_MOBS = { "Zombie", "Swan Pirate" } -- message:2603 Zombie / kaitun:1879 + 3nn:13732 Swan Pirate
+
+local st = { humanIdx = 1, humanWait = 0, minkN = 0, travelAt = 0 }
+
+-- ===== V2 FLOW =====
+local function doV2(a)
+    if beli() < 500000 then
+        say(string.format("Race V2: can 500,000 Beli (hien %d)", beli()))
+        cancelMove()
+        return
+    end
+    if a == 0 then
+        local d = dist(ALCH_NPC.Position)
+        if d > 12 then
+            say("Race V2: toi Alchemist nhan quest...")
+            setMoveGoal(ALCH_NPC)
+        else
+            cancelMove()
+            local r = inv("Alchemist", "2")
+            dbg("accept -> " .. tostring(r), true)
+            say("Race V2: nhan quest Alchemist")
+        end
+        return
+    end
+    if a == 1 then
+        for k = 1, 3 do
+            if not hasItem("Flower " .. k) then
+                local cf = findFlower(k)
+                if cf then
+                    say("Race V2: lay Flower " .. k)
+                    setMoveGoal(cf)
+                    return
+                end
+            end
+        end
+        local mob = nil
+        for _, n in ipairs(FLOWER_MOBS) do
+            mob = findAlive(n)
+            if mob then break end
+        end
+        if mob then
+            say("Race V2: giet " .. mob.Name .. " cho Flower 3")
+            engage(mob)
+            return
+        end
+        local pos = nil
+        for _, n in ipairs(FLOWER_MOBS) do
+            pos = spawnPos(n)
+            if pos then break end
+        end
+        say("Race V2: cho Flower 3 spawn...")
+        setMoveGoal(pos and CFrame.new(pos) or ZOMBIE_SPOT)
+        return
+    end
+    if a == 2 then
+        cancelMove()
+        local r = inv("Alchemist", "3")
+        say("Race V2: turn in -> " .. tostring(r))
+        return
+    end
+    say("Race V2: Alchemist status " .. tostring(a) .. " - cho...")
+end
+
+-- ===== V3 FLOW =====
+local function doV3(w)
+    if w == -1 or beli() < 2000000 then
+        say(string.format("Race V3: can 2,000,000 Beli (hien %d)", beli()))
+        cancelMove()
+        return
+    end
+    if w == 0 then
+        local r = inv("Wenlocktoad", "2")
+        dbg("V3 accept -> " .. tostring(r), true)
+        say("Race V3: nhan quest Wenlocktoad")
+        return
+    end
+    if w == 2 then
+        cancelMove()
+        local r = inv("Wenlocktoad", "3")
+        say("Race V3: hoan thanh -> " .. tostring(r))
+        return
+    end
+    if w ~= 1 then
+        say("Race V3: status " .. tostring(w) .. " - cho...")
+        return
+    end
+    local race = ""
+    pcall(function() race = tostring(plr.Data.Race.Value) end)
+    if race == "Human" then
+        local m = findAlive("Jeremy") or findAlive("Diamond") or findAlive("Orbitus")
+        if m then
+            say("Race V3: giet " .. m.Name)
+            engage(m)
+            return
+        end
+        if tick() - st.humanWait > 25 then
+            st.humanWait = tick()
+            st.humanIdx = st.humanIdx % #HUMAN_SPOTS + 1
+        end
+        say("Race V3: cho boss Human spawn...")
+        setMoveGoal(HUMAN_SPOTS[st.humanIdx])
+        return
+    elseif race == "Rabbit" or race == "Mink" then
+        local chest = nil
+        local nCh = 0
+        pcall(function()
+            local cm = workspace:FindFirstChild("ChestModels")
+            if cm then
+                local ch = cm:GetChildren()
+                nCh = #ch
+                if nCh > 0 then chest = ch[(st.minkN % nCh) + 1] end
+            end
+        end)
+        if chest and nCh > 0 then
+            local pp = nil
+            pcall(function() pp = chest.WorldPivot.Position end)
+            if pp and dist(pp) > 12 then
+                say(string.format("Race V3: mo ruong %d/30", st.minkN))
+                setMoveGoal(pp)
+            elseif pp then
+                st.minkN = st.minkN + 1
+                if st.minkN == 30 or (st.minkN > 30 and st.minkN % 10 == 0) then
+                    local r = inv("Wenlocktoad", "3")
+                    dbg("30 chests -> " .. tostring(r), true)
+                end
+            else
+                say("Race V3: khong doc duoc WorldPivot ruong")
+            end
+            return
+        end
+        say("Race V3: khong tim thay ChestModels - cho...")
+        return
+    elseif race == "Shark" or race == "Fishman" then
+        say("Race V3 Shark/Fishman: giet 1 Sea Beast (tu thuyen ra bien - chua tu dong)")
+        cancelMove()
+        return
+    else
+        say("Race V3 " .. race .. ": objective khong ho tro tu dong - xem huong dan")
+        cancelMove()
+        return
+    end
+end
+
+-- ===== QUEST STEP =====
+local function questStep()
+    if seaIndex() ~= 2 then
+        if tick() - st.travelAt > 25 then
+            st.travelAt = tick()
+            say("Race V2/V3 can Sea 2 -> TravelDressrosa (script tai lai sau teleport)")
+            pcall(function() CommF:InvokeServer("TravelDressrosa") end)
+        end
+        return
+    end
+    local w = inv("Wenlocktoad", "1")
+    local a = inv("Alchemist", "1")
+    local char = plr.Character
+    if char and char:FindFirstChild("RaceTransformed") then
+        say("Race: da V4 (trial) - module nay chi ho tro V2/V3")
+        cancelMove()
+        return
+    end
+    if w == -2 then
+        say("Race: da len V3 xong - tat Auto Neu Muon")
+        cancelMove()
+        return
+    end
+    if a == -2 then
+        doV3(w)
+        return
+    end
+    doV2(a)
+end
+
+-- ===== API =====
+local connAtk, connMove, thrLoop, thrBypass, stepThread
+
+function RaceQuest.Start()
+    if RaceQuest.Enabled then
+        dbg("already running", true)
+        return
+    end
+    RaceQuest.Enabled = true
+    RaceQuest.Status = "running"
+    lastSay = ""
+    dbg(string.format("START | Sea%d", seaIndex()), true)
+
+    thrBypass = task.spawn(function()
+        while RaceQuest.Enabled and task.wait(0.1) do
+            pcall(function()
+                if getRoot() then sethiddenproperty(plr, "SimulationRadius", math.huge) end
+            end)
+        end
+    end)
+
+    connMove = RunService.Heartbeat:Connect(function()
+        if not RaceQuest.Enabled then return end
+        pcall(stepMove)
+    end)
+    connAtk = RunService.Heartbeat:Connect(attackStep)
+
+    thrLoop = task.spawn(function()
+        local stuckN = 0
+        while RaceQuest.Enabled and task.wait(1.5) do
+            if stepThread and coroutine.status(stepThread) ~= "dead" then
+                stuckN = stuckN + 1
+                if stuckN >= 4 then
+                    dbg("questStep stuck remote -> cancel", true)
+                    pcall(task.cancel, stepThread)
+                    stepThread, stuckN = nil, 0
+                end
+            else
+                stuckN = 0
+                stepThread = task.spawn(function() pcall(questStep) end)
+            end
+        end
+        if stepThread then pcall(task.cancel, stepThread) stepThread = nil end
+    end)
+end
+
+function RaceQuest.Stop()
+    if not RaceQuest.Enabled then
+        dbg("not running", true)
+        return
+    end
+    RaceQuest.Enabled = false
+    RaceQuest.Status = "idle"
+    cancelMove()
+    _atkOnly = nil
+    if connAtk then connAtk:Disconnect() connAtk = nil end
+    if connMove then connMove:Disconnect() connMove = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    if thrBypass then task.cancel(thrBypass) thrBypass = nil end
+    if stepThread then pcall(task.cancel, stepThread) stepThread = nil end
+    dbg("STOP", true)
+end
+end)
+if not okM then warn("[HUB] module RaceQuest load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.RaceQuest.Config.Debug = false end)
+pcall(function() _G.FarmObservation.Config.Hop = false end)
+
+-- ============================================================
+-- MODULE shared helpers cho AutoYama + AutoTushita (GI_ prefix)
+-- Nguon: 3nn_main.lua.txt:16219 GetYama / 16327 GetTushita
+--        vxeze2.lua:28363 / 28511, BananaHub Auto_Tushita
+-- Movement/attack cop tu AutoElite (move kit state rieng tung module)
+-- ============================================================
+local function GI_hasTool(name)
+    local c = plr.Character
+    if c and c:FindFirstChild(name) then return true end
+    local bp = plr:FindFirstChild("Backpack")
+    return bp and bp:FindFirstChild(name) or false
+end
+
+local function GI_equipToolName(name)
+    local c = plr.Character
+    if not c then return end
+    if c:FindFirstChild(name) then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    local t = bp:FindFirstChild(name)
+    if t and t:IsA("Tool") then
+        local hum = c:FindFirstChildOfClass("Humanoid")
+        if hum then hum:EquipTool(t) end
+    end
+end
+
+local function GI_equipWeapon()
+    -- theo Settings > Select Weapon (meo: FarmNM Config.Weapon)
+    local want = "Melee"
+    pcall(function()
+        local af = _G.AutoFarmNM
+        if af and af.Config and af.Config.Weapon then want = af.Config.Weapon end
+    end)
+    local tip = want == "Fruit" and "Blox Fruit" or want
+    local c = plr.Character
+    if not c then return end
+    local tool = c:FindFirstChildOfClass("Tool")
+    if tool and tool.ToolTip == tip then return end
+    local bp = plr:FindFirstChild("Backpack")
+    if not bp then return end
+    local hum = c:FindFirstChildOfClass("Humanoid")
+    if not hum then return end
+    for _, t in ipairs(bp:GetChildren()) do
+        if t:IsA("Tool") and t.ToolTip == tip then
+            hum:EquipTool(t)
+            return
+        end
+    end
+end
+
+local function GI_buildHitTable(targets)
+    local y = { [1] = nil, [2] = {}, [4] = "078da5141" }
+    for _, L in pairs(targets) do
+        pcall(function()
+            if not y[1] then y[1] = L.Head or L.HumanoidRootPart end
+            table.insert(y[2], { [1] = L, [2] = L.HumanoidRootPart })
+            table.insert(y[2], L)
+        end)
+    end
+    return y
+end
+
+local function GI_makeMoveKit(mod)
+    local kit = {}
+    local MoveGoal = nil
+    local MoveSt = { lastDist = math.huge, lastImprove = 0, cap = 1000, nextRaise = 0, lastTick = nil }
+
+    function kit.getRoot()
+        local c = plr.Character
+        return c and c:FindFirstChild("HumanoidRootPart")
+    end
+
+    function kit.dist(a, b)
+        b = b or (kit.getRoot() and kit.getRoot().Position)
+        if not a or not b then return 9e9 end
+        if typeof(a) == "CFrame" then a = a.Position end
+        if typeof(b) == "CFrame" then b = b.Position end
+        return (a - b).Magnitude
+    end
+
+    function kit.ensureFloat()
+        local char = plr.Character
+        if not char then return end
+        for _, v in ipairs(char:GetDescendants()) do
+            if v:IsA("BasePart") then v.CanCollide = false end
+        end
+        local head = char:FindFirstChild("Head")
+        if head and not head:FindFirstChild("eltrul") then
+            local bv = Instance.new("BodyVelocity")
+            bv.Name = "eltrul"
+            bv.MaxForce = Vector3.new(0, math.huge, 0)
+            bv.Velocity = Vector3.zero
+            bv.Parent = head
+        end
+    end
+
+    function kit.cancelMove()
+        MoveGoal = nil
+        MoveSt.u, MoveSt.uGoal, MoveSt.prevCur = nil, nil, nil
+        pcall(function()
+            local c = plr.Character
+            if not c then return end
+            local h = c:FindFirstChildOfClass("Humanoid")
+            if h and h.PlatformStand then h.PlatformStand = false end
+            local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+            local f = r and r:FindFirstChild("FloatForce")
+            if f then f:Destroy() end
+        end)
+    end
+
+    function kit.setMoveGoal(target)
+        if not target then kit.cancelMove() return end
+        local root = kit.getRoot()
+        if not root then return end
+        local cf = typeof(target) == "CFrame" and target or CFrame.new(target)
+        cf = CFrame.new(cf.Position)
+        local W = (cf.Position - root.Position).Magnitude
+        kit.ensureFloat()
+        if W < 150 then
+            kit.cancelMove()
+            root.CFrame = cf
+            root.AssemblyLinearVelocity = Vector3.zero
+            root.AssemblyAngularVelocity = Vector3.zero
+            return
+        end
+        if not MoveGoal or (MoveGoal.Position - cf.Position).Magnitude > 5 then
+            MoveGoal = cf
+            MoveSt.lastDist, MoveSt.lastImprove = W, tick()
+        end
+    end
+
+    function kit.stepMove()
+        if _G.HubAFKPause then return end
+        if not MoveGoal then return end
+        local root = kit.getRoot()
+        if not root then kit.cancelMove() return end
+        local hum = root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+        if not hum or hum.Health <= 0 then kit.cancelMove() return end
+        if hum.Sit then hum.Sit = false end
+        kit.ensureFloat()
+        pcall(sethiddenproperty, plr, "SimulationRadius", math.huge)
+        if not hum.PlatformStand then hum.PlatformStand = true end
+        if not root:FindFirstChild("FloatForce") then
+            local fv = Instance.new("BodyVelocity")
+            fv.Name = "FloatForce"
+            fv.Velocity = Vector3.zero
+            fv.MaxForce = Vector3.new(100000, 100000, 100000)
+            fv.P = 10000
+            fv.Parent = root
+        end
+        local now = tick()
+        local dtx = now - (MoveSt.lastTick or now)
+        MoveSt.lastTick = now
+        dtx = math.min(math.max(dtx, 0), 0.1)
+        if dtx <= 0 then return end
+        local goalPos = MoveGoal.Position
+        local cur = root.Position
+        local d = (goalPos - cur).Magnitude
+        if d < 5 then
+            root.CFrame = MoveGoal
+            root.AssemblyLinearVelocity = Vector3.zero
+            root.AssemblyAngularVelocity = Vector3.zero
+            kit.cancelMove()
+            return
+        end
+        if not MoveSt.u or not MoveSt.uGoal or (MoveSt.uGoal - goalPos).Magnitude > 5 then
+            MoveSt.u, MoveSt.uGoal = cur, goalPos
+            MoveSt.lastDist, MoveSt.lastImprove = d, now
+            MoveSt.prevCur = nil
+        end
+        local spd = (mod.Config and mod.Config.Speed) or 350
+        if d > MoveSt.lastDist + 40 or (MoveSt.prevCur and (cur - MoveSt.prevCur).Magnitude > 40) then
+            MoveSt.cap = math.max(math.min(MoveSt.cap, spd) * 0.7, 120)
+            MoveSt.u = cur
+            MoveSt.lastDist, MoveSt.lastImprove = d, now
+        elseif d < MoveSt.lastDist - 5 then
+            MoveSt.lastDist, MoveSt.lastImprove = d, now
+        elseif now - MoveSt.lastImprove > 2.5 then
+            kit.cancelMove()
+            return
+        end
+        MoveSt.prevCur = cur
+        if now >= MoveSt.nextRaise then
+            MoveSt.cap = math.min(MoveSt.cap * 1.08, spd)
+            MoveSt.nextRaise = now + 1.5
+        end
+        local step = math.min(spd, MoveSt.cap) * dtx
+        step = math.min(step, 18)
+        local j = goalPos - MoveSt.u
+        local jm = j.Magnitude
+        if jm <= 0.05 or step >= jm then
+            MoveSt.u = goalPos
+        else
+            MoveSt.u = MoveSt.u + j * (step / jm)
+        end
+        root.CFrame = CFrame.new(MoveSt.u)
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.AssemblyAngularVelocity = Vector3.zero
+    end
+
+    return kit
+end
+
+local function GI_makeAttack(mod, kit)
+    local lastAtk = 0
+    return function()
+        if not mod.Enabled or not mod.Config.Attack then return end
+        local now = tick()
+        if now - lastAtk < 0.05 then return end
+        pcall(function()
+            GI_equipWeapon()
+            local only = mod._atkOnly
+            if only and (not only.Parent or not only:FindFirstChild("Humanoid")
+                or only.Humanoid.Health <= 0) then
+                only, mod._atkOnly = nil, nil
+            end
+            if not only then return end
+            local d35 = kit.dist(only.HumanoidRootPart.Position + Vector3.new(0, 35, 0))
+            if d35 >= 150 then return end
+            local y = GI_buildHitTable({ only })
+            if not y[1] then return end
+            for _ = 1, 5 do
+                RegisterAttack:FireServer(0.1)
+                RegisterHit:FireServer(unpack(y))
+            end
+            lastAtk = now
+        end)
+    end
+end
+
+-- ============================================================
+-- MODULE AutoYama - SealedKatana waterfall Hydra Island
+-- Flow: progress < 30 -> farm elite inline (nhan quest + kill)
+--       progress >= 30 -> bay waterfall -> kill Ghost -> click katana
+-- API: _G.AutoYama { Enabled, Status, Config, Start, Stop }
+-- ============================================================
+do local okM, errM = pcall(function()
+
+local AutoYama = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        FarmElite = true,   -- progress < 30: tu nhan quest + kill elite (khong hop)
+        Attack = true,
+        Speed = 350,
+        Debug = true,
+    },
+    _atkOnly = nil,
+}
+_G.AutoYama = AutoYama
+
+local ELITES = { "Tyrant of the Skies", "Diablo", "Urban", "Deandre" }
+
+local lastDbg = 0
+local function dbg(msg, force)
+    if not AutoYama.Config.Debug then return end
+    local now = tick()
+    if not force and now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[AutoYama] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function seaIndex()
+    local id = game.PlaceId
+    if id == 2753915549 or id == 85211729168715 then return 1 end
+    if id == 4442272183 or id == 79091703265657 then return 2 end
+    return 3
+end
+local Sea = seaIndex()
+
+local lastStatus = ""
+local function setStatus(txt)
+    if txt == lastStatus then return end
+    lastStatus = txt
+    if _G.StatusLabel then _G.StatusLabel.Text = txt end
+end
+
+local kitA = GI_makeMoveKit(AutoYama)
+local attackFn = GI_makeAttack(AutoYama, kitA)
+
+local function getProgress()
+    local ok, p = pcall(function() return CommF:InvokeServer("EliteHunter", "Progress") end)
+    if ok and type(p) == "number" then return p end
+    return 0
+end
+
+-- quest event (copy AutoElite: nhan trang thai quest tu server, khong phu thuoc GUI)
+local curQuestMob = ""
+pcall(function()
+    Remotes.QuestUpdate.OnClientEvent:Connect(function(data)
+        if type(data) == "table" and data.Progress then
+            local k = next(data.Progress)
+            curQuestMob = k and tostring(k) or ""
+        else
+            curQuestMob = ""
+        end
+    end)
+end)
+
+local function questInfo()
+    if curQuestMob ~= "" then return true, curQuestMob end
+    local vis = false
+    pcall(function()
+        local main = plr:FindFirstChild("PlayerGui") and plr.PlayerGui:FindFirstChild("Main")
+        local q = main and main:FindFirstChild("Quest")
+        vis = (q and q.Visible) == true
+    end)
+    if not vis then return false, "" end
+    local title = ""
+    pcall(function()
+        local q = plr.PlayerGui.Main.Quest
+        title = tostring(q.Container.QuestTitle.Title.Text or "")
+    end)
+    return true, title
+end
+
+local function titleElite(title)
+    if title == "" then return nil end
+    for _, n in ipairs(ELITES) do
+        if string.find(title, n, 1, true) then return n end
+    end
+    return nil
+end
+
+local function stripLv(n)
+    return string.match(n, "^(.-)%s*%[") or n
+end
+local function matchElite(n)
+    return table.find(ELITES, stripLv(n)) ~= nil
+end
+
+local rsPos, rsName = nil, nil
+local function findElite(want)
+    local root = kitA.getRoot()
+    if not root then return nil end
+    local best, bestD = nil, 9e9
+    local function consider(m)
+        if m:FindFirstChild("Humanoid") and m:FindFirstChild("HumanoidRootPart")
+            and m.Humanoid.Health > 0 then
+            local d = (m.HumanoidRootPart.Position - root.Position).Magnitude
+            if (not want or stripLv(m.Name) == want) and d < bestD then
+                best, bestD = m, d
+            end
+        end
+    end
+    local function scan(container)
+        for _, m in ipairs(container:GetChildren()) do
+            if m:IsA("Model") and matchElite(m.Name) then
+                consider(m)
+            end
+        end
+    end
+    scan(workspace.Enemies)
+    for _, f in ipairs(workspace.Enemies:GetChildren()) do
+        if f:IsA("Folder") then scan(f) end
+    end
+    rsPos, rsName = nil, nil
+    pcall(function()
+        for _, m in ipairs(RS:GetChildren()) do
+            if m:IsA("Model") and matchElite(m.Name)
+                and m:FindFirstChild("Humanoid") and m.Humanoid.Health > 0
+                and m:FindFirstChild("HumanoidRootPart") then
+                local p = m.HumanoidRootPart.Position
+                if p.Magnitude > 10 and p.Magnitude < 100000 then
+                    rsPos, rsName = p, stripLv(m.Name)
+                end
+            end
+        end
+    end)
+    return best, bestD
+end
+
+local function getEliteSpawnPos(name)
+    if not name then return nil end
+    local pos = nil
+    pcall(function()
+        for _, v in ipairs(workspace._WorldOrigin.EnemySpawns:GetChildren()) do
+            if v:IsA("BasePart") and string.find(v.Name, name, 1, true) then
+                pos = v.Position
+                break
+            end
+        end
+    end)
+    return pos
+end
+
+local lastStream = 0
+local function streamAround(pos)
+    if not pos then return end
+    if tick() - lastStream < 4 then return end
+    lastStream = tick()
+    task.spawn(function()
+        pcall(function()
+            plr:RequestStreamAroundAsync(pos, 8)
+        end)
+    end)
+end
+
+-- elite farm inline (rut gon AutoElite step - khong hop, khong co toggle)
+local lastTurn, lastReroll = 0, 0
+local function eliteFarmStep()
+    local prog = getProgress()
+    if prog >= 30 then return end
+    local vis, title = questInfo()
+    if not vis then
+        AutoYama._atkOnly = nil
+        kitA.cancelMove()
+        if tick() - lastTurn >= 2 then
+            lastTurn = tick()
+            local resp
+            pcall(function() resp = CommF:InvokeServer("EliteHunter") end)
+            if type(resp) == "string" and string.find(resp, "I don't have anything", 1, true) then
+                dbg("EliteHunter tra 'I don't have anything' -> doi respawn quest")
+            else
+                dbg("nhan quest elite resp=" .. tostring(resp))
+            end
+        end
+        setStatus(string.format("Yama: elite %d/30 - nhan quest", prog))
+        return
+    end
+    local want = titleElite(title)
+    if want == nil and title ~= "" then
+        -- quest khac (mob thuong) -> huy + nhan lai cho co quest elite
+        AutoYama._atkOnly = nil
+        kitA.cancelMove()
+        if tick() - lastReroll >= 3 then
+            lastReroll = tick()
+            pcall(function() CommF:InvokeServer("AbandonQuest") end)
+            pcall(function() CommF:InvokeServer("EliteHunter") end)
+            dbg("quest \"" .. title .. "\" khong phai elite -> nhan lai")
+        end
+        setStatus("Yama: re-roll quest")
+        return
+    end
+    local elite, d = findElite(want)
+    if not elite then
+        AutoYama._atkOnly = nil
+        setStatus(string.format("Yama: elite %d/30 - cho spawn %s", prog, want or "~"))
+        local sp = nil
+        if rsPos and rsName == want then
+            sp = rsPos
+        else
+            sp = getEliteSpawnPos(want)
+        end
+        streamAround(sp)
+        if sp then
+            if kitA.dist(sp) > 15 then
+                kitA.setMoveGoal(sp + Vector3.new(0, 20, 5))
+            else
+                kitA.cancelMove()
+            end
+        else
+            kitA.cancelMove()
+        end
+        return
+    end
+    AutoYama._atkOnly = elite
+    setStatus(string.format("Yama: elite %d/30 - %s", prog, elite.Name))
+    local goal = elite.HumanoidRootPart.Position + ((_G.AutoFarmNM and _G.AutoFarmNM.Config.Weapon == "Fruit") and Vector3.new(0, 5, 5) or Vector3.new(0, 20, 5))
+    if kitA.dist(goal) < 8 then
+        kitA.cancelMove()
+        dbg(string.format("danh %s (%.0f studs)", elite.Name, d))
+    else
+        kitA.setMoveGoal(goal)
+    end
+end
+
+-- ===== YAMA OBJECTS =====
+local function findSealedKatana()
+    local map = workspace:FindFirstChild("Map")
+    local wf = map and map:FindFirstChild("Waterfall")
+    return wf and wf:FindFirstChild("SealedKatana")
+end
+
+local function findGhost()
+    local en = workspace:FindFirstChild("Enemies")
+    if not en then return nil end
+    for _, m in ipairs(en:GetChildren()) do
+        if m:IsA("Model") and string.find(m.Name, "Ghost", 1, true)
+            and m:FindFirstChild("Humanoid") and m.Humanoid.Health > 0
+            and m:FindFirstChild("HumanoidRootPart") then
+            return m
+        end
+    end
+    return nil
+end
+
+local function clickKatana(katana)
+    local hb = katana:FindFirstChild("Hitbox")
+    if hb then
+        local cd = hb:FindFirstChild("ClickDetector")
+        if cd then pcall(fireclickdetector, cd) return true end
+    end
+    local hd = katana:FindFirstChild("Handle")
+    if hd then
+        local cd2 = hd:FindFirstChild("ClickDetector")
+        if cd2 then pcall(fireclickdetector, cd2) return true end
+    end
+    local cd3 = katana:FindFirstChildWhichIsA("ClickDetector", true)
+    if cd3 then pcall(fireclickdetector, cd3) return true end
+    return false
+end
+
+-- ===== YAMA STEP =====
+local lastClick = 0
+local function yamaStep()
+    if Sea ~= 3 then
+        setStatus("Yama: can Sea 3")
+        return
+    end
+    if GI_hasTool("Yama") then
+        setStatus("Yama: co Yama - done")
+        dbg("has Yama -> done", true)
+        AutoYama.Stop()
+        return
+    end
+    local prog = getProgress()
+    if prog < 30 then
+        if AutoYama.Config.FarmElite then
+            eliteFarmStep()
+        else
+            AutoYama._atkOnly = nil
+            kitA.cancelMove()
+            setStatus(string.format("Yama: elite %d/30 - bat Auto Elite Hunter hoac bat tay farm", prog))
+        end
+        return
+    end
+    -- progress >= 30 -> waterfall
+    AutoYama._atkOnly = nil
+    local katana = findSealedKatana()
+    if not katana then
+        setStatus("Yama: bay waterfall")
+        kitA.setMoveGoal(CFrame.new(5251.9, 17.18, 453.6))
+        return
+    end
+    local pivot = nil
+    pcall(function() pivot = katana.WorldPivot end)
+    if not pivot then
+        pcall(function() pivot = katana:GetModelCFrame().Position end)
+    end
+    if pivot and kitA.dist(pivot) > 50 then
+        setStatus("Yama: toi katana")
+        kitA.setMoveGoal(CFrame.new(pivot))
+        return
+    end
+    local ghost = findGhost()
+    if ghost then
+        AutoYama._atkOnly = ghost
+        setStatus("Yama: kill Ghost")
+        local goal = ghost.HumanoidRootPart.Position + Vector3.new(0, 20, 5)
+        if kitA.dist(goal) < 8 then
+            kitA.cancelMove()
+        else
+            kitA.setMoveGoal(goal)
+        end
+        return
+    end
+    AutoYama._atkOnly = nil
+    setStatus("Yama: click katana")
+    if tick() - lastClick >= 1 then
+        lastClick = tick()
+        local okc = clickKatana(katana)
+        if not okc then dbg("khong tim thay ClickDetector tren SealedKatana", true) end
+    end
+end
+
+-- ===== YAMA API =====
+local connAtk, connMove, thrLoop, thrBypass, yamaThread
+
+function AutoYama.Start()
+    if AutoYama.Enabled then
+        dbg("already running", true)
+        return
+    end
+    AutoYama.Enabled = true
+    AutoYama.Status = "running"
+    dbg(string.format("START | Sea%d", Sea), true)
+
+    thrBypass = task.spawn(function()
+        while AutoYama.Enabled and task.wait(0.1) do
+            pcall(function()
+                if kitA.getRoot() then sethiddenproperty(plr, "SimulationRadius", math.huge) end
+            end)
+        end
+    end)
+
+    connMove = RunService.Heartbeat:Connect(function()
+        if not AutoYama.Enabled then return end
+        pcall(kitA.stepMove)
+    end)
+    connAtk = RunService.Heartbeat:Connect(attackFn)
+
+    thrLoop = task.spawn(function()
+        local stuckN = 0
+        while AutoYama.Enabled and task.wait(1) do
+            if yamaThread and coroutine.status(yamaThread) ~= "dead" then
+                stuckN = stuckN + 1
+                if stuckN >= 5 then
+                    dbg("yamaStep stuck remote -> cancel", true)
+                    pcall(task.cancel, yamaThread)
+                    yamaThread, stuckN = nil, 0
+                end
+            else
+                stuckN = 0
+                yamaThread = task.spawn(function() pcall(yamaStep) end)
+            end
+        end
+        if yamaThread then pcall(task.cancel, yamaThread) yamaThread = nil end
+    end)
+end
+
+function AutoYama.Stop()
+    pcall(function()
+        local c = plr.Character
+        if c then
+            local head = c:FindFirstChild("Head")
+            local e = head and head:FindFirstChild("eltrul")
+            if e then e:Destroy() end
+            local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+            local f = r and r:FindFirstChild("FloatForce")
+            if f then f:Destroy() end
+            local h = c:FindFirstChildOfClass("Humanoid")
+            if h and h.PlatformStand then h.PlatformStand = false end
+            for _, v in ipairs(c:GetDescendants()) do
+                if v:IsA("BasePart") then v.CanCollide = true end
+            end
+        end
+    end)
+    if not AutoYama.Enabled then
+        dbg("not running", true)
+        return
+    end
+    AutoYama.Enabled = false
+    AutoYama.Status = "idle"
+    kitA.cancelMove()
+    AutoYama._atkOnly = nil
+    if connAtk then connAtk:Disconnect() connAtk = nil end
+    if connMove then connMove:Disconnect() connMove = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    if thrBypass then task.cancel(thrBypass) thrBypass = nil end
+    if yamaThread then pcall(task.cancel, yamaThread) yamaThread = nil end
+    dbg("STOP", true)
+end
+
+end)
+if not okM then warn("[HUB] module AutoYama load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.AutoYama.Config.Debug = true end)
+
+-- ============================================================
+-- MODULE AutoTushita - waterfall gate (rip_indra) + 5 torch + Longma
+-- Flow: TushitaProgress.OpenedDoor -> kill Longma
+--       chua mo -> hitbox TouchInterest? -> Holy Torch -> light 5 torch
+--       hitbox khong touch -> rip_indra chua spawn (hint)
+-- API: _G.AutoTushita { Enabled, Status, Config, Start, Stop }
+-- ============================================================
+do local okM, errM = pcall(function()
+
+local AutoTushita = {
+    Enabled = false,
+    Status = "idle",
+    Config = {
+        UseRemoteTorch = true,    -- invoke TushitaProgress "Torch" 1..5 (3nn method)
+        UsePhysicalTorch = false, -- bay lan luot Holy Torch path (BananaHub) roi invoke
+        HintRipIndra = true,
+        Attack = true,
+        Speed = 350,
+        Debug = true,
+    },
+    _atkOnly = nil,
+}
+_G.AutoTushita = AutoTushita
+
+-- BananaHub Holy Torch path (chua verify in-game - chi dung khi UsePhysicalTorch)
+local TORCH_PATH = {
+    Vector3.new(5148.036, 162.352, 910.548),
+    Vector3.new(-10752, 417, -9366),
+    Vector3.new(-11672, 334, -9474),
+    Vector3.new(-12132, 521, -10655),
+    Vector3.new(-13336, 486, -6985),
+    Vector3.new(-13489, 332, -7925),
+}
+
+local lastDbg = 0
+local function dbg(msg, force)
+    if not AutoTushita.Config.Debug then return end
+    local now = tick()
+    if not force and now - lastDbg < 2 then return end
+    lastDbg = now
+    print(string.format("[AutoTushita] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function seaIndex()
+    local id = game.PlaceId
+    if id == 2753915549 or id == 85211729168715 then return 1 end
+    if id == 4442272183 or id == 79091703265657 then return 2 end
+    return 3
+end
+local Sea = seaIndex()
+
+local lastStatus = ""
+local function setStatus(txt)
+    if txt == lastStatus then return end
+    lastStatus = txt
+    if _G.StatusLabel then _G.StatusLabel.Text = txt end
+end
+
+local kitT = GI_makeMoveKit(AutoTushita)
+local attackFn = GI_makeAttack(AutoTushita, kitT)
+
+local function getProgress()
+    local ok, r = pcall(function() return CommF:InvokeServer("TushitaProgress") end)
+    if ok then return r end
+    return nil
+end
+
+local function findHitbox()
+    local hb = nil
+    local map = workspace:FindFirstChild("Map")
+    local wf = map and map:FindFirstChild("Waterfall")
+    if wf then
+        local im = wf:FindFirstChild("IslandModel")
+        if im then hb = im:FindFirstChild("Hitbox", true) end
+    end
+    if hb then return hb end
+    -- fallback getnilinstances (model xa chua replicate -> nam o nil)
+    pcall(function()
+        local pos = Vector3.new(5713.537, 38.383, 255.202)
+        for _, v in ipairs(getnilinstances()) do
+            if v.Name == "Hitbox" and v:IsA("BasePart") and (v.Position - pos).Magnitude < 5 then
+                hb = v
+                break
+            end
+        end
+    end)
+    return hb
+end
+
+local function findUnlitTorch()
+    local map = workspace:FindFirstChild("Map")
+    local turtle = map and map:FindFirstChild("Turtle")
+    local qt = turtle and turtle:FindFirstChild("QuestTorches")
+    if not qt then return nil, nil end
+    for i = 1, 5 do
+        local t = qt:FindFirstChild("Torch" .. i)
+        local particles = t and t:FindFirstChild("Particles")
+        local main = particles and particles:FindFirstChild("Main")
+        if main and not main.Enabled then return t, i end
+    end
+    return nil, nil
+end
+
+local function findLongma()
+    local en = workspace:FindFirstChild("Enemies")
+    if not en then return nil end
+    for _, m in ipairs(en:GetChildren()) do
+        if m:IsA("Model") and string.find(m.Name, "Longma", 1, true)
+            and m:FindFirstChild("Humanoid") and m.Humanoid.Health > 0
+            and m:FindFirstChild("HumanoidRootPart") then
+            return m
+        end
+    end
+    return nil
+end
+
+local lastStream = 0
+local function streamAround(pos)
+    if not pos then return end
+    if tick() - lastStream < 4 then return end
+    lastStream = tick()
+    task.spawn(function()
+        pcall(function()
+            plr:RequestStreamAroundAsync(pos, 8)
+        end)
+    end)
+end
+
+local lightBusy = false
+local function startLightSession()
+    -- chay rieng khoi tushThread: watchdog 5s chi huy step block, session torch can chay dai
+    if lightBusy then return end
+    lightBusy = true
+    task.spawn(function()
+        pcall(function()
+            if AutoTushita.Config.UseRemoteTorch then
+                for i = 1, 5 do
+                    if not AutoTushita.Enabled then break end
+                    pcall(function() CommF:InvokeServer("TushitaProgress", "Torch", i) end)
+                    task.wait(0.3)
+                end
+                task.wait(1)
+                dbg("light torch remote x5 xong - recheck OpenedDoor")
+            elseif AutoTushita.Config.UsePhysicalTorch then
+                for _, c in ipairs(TORCH_PATH) do
+                    if not AutoTushita.Enabled then break end
+                    local tries = 0
+                    while kitT.dist(c) > 10 and AutoTushita.Enabled and tries < 150 do
+                        tries = tries + 1
+                        kitT.setMoveGoal(c)
+                        task.wait(0.1)
+                    end
+                    if not AutoTushita.Enabled then break end
+                    kitT.cancelMove()
+                    task.wait(0.7)
+                    dbg(string.format("den vi tri torch %.0f %.0f %.0f", c.X, c.Y, c.Z))
+                end
+                if AutoTushita.Enabled then
+                    for i = 1, 5 do
+                        pcall(function() CommF:InvokeServer("TushitaProgress", "Torch", i) end)
+                        task.wait(0.3)
+                    end
+                    task.wait(1)
+                    dbg("physical path xong - recheck OpenedDoor")
+                end
+            end
+        end)
+        lightBusy = false
+    end)
+end
+
+local lastRemoteShot = 0
+
+-- ===== TUSHITA STEP =====
+local function tushitaStep()
+    if Sea ~= 3 then
+        setStatus("Tushita: can Sea 3")
+        return
+    end
+    if GI_hasTool("Tushita") then
+        setStatus("Tushita: co Tushita - done")
+        dbg("has Tushita -> done", true)
+        AutoTushita.Stop()
+        return
+    end
+    local resp = getProgress()
+    if resp and resp.OpenedDoor then
+        local longma = findLongma()
+        if longma then
+            AutoTushita._atkOnly = longma
+            setStatus("Tushita: kill Longma")
+            local goal = longma.HumanoidRootPart.Position + Vector3.new(0, 20, 5)
+            if kitT.dist(goal) < 8 then
+                kitT.cancelMove()
+            else
+                kitT.setMoveGoal(goal)
+            end
+        else
+            AutoTushita._atkOnly = nil
+            setStatus("Tushita: cho Longma spawn")
+            kitT.cancelMove()
+            streamAround(Vector3.new(5713.5, 38.4, 255.2))
+        end
+        return
+    end
+    -- chua mo cua
+    AutoTushita._atkOnly = nil
+    local hb = findHitbox()
+    if not hb then
+        setStatus("Tushita: bay gate entrance")
+        kitT.setMoveGoal(CFrame.new(5677.541, 28.533, 357.948))
+        return
+    end
+    if not hb:FindFirstChild("TouchInterest") then
+        if AutoTushita.Config.HintRipIndra then
+            setStatus("Tushita: can rip_indra (God's Chalice + Summon)")
+            dbg("hitbox khong TouchInterest -> rip_indra chua spawn", true)
+        end
+        task.wait(5)
+        return
+    end
+    -- TouchInterest co = gate mo -> can Holy Torch
+    GI_equipToolName("Holy Torch")
+    if not GI_hasTool("Holy Torch") then
+        setStatus("Tushita: vao gate tim Holy Torch")
+        kitT.setMoveGoal(hb.CFrame)
+        return
+    end
+    local unlit, idx = findUnlitTorch()
+    if unlit then
+        setStatus(string.format("Tushita: light torch %d/5", idx or 0))
+        startLightSession()
+    elseif not AutoTushita.Config.UseRemoteTorch and not AutoTushita.Config.UsePhysicalTorch then
+        setStatus("Tushita: bat Remote Torch hoac Physical Torch")
+        task.wait(2)
+    else
+        local map = workspace:FindFirstChild("Map")
+        local turtle = map and map:FindFirstChild("Turtle")
+        local qt = turtle and turtle:FindFirstChild("QuestTorches")
+        if qt then
+            setStatus("Tushita: 5/5 torch - cho OpenedDoor")
+            task.wait(2)
+        else
+            -- QuestTorches chua replicate: bay toi Turtle + fire remote theo chu ky (throttle 6s)
+            setStatus("Tushita: bay Floating Turtle (QuestTorches chua load)")
+            kitT.setMoveGoal(Vector3.new(-12008, 339, -9179))
+            streamAround(Vector3.new(-12008, 339, -9179))
+            if AutoTushita.Config.UseRemoteTorch and tick() - lastRemoteShot >= 6 then
+                lastRemoteShot = tick()
+                dbg("QuestTorches chua load -> fire remote throttle")
+                startLightSession()
+            end
+        end
+    end
+end
+
+-- ===== TUSHITA API =====
+local connAtk, connMove, thrLoop, thrBypass, tushThread
+
+function AutoTushita.Start()
+    if AutoTushita.Enabled then
+        dbg("already running", true)
+        return
+    end
+    AutoTushita.Enabled = true
+    AutoTushita.Status = "running"
+    dbg(string.format("START | Sea%d", Sea), true)
+
+    thrBypass = task.spawn(function()
+        while AutoTushita.Enabled and task.wait(0.1) do
+            pcall(function()
+                if kitT.getRoot() then sethiddenproperty(plr, "SimulationRadius", math.huge) end
+            end)
+        end
+    end)
+
+    connMove = RunService.Heartbeat:Connect(function()
+        if not AutoTushita.Enabled then return end
+        pcall(kitT.stepMove)
+    end)
+    connAtk = RunService.Heartbeat:Connect(attackFn)
+
+    thrLoop = task.spawn(function()
+        local stuckN = 0
+        while AutoTushita.Enabled and task.wait(1) do
+            if tushThread and coroutine.status(tushThread) ~= "dead" then
+                stuckN = stuckN + 1
+                if stuckN >= 5 then
+                    dbg("tushitaStep stuck remote -> cancel", true)
+                    pcall(task.cancel, tushThread)
+                    tushThread, stuckN = nil, 0
+                end
+            else
+                stuckN = 0
+                tushThread = task.spawn(function() pcall(tushitaStep) end)
+            end
+        end
+        if tushThread then pcall(task.cancel, tushThread) tushThread = nil end
+    end)
+end
+
+function AutoTushita.Stop()
+    pcall(function()
+        local c = plr.Character
+        if c then
+            local head = c:FindFirstChild("Head")
+            local e = head and head:FindFirstChild("eltrul")
+            if e then e:Destroy() end
+            local r = c:FindFirstChild("HumanoidRootPart") or c:FindFirstChild("Torso")
+            local f = r and r:FindFirstChild("FloatForce")
+            if f then f:Destroy() end
+            local h = c:FindFirstChildOfClass("Humanoid")
+            if h and h.PlatformStand then h.PlatformStand = false end
+            for _, v in ipairs(c:GetDescendants()) do
+                if v:IsA("BasePart") then v.CanCollide = true end
+            end
+        end
+    end)
+    if not AutoTushita.Enabled then
+        dbg("not running", true)
+        return
+    end
+    AutoTushita.Enabled = false
+    AutoTushita.Status = "idle"
+    kitT.cancelMove()
+    AutoTushita._atkOnly = nil
+    if connAtk then connAtk:Disconnect() connAtk = nil end
+    if connMove then connMove:Disconnect() connMove = nil end
+    if thrLoop then task.cancel(thrLoop) thrLoop = nil end
+    if thrBypass then task.cancel(thrBypass) thrBypass = nil end
+    if tushThread then pcall(task.cancel, tushThread) tushThread = nil end
+    dbg("STOP", true)
+end
+
+end)
+if not okM then warn("[HUB] module AutoTushita load failed: " .. tostring(errM)) end
+end
+pcall(function() _G.AutoTushita.Config.UseRemoteTorch = true end)
+pcall(function() _G.AutoTushita.Config.HintRipIndra = true end)
+
+-- ==== hub: only one movement module runs at a time (Start wrapped) ====
+local FARM2_TOGGLES = {}
+local hubFarmStopped
+local FARM2_MOVEMENT = {
+    KillMob = function() pcall(function() _G.KillMob.Stop() end) end,
+    KillBoss = function() pcall(function() _G.KillBoss.Stop() end) end,
+    AutoKillBoss = function() pcall(function() _G.AutoKillBoss.Stop() end) end,
+    AutoElite = function() pcall(function() _G.AutoElite.Stop() end) end,
+    AutoFishing = function() pcall(function() _G.AutoFishing.Stop() end) end,
+    AutoChest = function() pcall(function() _G.AutoChest.Stop() end) end,
+    AutoBerry = function() pcall(function() _G.AutoBerry.Stop() end) end,
+    FarmObservation = function() pcall(function() _G.FarmObservation.Stop() end) end,
+    DevilFruit = function() pcall(function() _G.DevilFruit.Stop() end) end,
+    AutoRaid = function() pcall(function() _G.AutoRaid.Stop() end) end,
+    RaceQuest = function() pcall(function() _G.RaceQuest.Stop() end) end,
+    AutoYama = function() pcall(function() _G.AutoYama.Stop() end) end,
+    AutoTushita = function() pcall(function() _G.AutoTushita.Stop() end) end,
+    AutoFarm = function() pcall(function() _G.AutoFarmNM.Stop() end) end,
+}
+local function hubStopMovement(except)
+    print("[HUB] chi chay 1 module di chuyen: " .. tostring(except) .. " -> tu tat cac farm khac")
+    for name, stopFn in pairs(FARM2_MOVEMENT) do
+        if name ~= except then pcall(stopFn) end
+    end
+    if except ~= "AutoFarm" and hubFarmStopped then pcall(hubFarmStopped) end
+    for name, t in pairs(FARM2_TOGGLES) do
+        if name ~= except and t.Set then
+            pcall(function() t.Set(false, true) end)
+        end
+    end
+end
+local function hubWrapStart(name, mod)
+    if type(mod) ~= "table" or type(mod.Start) ~= "function" or mod._hubWrapped then return end
+    local orig = mod.Start
+    mod.Start = function(...)
+        hubStopMovement(name)
+        return orig(...)
+    end
+    mod._hubWrapped = true
+end
+hubWrapStart("KillMob", _G.KillMob)
+hubWrapStart("KillBoss", _G.KillBoss)
+hubWrapStart("AutoKillBoss", _G.AutoKillBoss)
+hubWrapStart("AutoElite", _G.AutoElite)
+hubWrapStart("AutoFishing", _G.AutoFishing)
+hubWrapStart("AutoChest", _G.AutoChest)
+hubWrapStart("AutoBerry", _G.AutoBerry)
+hubWrapStart("FarmObservation", _G.FarmObservation)
+hubWrapStart("DevilFruit", _G.DevilFruit)
+hubWrapStart("AutoRaid", _G.AutoRaid)
+hubWrapStart("RaceQuest", _G.RaceQuest)
+hubWrapStart("AutoYama", _G.AutoYama)
+hubWrapStart("AutoTushita", _G.AutoTushita)
+hubWrapStart("AutoFarm", _G.AutoFarmNM)
+-- ========================================================
+-- UI MAKE BY N – Liquid Glass + macOS Window Controls + Bubble Minimize
+-- ========================================================
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+local TweenService = game:GetService("TweenService")
+local Players = game:GetService("Players")
+local LocalPlayer = Players.LocalPlayer
+local CoreGui = (function()
+	local function usable(inst)
+		return inst ~= nil and pcall(function() return inst:FindFirstChild("LiquidGlassUI") end)
+	end
+	local ok, h = pcall(function() return gethui and gethui() end)
+	if ok and usable(h) then return h end
+	ok, h = pcall(function() return game:GetService("CoreGui") end)
+	if ok and usable(h) then return h end
+	return LocalPlayer:WaitForChild("PlayerGui")
+end)()
+
+if CoreGui:FindFirstChild("LiquidGlassUI") then
+	CoreGui.LiquidGlassUI:Destroy()
+end
+
+print("[HUB] ck6: CoreGui resolve OK")
+-- ===================== SHARED STATE =====================
+_G.Hub = _G.Hub or {}
+_G.Hub.UI = "SCRIPT HUB N"
+-- ===================== LIQUID GLASS COLORS =====================
+local C = {
+	Glass = Color3.fromRGB(48, 60, 82),
+	GradTop = Color3.fromRGB(218, 234, 255),
+	GradMid = Color3.fromRGB(106, 131, 172),
+	GradBot = Color3.fromRGB(36, 46, 66),
+	Shadow = Color3.fromRGB(4, 8, 18),
+	Stroke = Color3.fromRGB(235, 245, 255),
+	Text = Color3.fromRGB(248, 251, 255),
+	TextMuted = Color3.fromRGB(198, 210, 230),
+	RowBG = Color3.fromRGB(255, 255, 255),
+	TrackOn = Color3.fromRGB(130, 165, 215),
+	TrackOff = Color3.fromRGB(55, 65, 85),
+	Knob = Color3.fromRGB(220, 230, 245),
+	BtnBG = Color3.fromRGB(200, 226, 255),
+	TabFarm = Color3.fromRGB(130, 165, 215),
+	TabSettings = Color3.fromRGB(120, 140, 170),
+	Scroll = Color3.fromRGB(120, 140, 170),
+	TabMisc = Color3.fromRGB(146, 190, 168),
+	TabAuto = Color3.fromRGB(226, 170, 90),
+	TabRaid = Color3.fromRGB(224, 96, 96),
+	TabFruit = Color3.fromRGB(176, 102, 214),
+	TabTeleport = Color3.fromRGB(90, 190, 220),
+	TabBuy = Color3.fromRGB(240, 170, 95),
+	TabRace = Color3.fromRGB(214, 122, 168),
+	TabBounty = Color3.fromRGB(230, 130, 70),
+	TabItems = Color3.fromRGB(150, 205, 255),
+}
+
+local TWEEN = TweenInfo.new(0.25, Enum.EasingStyle.Quint, Enum.EasingDirection.Out)
+local SIZE = UDim2.new(0, 620, 0, 380)
+local MIN_SIZE = Vector2.new(480, 300)
+local CORNER = 28
+local BTN_H, GAP = 38, 6
+
+-- ===================== MATERIALS (dropdown Farm Material) =====================
+local MaterialNames = {}
+for name in pairs(MaterialData) do
+	table.insert(MaterialNames, name)
+end
+table.sort(MaterialNames)
+
+-- ===================== LOADING SCREEN =====================
+local LoadGui = Instance.new("ScreenGui")
+LoadGui.Name = "LiquidGlassUI_Loading"
+LoadGui.ResetOnSpawn = false
+LoadGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+LoadGui.DisplayOrder = 999
+LoadGui.Parent = CoreGui
+
+local LSize = UDim2.new(0, 380, 0, 90)
+local LCorner = 28
+
+local LShadow = Instance.new("Frame")
+LShadow.AnchorPoint = Vector2.new(0.5, 0.5)
+LShadow.Size = LSize
+LShadow.Position = UDim2.new(0.5, 0, 0.5, 4)
+LShadow.BackgroundTransparency = 1
+LShadow.ZIndex = 0
+LShadow.Parent = LoadGui
+local LShadowScale = Instance.new("UIScale", LShadow)
+LShadowScale.Scale = 0
+
+for i = 1, 6 do
+	local layer = Instance.new("Frame")
+	layer.AnchorPoint = Vector2.new(0.5, 0.5)
+	layer.Position = UDim2.new(0.5, 0, 0.5, 2 + i * 1.4)
+	layer.Size = UDim2.new(1, 6 + i * 4, 1, 5 + i * 3)
+	layer.BackgroundColor3 = C.Shadow
+	layer.BackgroundTransparency = 0.88 + (i * 0.015)
+	layer.BorderSizePixel = 0
+	layer.ZIndex = -i
+	layer.Parent = LShadow
+	Instance.new("UICorner", layer).CornerRadius = UDim.new(0, LCorner + i)
+end
+
+local LMain = Instance.new("Frame")
+LMain.Name = "LoadMain"
+LMain.AnchorPoint = Vector2.new(0.5, 0.5)
+LMain.Size = LSize
+LMain.Position = UDim2.new(0.5, 0, 0.5, 0)
+LMain.BackgroundColor3 = C.Glass
+LMain.BackgroundTransparency = 0.2
+LMain.ClipsDescendants = true
+LMain.ZIndex = 1
+LMain.Parent = LoadGui
+Instance.new("UICorner", LMain).CornerRadius = UDim.new(0, LCorner)
+
+local LGlassGrad = Instance.new("UIGradient", LMain)
+LGlassGrad.Rotation = 115
+LGlassGrad.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, C.GradTop),
+	ColorSequenceKeypoint.new(0.42, C.GradMid),
+	ColorSequenceKeypoint.new(1, C.GradBot),
+})
+LGlassGrad.Transparency = NumberSequence.new({
+	NumberSequenceKeypoint.new(0, 0.05),
+	NumberSequenceKeypoint.new(0.5, 0.3),
+	NumberSequenceKeypoint.new(1, 0.1),
+})
+
+local LScale = Instance.new("UIScale", LMain)
+LScale.Scale = 0
+
+local LStroke = Instance.new("UIStroke", LMain)
+LStroke.Thickness = 1
+LStroke.Color = C.Stroke
+LStroke.Transparency = 0.48
+
+local LTitle = Instance.new("TextLabel")
+LTitle.Size = UDim2.new(1, -40, 0, 22)
+LTitle.Position = UDim2.new(0, 20, 0, 14)
+LTitle.BackgroundTransparency = 1
+LTitle.Text = "SCRIPT HUB N"
+LTitle.TextColor3 = C.Text
+LTitle.Font = Enum.Font.GothamBold
+LTitle.TextSize = 15
+LTitle.TextXAlignment = Enum.TextXAlignment.Left
+LTitle.ZIndex = 10
+LTitle.Parent = LMain
+
+local LStatus = Instance.new("TextLabel")
+LStatus.Size = UDim2.new(1, -40, 0, 14)
+LStatus.Position = UDim2.new(0, 20, 0, 38)
+LStatus.BackgroundTransparency = 1
+LStatus.Text = "Loading UI..."
+LStatus.TextColor3 = C.TextMuted
+LStatus.Font = Enum.Font.Gotham
+LStatus.TextSize = 12
+LStatus.TextXAlignment = Enum.TextXAlignment.Left
+LStatus.ZIndex = 10
+LStatus.Parent = LMain
+
+local LBarBg = Instance.new("Frame")
+LBarBg.Size = UDim2.new(1, -40, 0, 4)
+LBarBg.Position = UDim2.new(0, 20, 0, 58)
+LBarBg.BackgroundColor3 = C.TrackOff
+LBarBg.BackgroundTransparency = 0.4
+LBarBg.BorderSizePixel = 0
+LBarBg.ZIndex = 10
+LBarBg.Parent = LMain
+Instance.new("UICorner", LBarBg).CornerRadius = UDim.new(1, 0)
+
+local LBarFill = Instance.new("Frame")
+LBarFill.Size = UDim2.new(0, 0, 1, 0)
+LBarFill.BackgroundColor3 = C.TrackOn
+LBarFill.BorderSizePixel = 0
+LBarFill.ZIndex = 11
+LBarFill.Parent = LBarBg
+Instance.new("UICorner", LBarFill).CornerRadius = UDim.new(1, 0)
+
+TweenService:Create(LScale, TweenInfo.new(0.55, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {Scale = 1}):Play()
+TweenService:Create(LShadowScale, TweenInfo.new(0.55, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {Scale = 1}):Play()
+
+task.delay(0.1, function()
+	TweenService:Create(LBarFill, TweenInfo.new(0.8, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+		Size = UDim2.new(0, 30, 1, 0)
+	}):Play()
+end)
+
+local LOAD_STEPS = {
+	{text = "Loading UI...",          pct = 0.3,  wait = 0.2},
+	{text = "Loading components...",  pct = 0.6,  wait = 0.2},
+	{text = "Almost ready...",        pct = 0.9,  wait = 0},
+	{text = "Done!",                  pct = 1.0,  wait = 0.2},
+}
+
+for _, step in ipairs(LOAD_STEPS) do
+	LStatus.Text = step.text
+	TweenService:Create(LBarFill, TweenInfo.new(0.3, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+		Size = UDim2.new(step.pct, 0, 1, 0)
+	}):Play()
+	if step.wait > 0 then task.wait(step.wait) end
+end
+
+if LocalPlayer.Character == nil then
+	LStatus.Text = "Waiting for character..."
+	LocalPlayer.CharacterAdded:Wait()
+end
+task.wait(0.2)
+
+LBarFill.Size = UDim2.new(1, 0, 1, 0)
+LStatus.Text = "Ready!"
+task.wait(0.3)
+
+TweenService:Create(LTitle, TweenInfo.new(0.3), {TextTransparency = 1}):Play()
+TweenService:Create(LStatus, TweenInfo.new(0.3), {TextTransparency = 1}):Play()
+TweenService:Create(LBarFill, TweenInfo.new(0.3), {BackgroundTransparency = 1}):Play()
+TweenService:Create(LStroke, TweenInfo.new(0.3), {Transparency = 1}):Play()
+task.wait(0.15)
+
+TweenService:Create(LScale, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.In), {Scale = 0}):Play()
+TweenService:Create(LShadowScale, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.In), {Scale = 0}):Play()
+task.wait(0.45)
+LoadGui:Destroy()
+
+-- ===================== MAIN SCREEN GUI =====================
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "LiquidGlassUI"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.Parent = CoreGui
+
+-- ===================== DYNAMIC ISLAND =====================
+local DISContainer = Instance.new("Frame")
+DISContainer.Name = "DynamicIsland"
+DISContainer.AnchorPoint = Vector2.new(0.5, 0)
+DISContainer.Position = UDim2.new(0.5, 0, 0, 8)
+DISContainer.Size = UDim2.new(0, 140, 0, 36)
+DISContainer.BackgroundTransparency = 1
+DISContainer.ZIndex = 100
+DISContainer.Parent = ScreenGui
+
+local DISPill = Instance.new("Frame")
+DISPill.Name = "Pill"
+DISPill.AnchorPoint = Vector2.new(0.5, 0.5)
+DISPill.Position = UDim2.new(0.5, 0, 0.5, 0)
+DISPill.Size = UDim2.new(0, 140, 0, 36)
+DISPill.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+DISPill.BorderSizePixel = 0
+DISPill.ZIndex = 101
+DISPill.Parent = DISContainer
+Instance.new("UICorner", DISPill).CornerRadius = UDim.new(1, 0)
+
+local DISPillGrad = Instance.new("UIGradient", DISPill)
+DISPillGrad.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(18, 18, 22)),
+	ColorSequenceKeypoint.new(0.3, Color3.fromRGB(6, 6, 8)),
+	ColorSequenceKeypoint.new(0.7, Color3.fromRGB(8, 8, 10)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(16, 16, 20)),
+})
+DISPillGrad.Rotation = 90
+
+local DISCamOuter = Instance.new("Frame")
+DISCamOuter.AnchorPoint = Vector2.new(0.5, 0.5)
+DISCamOuter.Position = UDim2.new(0, 26, 0.5, 0)
+DISCamOuter.Size = UDim2.new(0, 22, 0, 22)
+DISCamOuter.BackgroundColor3 = Color3.fromRGB(10, 10, 14)
+DISCamOuter.BorderSizePixel = 0
+DISCamOuter.ZIndex = 102
+DISCamOuter.Parent = DISPill
+Instance.new("UICorner", DISCamOuter).CornerRadius = UDim.new(1, 0)
+
+local DISCamLens = Instance.new("Frame")
+DISCamLens.AnchorPoint = Vector2.new(0.5, 0.5)
+DISCamLens.Position = UDim2.new(0.5, 0, 0.5, 0)
+DISCamLens.Size = UDim2.new(0, 14, 0, 14)
+DISCamLens.BackgroundColor3 = Color3.fromRGB(16, 16, 24)
+DISCamLens.BorderSizePixel = 0
+DISCamLens.ZIndex = 103
+DISCamLens.Parent = DISCamOuter
+Instance.new("UICorner", DISCamLens).CornerRadius = UDim.new(1, 0)
+
+local DISLabel = Instance.new("TextLabel")
+DISLabel.AnchorPoint = Vector2.new(0.5, 0.5)
+DISLabel.Position = UDim2.new(0.52, 0, 0.5, 0)
+DISLabel.Size = UDim2.new(0, 60, 0, 16)
+DISLabel.BackgroundTransparency = 1
+DISLabel.Text = ""
+DISLabel.TextColor3 = Color3.new(1, 1, 1)
+DISLabel.Font = Enum.Font.GothamMedium
+DISLabel.TextSize = 11
+DISLabel.ZIndex = 103
+DISLabel.TextTransparency = 1
+DISLabel.Parent = DISPill
+
+function _G.DISNotify(text, duration)
+	duration = duration or 3
+	DISLabel.Text = text
+	TweenService:Create(DISLabel, TweenInfo.new(0.3), {TextTransparency = 0}):Play()
+	TweenService:Create(DISPill, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+		Size = UDim2.new(0, math.clamp(140 + #text * 6, 180, 360), 0, 36)
+	}):Play()
+	TweenService:Create(DISContainer, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+		Size = UDim2.new(0, math.clamp(140 + #text * 6, 180, 360), 0, 36)
+	}):Play()
+	task.delay(duration, function()
+		TweenService:Create(DISLabel, TweenInfo.new(0.25), {TextTransparency = 1}):Play()
+		TweenService:Create(DISPill, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+			Size = UDim2.new(0, 140, 0, 36)
+		}):Play()
+		TweenService:Create(DISContainer, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+			Size = UDim2.new(0, 140, 0, 36)
+		}):Play()
+	end)
+end
+
+-- ===================== SHADOW (5 layers) =====================
+local ShadowHolder = Instance.new("Frame")
+ShadowHolder.Name = "ShadowHolder"
+ShadowHolder.AnchorPoint = Vector2.new(0.5, 0.5)
+ShadowHolder.Size = SIZE
+ShadowHolder.Position = UDim2.new(0.5, 0, 0.5, 0)
+ShadowHolder.BackgroundTransparency = 1
+ShadowHolder.ZIndex = 0
+ShadowHolder.Parent = ScreenGui
+local ShadowScale = Instance.new("UIScale", ShadowHolder)
+ShadowScale.Scale = 0
+
+for i = 5, 1, -1 do
+	local layer = Instance.new("Frame")
+	layer.AnchorPoint = Vector2.new(0.5, 0.5)
+	layer.Position = UDim2.new(0.5, 0, 0.5, 2 + i * 1.6)
+	layer.Size = UDim2.new(1, 8 + i * 6, 1, 6 + i * 5)
+	layer.BackgroundColor3 = C.Shadow
+	layer.BackgroundTransparency = 0.88 + (i * 0.012)
+	layer.BorderSizePixel = 0
+	layer.ZIndex = -i
+	layer.Parent = ShadowHolder
+	Instance.new("UICorner", layer).CornerRadius = UDim.new(0, CORNER + i * 2)
+end
+
+-- ===================== MAIN UI =====================
+local Main = Instance.new("Frame")
+Main.Name = "Main"
+Main.AnchorPoint = Vector2.new(0.5, 0.5)
+Main.Size = SIZE
+Main.Position = UDim2.new(0.5, 0, 0.5, 0)
+Main.BackgroundColor3 = C.Glass
+Main.BackgroundTransparency = 0.2
+Main.ClipsDescendants = true
+Main.ZIndex = 1
+Main.Parent = ScreenGui
+Instance.new("UICorner", Main).CornerRadius = UDim.new(0, CORNER)
+
+local GlassGrad = Instance.new("UIGradient", Main)
+GlassGrad.Rotation = 115
+GlassGrad.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, C.GradTop),
+	ColorSequenceKeypoint.new(0.42, C.GradMid),
+	ColorSequenceKeypoint.new(1, C.GradBot),
+})
+GlassGrad.Transparency = NumberSequence.new({
+	NumberSequenceKeypoint.new(0, 0.05),
+	NumberSequenceKeypoint.new(0.5, 0.3),
+	NumberSequenceKeypoint.new(1, 0.1),
+})
+
+local MainStroke = Instance.new("UIStroke", Main)
+MainStroke.Thickness = 1
+MainStroke.Color = C.Stroke
+MainStroke.Transparency = 0.48
+
+local MainScale = Instance.new("UIScale", Main)
+MainScale.Scale = 0
+
+-- ===================== WATERDROP BUBBLE WIDGET (THU NHỎ) =====================
+local BubbleWidget = Instance.new("Frame")
+BubbleWidget.Name = "BubbleWidget"
+BubbleWidget.AnchorPoint = Vector2.new(0.5, 0.5)
+BubbleWidget.Size = UDim2.new(0, 56, 0, 56)
+BubbleWidget.Position = UDim2.new(0, 140, 0.32, 0) -- Vị trí bên trái phía trên màn hình theo ảnh khoanh tròn
+BubbleWidget.BackgroundColor3 = Color3.fromRGB(45, 120, 230)
+BubbleWidget.BackgroundTransparency = 0.15
+BubbleWidget.BorderSizePixel = 0
+BubbleWidget.Visible = true
+BubbleWidget.ZIndex = 200
+BubbleWidget.Parent = ScreenGui
+Instance.new("UICorner", BubbleWidget).CornerRadius = UDim.new(1, 0)
+
+local BubbleScale = Instance.new("UIScale", BubbleWidget)
+BubbleScale.Scale = 1
+
+local BubbleStroke = Instance.new("UIStroke", BubbleWidget)
+BubbleStroke.Thickness = 1.5
+BubbleStroke.Color = Color3.fromRGB(180, 220, 255)
+BubbleStroke.Transparency = 0.2
+
+local BubbleGrad = Instance.new("UIGradient", BubbleWidget)
+BubbleGrad.Rotation = 45
+BubbleGrad.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(80, 160, 255)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(20, 70, 180))
+})
+
+local BubbleShadow = Instance.new("Frame")
+BubbleShadow.AnchorPoint = Vector2.new(0.5, 0.5)
+BubbleShadow.Size = UDim2.new(1, 8, 1, 8)
+BubbleShadow.Position = UDim2.new(0.5, 0, 0.5, 3)
+BubbleShadow.BackgroundColor3 = C.Shadow
+BubbleShadow.BackgroundTransparency = 0.7
+BubbleShadow.BorderSizePixel = 0
+BubbleShadow.ZIndex = 199
+BubbleShadow.Parent = BubbleWidget
+Instance.new("UICorner", BubbleShadow).CornerRadius = UDim.new(1, 0)
+
+-- CHỖ ĐỂ DÁN LOGO (ImageLabel)
+local BubbleLogo = Instance.new("ImageLabel")
+BubbleLogo.Name = "BubbleLogo"
+BubbleLogo.AnchorPoint = Vector2.new(0.5, 0.5)
+BubbleLogo.Position = UDim2.new(0.5, 0, 0.5, 0)
+BubbleLogo.Size = UDim2.new(0, 32, 0, 32)
+BubbleLogo.BackgroundTransparency = 1
+BubbleLogo.Image = "" -- <<< DÁN ID LOGO CỦA BẠN VÀO ĐÂY (ví dụ: "rbxassetid://12345678")
+BubbleLogo.ZIndex = 201
+BubbleLogo.Parent = BubbleWidget
+
+-- Chữ Logo mặc định nếu chưa có ID ảnh
+local BubbleTextLogo = Instance.new("TextLabel")
+BubbleTextLogo.Name = "BubbleTextLogo"
+BubbleTextLogo.Size = UDim2.new(1, 0, 1, 0)
+BubbleTextLogo.BackgroundTransparency = 1
+BubbleTextLogo.Text = "N"
+BubbleTextLogo.TextColor3 = Color3.fromRGB(255, 255, 255)
+BubbleTextLogo.Font = Enum.Font.GothamBold
+BubbleTextLogo.TextSize = 22
+BubbleTextLogo.ZIndex = 202
+BubbleTextLogo.Parent = BubbleWidget
+
+BubbleLogo:GetPropertyChangedSignal("Image"):Connect(function()
+	if BubbleLogo.Image ~= "" then
+		BubbleTextLogo.Visible = false
+	else
+		BubbleTextLogo.Visible = true
+	end
+end)
+
+-- Kéo thả logo (start tren BubbleBtn truc tiep + UIS global -> chac tay hon)
+local bDragging, bMoved = false, false
+local bDragStart, bStartPos
+BubbleWidget.InputBegan:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+		bDragging, bMoved = true, false
+		bDragStart = input.Position
+		bStartPos = BubbleWidget.Position
+	end
+end)
+UserInputService.InputChanged:Connect(function(input)
+	if not bDragging then return end
+	if input.UserInputType ~= Enum.UserInputType.MouseMovement and input.UserInputType ~= Enum.UserInputType.Touch then return end
+	local delta = input.Position - bDragStart
+	if math.abs(delta.X) > 6 or math.abs(delta.Y) > 6 then bMoved = true end
+	BubbleWidget.Position = UDim2.new(bStartPos.X.Scale, bStartPos.X.Offset + delta.X, bStartPos.Y.Scale, bStartPos.Y.Offset + delta.Y)
+end)
+UserInputService.InputEnded:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+		bDragging = false
+	end
+end)
+
+-- ===================== SIDEBAR =====================
+local Sidebar = Instance.new("Frame")
+Sidebar.Size = UDim2.new(0, 150, 1, -24)
+Sidebar.Position = UDim2.new(0, 12, 0, 12)
+Sidebar.BackgroundColor3 = C.RowBG
+Sidebar.BackgroundTransparency = 0.88
+Sidebar.BorderSizePixel = 0
+Sidebar.ClipsDescendants = true
+Sidebar.ZIndex = 10
+Sidebar.Parent = Main
+Instance.new("UICorner", Sidebar).CornerRadius = UDim.new(0, 14)
+
+-- 3 NÚT CONTROL MACOS (ĐỎ, VÀNG, XANH)
+local MacControls = Instance.new("Frame")
+MacControls.Name = "MacControls"
+MacControls.Size = UDim2.new(0, 54, 0, 14)
+MacControls.Position = UDim2.new(0, 12, 0, 10)
+MacControls.BackgroundTransparency = 1
+MacControls.ZIndex = 25
+MacControls.Parent = Sidebar
+
+local MacList = Instance.new("UIListLayout", MacControls)
+MacList.FillDirection = Enum.FillDirection.Horizontal
+MacList.Padding = UDim.new(0, 6)
+MacList.SortOrder = Enum.SortOrder.LayoutOrder
+
+local BtnClose = Instance.new("TextButton")
+BtnClose.Name = "BtnClose"
+BtnClose.Size = UDim2.new(0, 12, 0, 12)
+BtnClose.BackgroundColor3 = Color3.fromRGB(255, 95, 87)
+BtnClose.BorderSizePixel = 0
+BtnClose.Text = ""
+BtnClose.LayoutOrder = 1
+BtnClose.ZIndex = 26
+BtnClose.Parent = MacControls
+Instance.new("UICorner", BtnClose).CornerRadius = UDim.new(1, 0)
+
+local BtnMinimize = Instance.new("TextButton")
+BtnMinimize.Name = "BtnMinimize"
+BtnMinimize.Size = UDim2.new(0, 12, 0, 12)
+BtnMinimize.BackgroundColor3 = Color3.fromRGB(254, 188, 46)
+BtnMinimize.BorderSizePixel = 0
+BtnMinimize.Text = ""
+BtnMinimize.LayoutOrder = 2
+BtnMinimize.ZIndex = 26
+BtnMinimize.Parent = MacControls
+Instance.new("UICorner", BtnMinimize).CornerRadius = UDim.new(1, 0)
+
+local BtnMaximize = Instance.new("TextButton")
+BtnMaximize.Name = "BtnMaximize"
+BtnMaximize.Size = UDim2.new(0, 12, 0, 12)
+BtnMaximize.BackgroundColor3 = Color3.fromRGB(40, 200, 64)
+BtnMaximize.BorderSizePixel = 0
+BtnMaximize.Text = ""
+BtnMaximize.LayoutOrder = 3
+BtnMaximize.ZIndex = 26
+BtnMaximize.Parent = MacControls
+Instance.new("UICorner", BtnMaximize).CornerRadius = UDim.new(1, 0)
+
+local Logo = Instance.new("TextLabel")
+Logo.Size = UDim2.new(1, -16, 0, 28)
+Logo.Position = UDim2.new(0, 8, 0, 28)
+Logo.BackgroundTransparency = 1
+Logo.Text = "SCRIPT HUB N"
+Logo.TextColor3 = C.Text
+Logo.Font = Enum.Font.GothamBold
+Logo.TextSize = 15
+Logo.ZIndex = 11
+Logo.Parent = Sidebar
+
+local TabsHolder = Instance.new("ScrollingFrame")
+TabsHolder.Name = "TabsHolder"
+TabsHolder.Size = UDim2.new(1, -16, 1, -68)
+TabsHolder.Position = UDim2.new(0, 8, 0, 60)
+TabsHolder.BackgroundTransparency = 1
+TabsHolder.BorderSizePixel = 0
+TabsHolder.ZIndex = 11
+TabsHolder.Parent = Sidebar
+TabsHolder.CanvasSize = UDim2.new(0, 0, 0, 0)
+TabsHolder.AutomaticCanvasSize = Enum.AutomaticSize.Y
+TabsHolder.ScrollBarThickness = 4
+TabsHolder.ScrollBarImageColor3 = C.Stroke
+TabsHolder.ScrollingDirection = Enum.ScrollingDirection.Y
+
+local SideList = Instance.new("UIListLayout", TabsHolder)
+SideList.SortOrder = Enum.SortOrder.LayoutOrder
+SideList.Padding = UDim.new(0, GAP)
+
+local TabsOverlay = Instance.new("Frame")
+TabsOverlay.Name = "TabsOverlay"
+TabsOverlay.Size = UDim2.new(1, -16, 1, -68)
+TabsOverlay.Position = UDim2.new(0, 8, 0, 60)
+TabsOverlay.BackgroundTransparency = 1
+TabsOverlay.ZIndex = 20
+TabsOverlay.Parent = Sidebar
+
+local TabIndicator = Instance.new("Frame")
+TabIndicator.Name = "TabIndicator"
+TabIndicator.Size = UDim2.new(0, 3, 0, 22)
+TabIndicator.Position = UDim2.new(0, 0, 0, (BTN_H - 22) / 2)
+TabIndicator.BackgroundColor3 = C.TabFarm
+TabIndicator.BorderSizePixel = 0
+TabIndicator.ZIndex = 21
+TabIndicator.Parent = TabsOverlay
+Instance.new("UICorner", TabIndicator).CornerRadius = UDim.new(1, 0)
+
+local function IndicatorY(index)
+	return (index - 1) * (BTN_H + GAP) + (BTN_H - 22) / 2
+end
+
+local activeIndicatorTween = nil
+local indicatorIndex = 1
+local function SyncIndicator()
+	if activeIndicatorTween then activeIndicatorTween:Cancel() end
+	TabIndicator.Position = UDim2.new(0, 0, 0, IndicatorY(indicatorIndex) - TabsHolder.CanvasPosition.Y)
+end
+local function MoveIndicatorTo(index, color)
+	indicatorIndex = index
+	local y = IndicatorY(index) - TabsHolder.CanvasPosition.Y
+	if activeIndicatorTween then activeIndicatorTween:Cancel() end
+	local stretchTween = TweenService:Create(TabIndicator, TweenInfo.new(0.16, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+		Position = UDim2.new(0, 0, 0, y - 3),
+		Size = UDim2.new(0, 4, 0, 28),
+		BackgroundColor3 = color
+	})
+	stretchTween:Play()
+	task.delay(0.14, function()
+		local y2 = IndicatorY(indicatorIndex) - TabsHolder.CanvasPosition.Y
+		activeIndicatorTween = TweenService:Create(TabIndicator, TweenInfo.new(0.22, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+			Position = UDim2.new(0, 0, 0, y2),
+			Size = UDim2.new(0, 3, 0, 22)
+		})
+		activeIndicatorTween:Play()
+	end)
+end
+TabsHolder:GetPropertyChangedSignal("CanvasPosition"):Connect(SyncIndicator)
+
+-- ===================== CONTENT =====================
+local Content = Instance.new("Frame")
+Content.Size = UDim2.new(1, -182, 1, -24)
+Content.Position = UDim2.new(0, 170, 0, 12)
+Content.BackgroundColor3 = C.RowBG
+Content.BackgroundTransparency = 0.88
+Content.BorderSizePixel = 0
+Content.ClipsDescendants = true
+Content.ZIndex = 10
+Content.Parent = Main
+Instance.new("UICorner", Content).CornerRadius = UDim.new(0, 14)
+
+local ContentTitle = Instance.new("TextLabel")
+ContentTitle.Size = UDim2.new(0, 124, 0, 28)
+ContentTitle.Position = UDim2.new(0, 14, 0, 6)
+ContentTitle.BackgroundTransparency = 1
+ContentTitle.Text = "Information"
+ContentTitle.TextColor3 = C.Text
+ContentTitle.Font = Enum.Font.GothamBold
+ContentTitle.TextSize = 16
+ContentTitle.TextXAlignment = Enum.TextXAlignment.Left
+ContentTitle.ZIndex = 11
+ContentTitle.Parent = Content
+
+local StatusLabel = Instance.new("TextLabel")
+StatusLabel.Size = UDim2.new(1, -28, 0, 18)
+StatusLabel.Position = UDim2.new(0, 14, 0, 34)
+StatusLabel.BackgroundTransparency = 1
+StatusLabel.Text = "Idle"
+StatusLabel.TextColor3 = C.TextMuted
+StatusLabel.Font = Enum.Font.Gotham
+StatusLabel.TextSize = 12
+StatusLabel.TextXAlignment = Enum.TextXAlignment.Left
+StatusLabel.ZIndex = 11
+StatusLabel.Parent = Content
+
+_G.StatusLabel = StatusLabel
+
+print("[HUB] ck7: loading screen + main window OK")
+
+-- ===================== SEARCH BAR (CĂN GIỮA) =====================
+local SearchContainer = Instance.new("Frame")
+SearchContainer.Name = "SearchContainer"
+SearchContainer.AnchorPoint = Vector2.new(0.5, 0)
+SearchContainer.Size = UDim2.new(0, 160, 0, 26)
+SearchContainer.Position = UDim2.new(0.5, 0, 0, 8) -- Đưa ra chính giữa phía trên
+SearchContainer.BackgroundColor3 = C.RowBG
+SearchContainer.BackgroundTransparency = 0.85
+SearchContainer.BorderSizePixel = 0
+SearchContainer.ZIndex = 12
+SearchContainer.Parent = Content
+Instance.new("UICorner", SearchContainer).CornerRadius = UDim.new(0, 9)
+
+local SearchStroke = Instance.new("UIStroke", SearchContainer)
+SearchStroke.Color = C.Stroke
+SearchStroke.Thickness = 1
+SearchStroke.Transparency = 0.5
+
+local SearchBox = Instance.new("TextBox")
+SearchBox.Name = "SearchBox"
+SearchBox.Size = UDim2.new(1, -12, 1, 0)
+SearchBox.Position = UDim2.new(0, 8, 0, 0)
+SearchBox.BackgroundTransparency = 1
+SearchBox.Text = ""
+SearchBox.PlaceholderText = "Search..."
+SearchBox.PlaceholderColor3 = Color3.fromRGB(150, 170, 200)
+SearchBox.TextColor3 = C.Text
+SearchBox.Font = Enum.Font.GothamMedium
+SearchBox.TextSize = 12
+SearchBox.TextXAlignment = Enum.TextXAlignment.Left
+SearchBox.ClearTextOnFocus = false
+SearchBox.ZIndex = 13
+SearchBox.Parent = SearchContainer
+
+SearchBox.Focused:Connect(function()
+	TweenService:Create(SearchContainer, TWEEN, {BackgroundTransparency = 0.75}):Play()
+	TweenService:Create(SearchStroke, TWEEN, {Color = Color3.fromRGB(160, 200, 240), Transparency = 0.2}):Play()
+end)
+
+SearchBox.FocusLost:Connect(function()
+	TweenService:Create(SearchContainer, TWEEN, {BackgroundTransparency = 0.85}):Play()
+	TweenService:Create(SearchStroke, TWEEN, {Color = C.Stroke, Transparency = 0.5}):Play()
+end)
+
+-- ===================== ANIMATION LOGIC CHUYỂN BONG BÓNG =====================
+local isMinimized = false
+
+local function MinimizeUI()
+	if isMinimized then return end
+	isMinimized = true
+
+	local animTime = 0.4
+	local tweenInfo = TweenInfo.new(animTime, Enum.EasingStyle.Back, Enum.EasingDirection.In)
+
+	TweenService:Create(MainScale, tweenInfo, {Scale = 0}):Play()
+	TweenService:Create(ShadowScale, tweenInfo, {Scale = 0}):Play()
+
+	task.wait(animTime - 0.05)
+	Main.Visible = false
+	ShadowHolder.Visible = false
+
+	BubbleWidget.Visible = true
+	TweenService:Create(BubbleScale, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {Scale = 1}):Play()
+end
+
+local function RestoreUI()
+	if not isMinimized then return end
+	isMinimized = false
+
+	BubbleWidget.Visible = true
+	BubbleScale.Scale = 1
+	-- logo luon hien thi, khong an khi restore
+
+	Main.Visible = true
+	ShadowHolder.Visible = true
+	local tweenInfo = TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+	TweenService:Create(MainScale, tweenInfo, {Scale = 1}):Play()
+	TweenService:Create(ShadowScale, tweenInfo, {Scale = 1}):Play()
+end
+
+-- SỰ KIỆN 3 NÚT MACOS & GIỌT NƯỚC
+BtnClose.MouseButton1Click:Connect(function()
+	if ScreenGui then ScreenGui:Destroy() end
+end)
+
+BtnMinimize.MouseButton1Click:Connect(MinimizeUI)
+
+BtnMaximize.MouseButton1Click:Connect(function()
+	Main.Size = SIZE
+	ShadowHolder.Size = SIZE
+	Main.Position = UDim2.new(0.5, 0, 0.5, 0)
+	ShadowHolder.Position = UDim2.new(0.5, 0, 0.5, 0)
+end)
+
+local BubbleBtn = Instance.new("TextButton")
+BubbleBtn.Size = UDim2.new(1, 0, 1, 0)
+BubbleBtn.BackgroundTransparency = 1
+BubbleBtn.Text = ""
+BubbleBtn.ZIndex = 205
+BubbleBtn.Parent = BubbleWidget
+BubbleBtn.Active = true; BubbleBtn.InputBegan:Connect(function(i) if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then bDragging, bMoved = true, false; bDragStart = i.Position; bStartPos = BubbleWidget.Position end end); BubbleBtn.MouseButton1Click:Connect(function() if bMoved then return end if isMinimized then RestoreUI() elseif Main.Visible then MinimizeUI() end end)
+
+-- ===================== PAGES =====================
+local Pages = Instance.new("Folder", Content)
+local pageCards = {}
+
+local function FilterCards(page, query)
+	local items = pageCards[page]
+	if not items then return end
+	local q = string.lower(query or "")
+	for _, item in ipairs(items) do
+		local titleText = string.lower(item.Title.Text)
+		local descText = item.Desc and string.lower(item.Desc.Text) or ""
+		if q == "" or string.find(titleText, q, 1, true) or string.find(descText, q, 1, true) then
+			item.Holder.Visible = true
+		else
+			item.Holder.Visible = false
+		end
+	end
+end
+
+SearchBox:GetPropertyChangedSignal("Text"):Connect(function()
+	local activePage = Pages:FindFirstChild(ContentTitle.Text)
+	if activePage then FilterCards(activePage, SearchBox.Text) end
+end)
+
+local function CreatePage(name)
+	local p = Instance.new("ScrollingFrame")
+	p.Name = name
+	p.Size = UDim2.new(1, -8, 1, -56)
+	p.Position = UDim2.new(0, 4, 0, 54)
+	p.BackgroundTransparency = 1
+	p.BorderSizePixel = 0
+	p.ScrollBarThickness = 3
+	p.ScrollBarImageColor3 = C.Scroll
+	p.AutomaticCanvasSize = Enum.AutomaticSize.Y
+	p.CanvasSize = UDim2.new(0, 0, 0, 0)
+	p.Visible = false
+	p.ZIndex = 11
+	p.Parent = Pages
+	local pad = Instance.new("UIPadding", p)
+	pad.PaddingTop = UDim.new(0, 4)
+	pad.PaddingBottom = UDim.new(0, 10)
+	pad.PaddingLeft = UDim.new(0, 10)
+	pad.PaddingRight = UDim.new(0, 10)
+	local list = Instance.new("UIListLayout", p)
+	list.SortOrder = Enum.SortOrder.LayoutOrder
+	list.Padding = UDim.new(0, 8)
+	pageCards[p] = {}
+	return p
+end
+
+-- ===================== STAGGER ANIMATION =====================
+local function PlayPageAnimation(page)
+	local items = pageCards[page]
+	if not items then return end
+	for i, item in ipairs(items) do
+		local h = item.Holder
+		if h and h.Visible and item.Card then
+			item.Card.Position = UDim2.new(0, 0, 0, -28)
+			item.CardShadow.Position = UDim2.new(0, 0, 0, -26)
+			item.Card.BackgroundTransparency = 1
+			item.CardShadow.BackgroundTransparency = 1
+			if item.Title then item.Title.TextTransparency = 1 end
+			if item.Desc then item.Desc.TextTransparency = 1 end
+			if item.Stroke then item.Stroke.Transparency = 1 end
+			if item.Track then item.Track.BackgroundTransparency = 1 end
+			if item.TrackStroke then item.TrackStroke.Transparency = 1 end
+			if item.Knob then item.Knob.BackgroundTransparency = 1 end
+			if item.Display then item.Display.BackgroundTransparency = 1 end
+			if item.DisplayLabel then item.DisplayLabel.TextTransparency = 1 end
+			if item.Arrow then item.Arrow.TextTransparency = 1 end
+			if item.ValueLbl then item.ValueLbl.TextTransparency = 1 end
+			if item.Btn then item.Btn.BackgroundTransparency = 1 end
+			if item.BtnStroke then item.BtnStroke.Transparency = 1 end
+
+			task.delay((i - 1) * 0.045, function()
+				local dt = TweenInfo.new(0.35, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+				TweenService:Create(item.Card, dt, {Position = UDim2.new(0, 0, 0, 0), BackgroundTransparency = 0.95}):Play()
+				TweenService:Create(item.CardShadow, dt, {Position = UDim2.new(0, 0, 0, 2), BackgroundTransparency = 0.88}):Play()
+				if item.Title then TweenService:Create(item.Title, dt, {TextTransparency = 0}):Play() end
+				if item.Desc then TweenService:Create(item.Desc, dt, {TextTransparency = 0}):Play() end
+				if item.Stroke then TweenService:Create(item.Stroke, dt, {Transparency = 0.86}):Play() end
+				if item.Track then
+					TweenService:Create(item.Track, dt, {
+						BackgroundTransparency = 0.3,
+						BackgroundColor3 = Color3.fromRGB(40, 50, 68),
+					}):Play()
+				end
+				if item.TrackStroke then TweenService:Create(item.TrackStroke, dt, {Transparency = 0.5}):Play() end
+				if item.Knob then TweenService:Create(item.Knob, dt, {BackgroundTransparency = 0}):Play() end
+				if item.Display then TweenService:Create(item.Display, dt, {BackgroundTransparency = 0.3}):Play() end
+				if item.DisplayLabel then TweenService:Create(item.DisplayLabel, dt, {TextTransparency = 0}):Play() end
+				if item.Arrow then TweenService:Create(item.Arrow, dt, {TextTransparency = 0}):Play() end
+				if item.ValueLbl then TweenService:Create(item.ValueLbl, dt, {TextTransparency = 0}):Play() end
+				if item.Btn then TweenService:Create(item.Btn, dt, {BackgroundTransparency = 0.15}):Play() end
+				if item.BtnStroke then TweenService:Create(item.BtnStroke, dt, {Transparency = 0.75}):Play() end
+			end)
+		end
+	end
+end
+
+local function CreateToggle(parent, title, desc, callback)
+	local holder = Instance.new("Frame")
+	holder.Size = UDim2.new(1, 0, 0, desc and 58 or 48)
+	holder.BackgroundTransparency = 1
+	holder.BorderSizePixel = 0
+	holder.ZIndex = 12
+	holder.Parent = parent
+
+	local cardShadow = Instance.new("Frame")
+	cardShadow.Size = UDim2.new(1, 0, 1, 0)
+	cardShadow.Position = UDim2.new(0, 0, 0, 2)
+	cardShadow.BackgroundColor3 = C.Shadow
+	cardShadow.BackgroundTransparency = 0.88
+	cardShadow.BorderSizePixel = 0
+	cardShadow.ZIndex = 11
+	cardShadow.Parent = holder
+	Instance.new("UICorner", cardShadow).CornerRadius = UDim.new(0, 12)
+
+	local card = Instance.new("Frame")
+	card.Size = UDim2.new(1, 0, 1, 0)
+	card.BackgroundColor3 = C.RowBG
+	card.BackgroundTransparency = 0.95
+	card.BorderSizePixel = 0
+	card.ZIndex = 12
+	card.Parent = holder
+	Instance.new("UICorner", card).CornerRadius = UDim.new(0, 12)
+
+	local stroke = Instance.new("UIStroke", card)
+	stroke.Color = C.Stroke
+	stroke.Thickness = 1
+	stroke.Transparency = 0.86
+
+	local titleLbl = Instance.new("TextLabel")
+	titleLbl.Size = UDim2.new(1, -72, 0, 20)
+	titleLbl.Position = UDim2.new(0, 14, 0, desc and 9 or 14)
+	titleLbl.BackgroundTransparency = 1
+	titleLbl.Text = title
+	titleLbl.TextColor3 = C.Text
+	titleLbl.Font = Enum.Font.GothamMedium
+	titleLbl.TextSize = 14
+	titleLbl.TextXAlignment = Enum.TextXAlignment.Left
+	titleLbl.ZIndex = 13
+	titleLbl.Parent = card
+
+	local descLbl = nil
+	if desc then
+		descLbl = Instance.new("TextLabel")
+		descLbl.Size = UDim2.new(1, -72, 0, 16)
+		descLbl.Position = UDim2.new(0, 14, 0, 31)
+		descLbl.BackgroundTransparency = 1
+		descLbl.Text = desc
+		descLbl.TextColor3 = C.TextMuted
+		descLbl.Font = Enum.Font.Gotham
+		descLbl.TextSize = 12
+		descLbl.TextXAlignment = Enum.TextXAlignment.Left
+		descLbl.ZIndex = 13
+		descLbl.Parent = card
+	end
+
+	local track = Instance.new("Frame")
+	track.Size = UDim2.new(0, 46, 0, 26)
+	track.Position = UDim2.new(1, -60, 0.5, -13)
+	track.BackgroundColor3 = C.TrackOff
+	track.BackgroundTransparency = 0.3
+	track.BorderSizePixel = 0
+	track.ZIndex = 13
+	track.Parent = card
+	Instance.new("UICorner", track).CornerRadius = UDim.new(1, 0)
+
+	local trackStroke = Instance.new("UIStroke", track)
+	trackStroke.Color = Color3.fromRGB(45, 55, 75)
+	trackStroke.Thickness = 1
+	trackStroke.Transparency = 0.5
+
+	local knob = Instance.new("Frame")
+	knob.Size = UDim2.new(0, 22, 0, 22)
+	knob.Position = UDim2.new(0, 3, 0.5, -11)
+	knob.BackgroundColor3 = C.Knob
+	knob.BorderSizePixel = 0
+	knob.ZIndex = 14
+	knob.Parent = track
+	Instance.new("UICorner", knob).CornerRadius = UDim.new(1, 0)
+
+	local itemData = {
+		Holder = holder, Card = card, CardShadow = cardShadow, Stroke = stroke, Title = titleLbl, Desc = descLbl,
+		Track = track, TrackStroke = trackStroke, Knob = knob, On = false
+	}
+
+	itemData.Set = function(v, silent)
+		itemData.On = v and true or false
+		local tt = TweenInfo.new(0.28, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+		TweenService:Create(track, tt, {BackgroundColor3 = itemData.On and C.TrackOn or C.TrackOff}):Play()
+		TweenService:Create(trackStroke, tt, {Color = itemData.On and Color3.fromRGB(80, 180, 160) or Color3.fromRGB(45, 55, 75)}):Play()
+		TweenService:Create(knob, tt, {Position = itemData.On and UDim2.new(1, -25, 0.5, -11) or UDim2.new(0, 3, 0.5, -11)}):Play()
+		if not silent and callback then callback(itemData.On) end
+	end
+	local hit = Instance.new("TextButton")
+	hit.Size = UDim2.new(1, 0, 1, 0)
+	hit.BackgroundTransparency = 1
+	hit.Text = ""
+	hit.ZIndex = 15
+	hit.Parent = card
+
+	hit.MouseButton1Click:Connect(function()
+		itemData.Set(not itemData.On)
+	end)
+
+	hit.MouseEnter:Connect(function()
+		TweenService:Create(card, TWEEN, {BackgroundTransparency = 0.90}):Play()
+		TweenService:Create(stroke, TWEEN, {Transparency = 0.75}):Play()
+	end)
+	hit.MouseLeave:Connect(function()
+		TweenService:Create(card, TWEEN, {BackgroundTransparency = 0.95}):Play()
+		TweenService:Create(stroke, TWEEN, {Transparency = 0.86}):Play()
+	end)
+
+	table.insert(pageCards[parent], itemData)
+	return itemData
+end
+
+-- ===================== MATERIAL DROPDOWN (single select) =====================
+local function CreateMaterialDropdown(parent)
+	local holder = Instance.new("Frame")
+	holder.Size = UDim2.new(1, 0, 0, 48)
+	holder.BackgroundTransparency = 1
+	holder.ClipsDescendants = false
+	holder.ZIndex = 12
+	holder.Parent = parent
+
+	local cardShadow = Instance.new("Frame")
+	cardShadow.Size = UDim2.new(1, 0, 1, 0)
+	cardShadow.Position = UDim2.new(0, 0, 0, 2)
+	cardShadow.BackgroundColor3 = C.Shadow
+	cardShadow.BackgroundTransparency = 0.88
+	cardShadow.BorderSizePixel = 0
+	cardShadow.ZIndex = 11
+	cardShadow.Parent = holder
+	Instance.new("UICorner", cardShadow).CornerRadius = UDim.new(0, 12)
+
+	local card = Instance.new("Frame")
+	card.Size = UDim2.new(1, 0, 1, 0)
+	card.BackgroundColor3 = C.RowBG
+	card.BackgroundTransparency = 0.95
+	card.BorderSizePixel = 0
+	card.ZIndex = 12
+	card.Parent = holder
+	Instance.new("UICorner", card).CornerRadius = UDim.new(0, 12)
+
+	local stroke = Instance.new("UIStroke", card)
+	stroke.Color = C.Stroke
+	stroke.Thickness = 1
+	stroke.Transparency = 0.86
+
+	local titleLbl = Instance.new("TextLabel")
+	titleLbl.Size = UDim2.new(1, -20, 0, 18)
+	titleLbl.Position = UDim2.new(0, 14, 0, 6)
+	titleLbl.BackgroundTransparency = 1
+	titleLbl.Text = "Select Material to Farm"
+	titleLbl.TextColor3 = C.Text
+	titleLbl.Font = Enum.Font.GothamMedium
+	titleLbl.TextSize = 13
+	titleLbl.TextXAlignment = Enum.TextXAlignment.Left
+	titleLbl.ZIndex = 13
+	titleLbl.Parent = card
+
+	local displayBtn = Instance.new("TextButton")
+	displayBtn.Size = UDim2.new(1, -28, 0, 24)
+	displayBtn.Position = UDim2.new(0, 14, 0, 26)
+	displayBtn.BackgroundColor3 = C.Glass
+	displayBtn.BackgroundTransparency = 0.3
+	displayBtn.Text = ""
+	displayBtn.Font = Enum.Font.Gotham
+	displayBtn.TextSize = 12
+	displayBtn.TextColor3 = C.Text
+	displayBtn.TextXAlignment = Enum.TextXAlignment.Left
+	displayBtn.ZIndex = 13
+	displayBtn.Parent = card
+	Instance.new("UICorner", displayBtn).CornerRadius = UDim.new(0, 6)
+
+	local displayLabel = Instance.new("TextLabel")
+	displayLabel.Size = UDim2.new(1, -24, 1, 0)
+	displayLabel.Position = UDim2.new(0, 10, 0, 0)
+	displayLabel.BackgroundTransparency = 1
+	displayLabel.Text = AutoFarm.Config.SelectedMaterial or "None"
+	displayLabel.TextColor3 = C.Text
+	displayLabel.Font = Enum.Font.Gotham
+	displayLabel.TextSize = 12
+	displayLabel.TextXAlignment = Enum.TextXAlignment.Left
+	displayLabel.TextTruncate = Enum.TextTruncate.AtEnd
+	displayLabel.ZIndex = 14
+	displayLabel.Parent = displayBtn
+
+	local arrow = Instance.new("TextLabel")
+	arrow.Size = UDim2.new(0, 16, 0, 16)
+	arrow.Position = UDim2.new(1, -22, 0.5, -8)
+	arrow.BackgroundTransparency = 1
+	arrow.Text = "v"
+	arrow.TextColor3 = C.TextMuted
+	arrow.Font = Enum.Font.GothamBold
+	arrow.TextSize = 10
+	arrow.ZIndex = 14
+	arrow.Parent = displayBtn
+
+	local expanded = false
+	local ITEM_H = 32
+	local MAX_VISIBLE = 5
+	local DROP_H = MAX_VISIBLE * ITEM_H + 8
+
+	local dropFrame = Instance.new("Frame")
+	dropFrame.Size = UDim2.new(1, -28, 0, DROP_H)
+	dropFrame.Position = UDim2.new(0, 14, 0, 54)
+	dropFrame.BackgroundColor3 = C.Glass
+	dropFrame.BackgroundTransparency = 0.15
+	dropFrame.BorderSizePixel = 0
+	dropFrame.ClipsDescendants = true
+	dropFrame.Visible = false
+	dropFrame.ZIndex = 50
+	dropFrame.Parent = card
+	Instance.new("UICorner", dropFrame).CornerRadius = UDim.new(0, 8)
+
+	local scroll = Instance.new("ScrollingFrame")
+	scroll.Size = UDim2.new(1, 0, 1, 0)
+	scroll.BackgroundTransparency = 1
+	scroll.BorderSizePixel = 0
+	scroll.ScrollBarThickness = 3
+	scroll.ScrollBarImageColor3 = C.Scroll
+	scroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+	scroll.ZIndex = 51
+	scroll.Parent = dropFrame
+	Instance.new("UIPadding", scroll).PaddingTop = UDim.new(0, 4)
+	Instance.new("UIListLayout", scroll).Padding = UDim.new(0, 2)
+
+	local function updateDisplay()
+		displayLabel.Text = AutoFarm.Config.SelectedMaterial or "None"
+	end
+
+	local toggleDropdown
+	local rows = {}
+	local ITEM_BG_ON = Color3.fromRGB(102, 199, 176)
+	local ITEM_BG_OFF = Color3.fromRGB(255, 255, 255)
+
+	for i, mat in ipairs(MaterialNames) do
+		local on = AutoFarm.Config.SelectedMaterial == mat
+		local item = Instance.new("Frame")
+		item.Size = UDim2.new(1, 0, 0, ITEM_H)
+		item.LayoutOrder = i
+		item.BackgroundColor3 = on and ITEM_BG_ON or ITEM_BG_OFF
+		item.BackgroundTransparency = on and 0.85 or 0.95
+		item.BorderSizePixel = 0
+		item.ZIndex = 52
+		item.Parent = scroll
+		Instance.new("UICorner", item).CornerRadius = UDim.new(0, 6)
+
+		local checkbox = Instance.new("Frame")
+		checkbox.Size = UDim2.new(0, 18, 0, 18)
+		checkbox.Position = UDim2.new(0, 10, 0.5, -9)
+		checkbox.BackgroundColor3 = on and C.TrackOn or C.TrackOff
+		checkbox.BorderSizePixel = 0
+		checkbox.ZIndex = 53
+		checkbox.Parent = item
+		Instance.new("UICorner", checkbox).CornerRadius = UDim.new(0, 4)
+
+		local check = Instance.new("TextLabel")
+		check.Size = UDim2.new(1, 0, 1, 0)
+		check.BackgroundTransparency = 1
+		check.Text = on and "+" or ""
+		check.TextColor3 = Color3.new(1, 1, 1)
+		check.Font = Enum.Font.GothamBold
+		check.TextSize = 12
+		check.ZIndex = 54
+		check.Parent = checkbox
+
+		local label = Instance.new("TextLabel")
+		label.Size = UDim2.new(1, -40, 1, 0)
+		label.Position = UDim2.new(0, 36, 0, 0)
+		label.BackgroundTransparency = 1
+		label.Text = mat
+		label.TextColor3 = C.Text
+		label.Font = Enum.Font.GothamMedium
+		label.TextSize = 13
+		label.TextXAlignment = Enum.TextXAlignment.Left
+		label.ZIndex = 53
+		label.Parent = item
+
+		local hitBtn = Instance.new("TextButton")
+		hitBtn.Size = UDim2.new(1, 0, 1, 0)
+		hitBtn.BackgroundTransparency = 1
+		hitBtn.Text = ""
+		hitBtn.ZIndex = 55
+		hitBtn.Parent = item
+
+		hitBtn.MouseButton1Click:Connect(function()
+			AutoFarm.Config.SelectedMaterial = mat
+			for _, r in ipairs(rows) do
+				local sel = r.Name == mat
+				r.Item.BackgroundColor3 = sel and ITEM_BG_ON or ITEM_BG_OFF
+				r.Item.BackgroundTransparency = sel and 0.85 or 0.95
+				r.Checkbox.BackgroundColor3 = sel and C.TrackOn or C.TrackOff
+				r.Check.Text = sel and "+" or ""
+			end
+			updateDisplay()
+			if _G.StatusLabel then
+				_G.StatusLabel.Text = "Material: " .. mat
+			end
+			if toggleDropdown then toggleDropdown() end
+		end)
+
+		rows[#rows + 1] = { Item = item, Checkbox = checkbox, Check = check, Name = mat }
+	end
+
+	toggleDropdown = function()
+		expanded = not expanded
+		dropFrame.Visible = expanded
+		arrow.Text = expanded and "^" or "v"
+		if expanded then
+			card.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+			holder.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+		else
+			card.Size = UDim2.new(1, 0, 1, 0)
+			holder.Size = UDim2.new(1, 0, 0, 48)
+		end
+	end
+
+	displayBtn.MouseButton1Click:Connect(toggleDropdown)
+
+	table.insert(pageCards[parent], {
+		Holder = holder, Card = card, CardShadow = cardShadow, Stroke = stroke, Title = titleLbl, Desc = nil,
+		Track = nil, TrackStroke = nil, Knob = nil, On = false,
+		Display = displayBtn, DisplayLabel = displayLabel, Arrow = arrow
+	})
+end
+-- ===================== SKILL PICKER (multi select Mastery) =====================
+local SkillKeys = { "Z", "X", "C", "V", "F" }
+local function CreateSkillDropdown(parent)
+	local holder = Instance.new("Frame")
+	holder.Size = UDim2.new(1, 0, 0, 48)
+	holder.BackgroundTransparency = 1
+	holder.ClipsDescendants = false
+	holder.ZIndex = 12
+	holder.Parent = parent
+
+	local cardShadow = Instance.new("Frame")
+	cardShadow.Size = UDim2.new(1, 0, 1, 0)
+	cardShadow.Position = UDim2.new(0, 0, 0, 2)
+	cardShadow.BackgroundColor3 = C.Shadow
+	cardShadow.BackgroundTransparency = 0.88
+	cardShadow.BorderSizePixel = 0
+	cardShadow.ZIndex = 11
+	cardShadow.Parent = holder
+	Instance.new("UICorner", cardShadow).CornerRadius = UDim.new(0, 12)
+
+	local card = Instance.new("Frame")
+	card.Size = UDim2.new(1, 0, 1, 0)
+	card.BackgroundColor3 = C.RowBG
+	card.BackgroundTransparency = 0.95
+	card.BorderSizePixel = 0
+	card.ZIndex = 12
+	card.Parent = holder
+	Instance.new("UICorner", card).CornerRadius = UDim.new(0, 12)
+
+	local stroke = Instance.new("UIStroke", card)
+	stroke.Color = C.Stroke
+	stroke.Thickness = 1
+	stroke.Transparency = 0.86
+
+	local titleLbl = Instance.new("TextLabel")
+	titleLbl.Size = UDim2.new(1, -20, 0, 18)
+	titleLbl.Position = UDim2.new(0, 14, 0, 6)
+	titleLbl.BackgroundTransparency = 1
+	titleLbl.Text = "Mastery Skills (Gun uses Z/X only)"
+	titleLbl.TextColor3 = C.Text
+	titleLbl.Font = Enum.Font.GothamMedium
+	titleLbl.TextSize = 13
+	titleLbl.TextXAlignment = Enum.TextXAlignment.Left
+	titleLbl.ZIndex = 13
+	titleLbl.Parent = card
+
+	local displayBtn = Instance.new("TextButton")
+	displayBtn.Size = UDim2.new(1, -28, 0, 24)
+	displayBtn.Position = UDim2.new(0, 14, 0, 26)
+	displayBtn.BackgroundColor3 = C.Glass
+	displayBtn.BackgroundTransparency = 0.3
+	displayBtn.Text = ""
+	displayBtn.Font = Enum.Font.Gotham
+	displayBtn.TextSize = 12
+	displayBtn.TextColor3 = C.Text
+	displayBtn.TextXAlignment = Enum.TextXAlignment.Left
+	displayBtn.ZIndex = 13
+	displayBtn.Parent = card
+	Instance.new("UICorner", displayBtn).CornerRadius = UDim.new(0, 6)
+
+	local displayLabel = Instance.new("TextLabel")
+	displayLabel.Size = UDim2.new(1, -24, 1, 0)
+	displayLabel.Position = UDim2.new(0, 10, 0, 0)
+	displayLabel.BackgroundTransparency = 1
+	displayLabel.Text = ""
+	displayLabel.TextColor3 = C.Text
+	displayLabel.Font = Enum.Font.Gotham
+	displayLabel.TextSize = 12
+	displayLabel.TextXAlignment = Enum.TextXAlignment.Left
+	displayLabel.TextTruncate = Enum.TextTruncate.AtEnd
+	displayLabel.ZIndex = 14
+	displayLabel.Parent = displayBtn
+
+	local arrow = Instance.new("TextLabel")
+	arrow.Size = UDim2.new(0, 16, 0, 16)
+	arrow.Position = UDim2.new(1, -22, 0.5, -8)
+	arrow.BackgroundTransparency = 1
+	arrow.Text = "v"
+	arrow.TextColor3 = C.TextMuted
+	arrow.Font = Enum.Font.GothamBold
+	arrow.TextSize = 10
+	arrow.ZIndex = 14
+	arrow.Parent = displayBtn
+
+	local expanded = false
+	local ITEM_H = 32
+	local MAX_VISIBLE = 5
+	local DROP_H = MAX_VISIBLE * ITEM_H + 8
+
+	local dropFrame = Instance.new("Frame")
+	dropFrame.Size = UDim2.new(1, -28, 0, DROP_H)
+	dropFrame.Position = UDim2.new(0, 14, 0, 54)
+	dropFrame.BackgroundColor3 = C.Glass
+	dropFrame.BackgroundTransparency = 0.15
+	dropFrame.BorderSizePixel = 0
+	dropFrame.ClipsDescendants = true
+	dropFrame.Visible = false
+	dropFrame.ZIndex = 50
+	dropFrame.Parent = card
+	Instance.new("UICorner", dropFrame).CornerRadius = UDim.new(0, 8)
+
+	local scroll = Instance.new("ScrollingFrame")
+	scroll.Size = UDim2.new(1, 0, 1, 0)
+	scroll.BackgroundTransparency = 1
+	scroll.BorderSizePixel = 0
+	scroll.ScrollBarThickness = 3
+	scroll.ScrollBarImageColor3 = C.Scroll
+	scroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+	scroll.ZIndex = 51
+	scroll.Parent = dropFrame
+	Instance.new("UIPadding", scroll).PaddingTop = UDim.new(0, 4)
+	Instance.new("UIListLayout", scroll).Padding = UDim.new(0, 2)
+
+	local function updateDisplay()
+		local sel = {}
+		for _, k in ipairs(SkillKeys) do
+			if AutoFarm.Config.Skills[k] then sel[#sel + 1] = k end
+		end
+		local txt = #sel > 0 and table.concat(sel, " ") or "None"
+		displayLabel.Text = txt
+		return txt
+	end
+	updateDisplay()
+
+	local toggleDropdown
+	local rows = {}
+	local ITEM_BG_ON = Color3.fromRGB(102, 199, 176)
+	local ITEM_BG_OFF = Color3.fromRGB(255, 255, 255)
+
+	local function refreshRows()
+		for _, r in ipairs(rows) do
+			local sel = AutoFarm.Config.Skills[r.Key] and true or false
+			r.Item.BackgroundColor3 = sel and ITEM_BG_ON or ITEM_BG_OFF
+			r.Item.BackgroundTransparency = sel and 0.85 or 0.95
+			r.Checkbox.BackgroundColor3 = sel and C.TrackOn or C.TrackOff
+			r.Check.Text = sel and "+" or ""
+		end
+	end
+
+	for i, key in ipairs(SkillKeys) do
+		local on = AutoFarm.Config.Skills[key] and true or false
+		local item = Instance.new("Frame")
+		item.Size = UDim2.new(1, 0, 0, ITEM_H)
+		item.LayoutOrder = i
+		item.BackgroundColor3 = on and ITEM_BG_ON or ITEM_BG_OFF
+		item.BackgroundTransparency = on and 0.85 or 0.95
+		item.BorderSizePixel = 0
+		item.ZIndex = 52
+		item.Parent = scroll
+		Instance.new("UICorner", item).CornerRadius = UDim.new(0, 6)
+
+		local checkbox = Instance.new("Frame")
+		checkbox.Size = UDim2.new(0, 18, 0, 18)
+		checkbox.Position = UDim2.new(0, 10, 0.5, -9)
+		checkbox.BackgroundColor3 = on and C.TrackOn or C.TrackOff
+		checkbox.BorderSizePixel = 0
+		checkbox.ZIndex = 53
+		checkbox.Parent = item
+		Instance.new("UICorner", checkbox).CornerRadius = UDim.new(0, 4)
+
+		local check = Instance.new("TextLabel")
+		check.Size = UDim2.new(1, 0, 1, 0)
+		check.BackgroundTransparency = 1
+		check.Text = on and "+" or ""
+		check.TextColor3 = Color3.new(1, 1, 1)
+		check.Font = Enum.Font.GothamBold
+		check.TextSize = 12
+		check.ZIndex = 54
+		check.Parent = checkbox
+
+		local label = Instance.new("TextLabel")
+		label.Size = UDim2.new(1, -40, 1, 0)
+		label.Position = UDim2.new(0, 36, 0, 0)
+		label.BackgroundTransparency = 1
+		label.Text = "Skill " .. key
+		label.TextColor3 = C.Text
+		label.Font = Enum.Font.GothamMedium
+		label.TextSize = 13
+		label.TextXAlignment = Enum.TextXAlignment.Left
+		label.ZIndex = 53
+		label.Parent = item
+
+		local hitBtn = Instance.new("TextButton")
+		hitBtn.Size = UDim2.new(1, 0, 1, 0)
+		hitBtn.BackgroundTransparency = 1
+		hitBtn.Text = ""
+		hitBtn.ZIndex = 55
+		hitBtn.Parent = item
+
+		hitBtn.MouseButton1Click:Connect(function()
+			AutoFarm.Config.Skills[key] = not AutoFarm.Config.Skills[key]
+			refreshRows()
+			local txt = updateDisplay()
+			if _G.StatusLabel then
+				_G.StatusLabel.Text = "Skills: " .. txt
+			end
+		end)
+
+		rows[#rows + 1] = { Item = item, Checkbox = checkbox, Check = check, Key = key }
+	end
+
+	toggleDropdown = function()
+		expanded = not expanded
+		dropFrame.Visible = expanded
+		arrow.Text = expanded and "^" or "v"
+		if expanded then
+			card.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+			holder.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+		else
+			card.Size = UDim2.new(1, 0, 1, 0)
+			holder.Size = UDim2.new(1, 0, 0, 48)
+		end
+	end
+
+	displayBtn.MouseButton1Click:Connect(toggleDropdown)
+
+	table.insert(pageCards[parent], {
+		Holder = holder, Card = card, CardShadow = cardShadow, Stroke = stroke, Title = titleLbl, Desc = nil,
+		Track = nil, TrackStroke = nil, Knob = nil, On = false,
+		Display = displayBtn, DisplayLabel = displayLabel, Arrow = arrow
+	})
+end
+-- ===================== ISLAND PICKER (mastery, single select) =====================
+local IslandOptions = {
+	{ Key = "Haunted Castle", Label = "Haunted Castle" },
+	{ Key = "Chocolate Land", Label = "Chocolate Land" },
+}
+local function CreateIslandDropdown(parent)
+	local holder = Instance.new("Frame")
+	holder.Size = UDim2.new(1, 0, 0, 48)
+	holder.BackgroundTransparency = 1
+	holder.ClipsDescendants = false
+	holder.ZIndex = 12
+	holder.Parent = parent
+
+	local cardShadow = Instance.new("Frame")
+	cardShadow.Size = UDim2.new(1, 0, 1, 0)
+	cardShadow.Position = UDim2.new(0, 0, 0, 2)
+	cardShadow.BackgroundColor3 = C.Shadow
+	cardShadow.BackgroundTransparency = 0.88
+	cardShadow.BorderSizePixel = 0
+	cardShadow.ZIndex = 11
+	cardShadow.Parent = holder
+	Instance.new("UICorner", cardShadow).CornerRadius = UDim.new(0, 12)
+
+	local card = Instance.new("Frame")
+	card.Size = UDim2.new(1, 0, 1, 0)
+	card.BackgroundColor3 = C.RowBG
+	card.BackgroundTransparency = 0.95
+	card.BorderSizePixel = 0
+	card.ZIndex = 12
+	card.Parent = holder
+	Instance.new("UICorner", card).CornerRadius = UDim.new(0, 12)
+
+	local stroke = Instance.new("UIStroke", card)
+	stroke.Color = C.Stroke
+	stroke.Thickness = 1
+	stroke.Transparency = 0.86
+
+	local titleLbl = Instance.new("TextLabel")
+	titleLbl.Size = UDim2.new(1, -20, 0, 18)
+	titleLbl.Position = UDim2.new(0, 14, 0, 6)
+	titleLbl.BackgroundTransparency = 1
+	titleLbl.Text = "Mastery Farm Island (Sea 3)"
+	titleLbl.TextColor3 = C.Text
+	titleLbl.Font = Enum.Font.GothamMedium
+	titleLbl.TextSize = 13
+	titleLbl.TextXAlignment = Enum.TextXAlignment.Left
+	titleLbl.ZIndex = 13
+	titleLbl.Parent = card
+
+	local displayBtn = Instance.new("TextButton")
+	displayBtn.Size = UDim2.new(1, -28, 0, 24)
+	displayBtn.Position = UDim2.new(0, 14, 0, 26)
+	displayBtn.BackgroundColor3 = C.Glass
+	displayBtn.BackgroundTransparency = 0.3
+	displayBtn.Text = ""
+	displayBtn.Font = Enum.Font.Gotham
+	displayBtn.TextSize = 12
+	displayBtn.TextColor3 = C.Text
+	displayBtn.TextXAlignment = Enum.TextXAlignment.Left
+	displayBtn.ZIndex = 13
+	displayBtn.Parent = card
+	Instance.new("UICorner", displayBtn).CornerRadius = UDim.new(0, 6)
+
+	local displayLabel = Instance.new("TextLabel")
+	displayLabel.Size = UDim2.new(1, -24, 1, 0)
+	displayLabel.Position = UDim2.new(0, 10, 0, 0)
+	displayLabel.BackgroundTransparency = 1
+	displayLabel.Text = ""
+	displayLabel.TextColor3 = C.Text
+	displayLabel.Font = Enum.Font.Gotham
+	displayLabel.TextSize = 12
+	displayLabel.TextXAlignment = Enum.TextXAlignment.Left
+	displayLabel.TextTruncate = Enum.TextTruncate.AtEnd
+	displayLabel.ZIndex = 14
+	displayLabel.Parent = displayBtn
+
+	local arrow = Instance.new("TextLabel")
+	arrow.Size = UDim2.new(0, 16, 0, 16)
+	arrow.Position = UDim2.new(1, -22, 0.5, -8)
+	arrow.BackgroundTransparency = 1
+	arrow.Text = "v"
+	arrow.TextColor3 = C.TextMuted
+	arrow.Font = Enum.Font.GothamBold
+	arrow.TextSize = 10
+	arrow.ZIndex = 14
+	arrow.Parent = displayBtn
+
+	local expanded = false
+	local ITEM_H = 32
+	local DROP_H = 2 * ITEM_H + 8
+
+	local dropFrame = Instance.new("Frame")
+	dropFrame.Size = UDim2.new(1, -28, 0, DROP_H)
+	dropFrame.Position = UDim2.new(0, 14, 0, 54)
+	dropFrame.BackgroundColor3 = C.Glass
+	dropFrame.BackgroundTransparency = 0.15
+	dropFrame.BorderSizePixel = 0
+	dropFrame.ClipsDescendants = true
+	dropFrame.Visible = false
+	dropFrame.ZIndex = 50
+	dropFrame.Parent = card
+	Instance.new("UICorner", dropFrame).CornerRadius = UDim.new(0, 8)
+
+	local scroll = Instance.new("ScrollingFrame")
+	scroll.Size = UDim2.new(1, 0, 1, 0)
+	scroll.BackgroundTransparency = 1
+	scroll.BorderSizePixel = 0
+	scroll.ScrollBarThickness = 3
+	scroll.ScrollBarImageColor3 = C.Scroll
+	scroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+	scroll.ZIndex = 51
+	scroll.Parent = dropFrame
+	Instance.new("UIPadding", scroll).PaddingTop = UDim.new(0, 4)
+	Instance.new("UIListLayout", scroll).Padding = UDim.new(0, 2)
+
+	local function updateDisplay()
+		for _, opt in ipairs(IslandOptions) do
+			if opt.Key == AutoFarm.Config.Island then
+				displayLabel.Text = opt.Label
+				return
+			end
+		end
+		displayLabel.Text = tostring(AutoFarm.Config.Island)
+	end
+	updateDisplay()
+
+	local toggleDropdown
+	local rows = {}
+	local ITEM_BG_ON = Color3.fromRGB(102, 199, 176)
+	local ITEM_BG_OFF = Color3.fromRGB(255, 255, 255)
+
+	local function refreshRows()
+		for _, r in ipairs(rows) do
+			local sel = (r.Key == AutoFarm.Config.Island)
+			r.Item.BackgroundColor3 = sel and ITEM_BG_ON or ITEM_BG_OFF
+			r.Item.BackgroundTransparency = sel and 0.85 or 0.95
+			r.Checkbox.BackgroundColor3 = sel and C.TrackOn or C.TrackOff
+			r.Check.Text = sel and "+" or ""
+		end
+	end
+
+	for i, opt in ipairs(IslandOptions) do
+		local on = (opt.Key == AutoFarm.Config.Island)
+		local item = Instance.new("Frame")
+		item.Size = UDim2.new(1, 0, 0, ITEM_H)
+		item.LayoutOrder = i
+		item.BackgroundColor3 = on and ITEM_BG_ON or ITEM_BG_OFF
+		item.BackgroundTransparency = on and 0.85 or 0.95
+		item.BorderSizePixel = 0
+		item.ZIndex = 52
+		item.Parent = scroll
+		Instance.new("UICorner", item).CornerRadius = UDim.new(0, 6)
+
+		local checkbox = Instance.new("Frame")
+		checkbox.Size = UDim2.new(0, 18, 0, 18)
+		checkbox.Position = UDim2.new(0, 10, 0.5, -9)
+		checkbox.BackgroundColor3 = on and C.TrackOn or C.TrackOff
+		checkbox.BorderSizePixel = 0
+		checkbox.ZIndex = 53
+		checkbox.Parent = item
+		Instance.new("UICorner", checkbox).CornerRadius = UDim.new(0, 4)
+
+		local check = Instance.new("TextLabel")
+		check.Size = UDim2.new(1, 0, 1, 0)
+		check.BackgroundTransparency = 1
+		check.Text = on and "+" or ""
+		check.TextColor3 = Color3.new(1, 1, 1)
+		check.Font = Enum.Font.GothamBold
+		check.TextSize = 12
+		check.ZIndex = 54
+		check.Parent = checkbox
+
+		local label = Instance.new("TextLabel")
+		label.Size = UDim2.new(1, -40, 1, 0)
+		label.Position = UDim2.new(0, 36, 0, 0)
+		label.BackgroundTransparency = 1
+		label.Text = opt.Label
+		label.TextColor3 = C.Text
+		label.Font = Enum.Font.GothamMedium
+		label.TextSize = 13
+		label.TextXAlignment = Enum.TextXAlignment.Left
+		label.ZIndex = 53
+		label.Parent = item
+
+		local hitBtn = Instance.new("TextButton")
+		hitBtn.Size = UDim2.new(1, 0, 1, 0)
+		hitBtn.BackgroundTransparency = 1
+		hitBtn.Text = ""
+		hitBtn.ZIndex = 55
+		hitBtn.Parent = item
+
+		hitBtn.MouseButton1Click:Connect(function()
+			AutoFarm.Config.Island = opt.Key
+			refreshRows()
+			updateDisplay()
+			if _G.StatusLabel then _G.StatusLabel.Text = "Island: " .. opt.Label end
+			if expanded then toggleDropdown() end
+		end)
+
+		rows[#rows + 1] = { Item = item, Checkbox = checkbox, Check = check, Key = opt.Key }
+	end
+
+	toggleDropdown = function()
+		expanded = not expanded
+		dropFrame.Visible = expanded
+		arrow.Text = expanded and "^" or "v"
+		if expanded then
+			card.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+			holder.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+		else
+			card.Size = UDim2.new(1, 0, 1, 0)
+			holder.Size = UDim2.new(1, 0, 0, 48)
+		end
+	end
+
+	displayBtn.MouseButton1Click:Connect(toggleDropdown)
+
+	table.insert(pageCards[parent], {
+		Holder = holder, Card = card, CardShadow = cardShadow, Stroke = stroke, Title = titleLbl, Desc = nil,
+		Track = nil, TrackStroke = nil, Knob = nil, On = false,
+		Display = displayBtn, DisplayLabel = displayLabel, Arrow = arrow
+	})
+end
+-- ===================== WEAPON PICKER (single select Settings) =====================
+local WeaponOptions = {
+	{ Key = "Melee", Label = "Melee" },
+	{ Key = "Sword", Label = "Sword" },
+	{ Key = "Gun", Label = "Gun" },
+	{ Key = "Fruit", Label = "Blox Fruit" },
+}
+local function CreateWeaponDropdown(parent)
+	local holder = Instance.new("Frame")
+	holder.Size = UDim2.new(1, 0, 0, 48)
+	holder.BackgroundTransparency = 1
+	holder.ClipsDescendants = false
+	holder.ZIndex = 12
+	holder.Parent = parent
+
+	local cardShadow = Instance.new("Frame")
+	cardShadow.Size = UDim2.new(1, 0, 1, 0)
+	cardShadow.Position = UDim2.new(0, 0, 0, 2)
+	cardShadow.BackgroundColor3 = C.Shadow
+	cardShadow.BackgroundTransparency = 0.88
+	cardShadow.BorderSizePixel = 0
+	cardShadow.ZIndex = 11
+	cardShadow.Parent = holder
+	Instance.new("UICorner", cardShadow).CornerRadius = UDim.new(0, 12)
+
+	local card = Instance.new("Frame")
+	card.Size = UDim2.new(1, 0, 1, 0)
+	card.BackgroundColor3 = C.RowBG
+	card.BackgroundTransparency = 0.95
+	card.BorderSizePixel = 0
+	card.ZIndex = 12
+	card.Parent = holder
+	Instance.new("UICorner", card).CornerRadius = UDim.new(0, 12)
+
+	local stroke = Instance.new("UIStroke", card)
+	stroke.Color = C.Stroke
+	stroke.Thickness = 1
+	stroke.Transparency = 0.86
+
+	local titleLbl = Instance.new("TextLabel")
+	titleLbl.Size = UDim2.new(1, -20, 0, 18)
+	titleLbl.Position = UDim2.new(0, 14, 0, 6)
+	titleLbl.BackgroundTransparency = 1
+	titleLbl.Text = "Select Weapon (auto-equip while farming)"
+	titleLbl.TextColor3 = C.Text
+	titleLbl.Font = Enum.Font.GothamMedium
+	titleLbl.TextSize = 13
+	titleLbl.TextXAlignment = Enum.TextXAlignment.Left
+	titleLbl.ZIndex = 13
+	titleLbl.Parent = card
+
+	local displayBtn = Instance.new("TextButton")
+	displayBtn.Size = UDim2.new(1, -28, 0, 24)
+	displayBtn.Position = UDim2.new(0, 14, 0, 26)
+	displayBtn.BackgroundColor3 = C.Glass
+	displayBtn.BackgroundTransparency = 0.3
+	displayBtn.Text = ""
+	displayBtn.Font = Enum.Font.Gotham
+	displayBtn.TextSize = 12
+	displayBtn.TextColor3 = C.Text
+	displayBtn.TextXAlignment = Enum.TextXAlignment.Left
+	displayBtn.ZIndex = 13
+	displayBtn.Parent = card
+	Instance.new("UICorner", displayBtn).CornerRadius = UDim.new(0, 6)
+
+	local displayLabel = Instance.new("TextLabel")
+	displayLabel.Size = UDim2.new(1, -24, 1, 0)
+	displayLabel.Position = UDim2.new(0, 10, 0, 0)
+	displayLabel.BackgroundTransparency = 1
+	displayLabel.Text = AutoFarm.Config.Weapon or "Melee"
+	displayLabel.TextColor3 = C.Text
+	displayLabel.Font = Enum.Font.Gotham
+	displayLabel.TextSize = 12
+	displayLabel.TextXAlignment = Enum.TextXAlignment.Left
+	displayLabel.TextTruncate = Enum.TextTruncate.AtEnd
+	displayLabel.ZIndex = 14
+	displayLabel.Parent = displayBtn
+
+	local arrow = Instance.new("TextLabel")
+	arrow.Size = UDim2.new(0, 16, 0, 16)
+	arrow.Position = UDim2.new(1, -22, 0.5, -8)
+	arrow.BackgroundTransparency = 1
+	arrow.Text = "v"
+	arrow.TextColor3 = C.TextMuted
+	arrow.Font = Enum.Font.GothamBold
+	arrow.TextSize = 10
+	arrow.ZIndex = 14
+	arrow.Parent = displayBtn
+
+	local expanded = false
+	local ITEM_H = 32
+	local MAX_VISIBLE = 5
+	local DROP_H = MAX_VISIBLE * ITEM_H + 8
+
+	local dropFrame = Instance.new("Frame")
+	dropFrame.Size = UDim2.new(1, -28, 0, DROP_H)
+	dropFrame.Position = UDim2.new(0, 14, 0, 54)
+	dropFrame.BackgroundColor3 = C.Glass
+	dropFrame.BackgroundTransparency = 0.15
+	dropFrame.BorderSizePixel = 0
+	dropFrame.ClipsDescendants = true
+	dropFrame.Visible = false
+	dropFrame.ZIndex = 50
+	dropFrame.Parent = card
+	Instance.new("UICorner", dropFrame).CornerRadius = UDim.new(0, 8)
+
+	local scroll = Instance.new("ScrollingFrame")
+	scroll.Size = UDim2.new(1, 0, 1, 0)
+	scroll.BackgroundTransparency = 1
+	scroll.BorderSizePixel = 0
+	scroll.ScrollBarThickness = 3
+	scroll.ScrollBarImageColor3 = C.Scroll
+	scroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+	scroll.ZIndex = 51
+	scroll.Parent = dropFrame
+	Instance.new("UIPadding", scroll).PaddingTop = UDim.new(0, 4)
+	Instance.new("UIListLayout", scroll).Padding = UDim.new(0, 2)
+
+	local function updateDisplay()
+		displayLabel.Text = AutoFarm.Config.Weapon or "Melee"
+	end
+
+	local toggleDropdown
+	local rows = {}
+	local ITEM_BG_ON = Color3.fromRGB(102, 199, 176)
+	local ITEM_BG_OFF = Color3.fromRGB(255, 255, 255)
+
+	local function refreshRows()
+		for _, r in ipairs(rows) do
+			local sel = (r.Key == AutoFarm.Config.Weapon)
+			r.Item.BackgroundColor3 = sel and ITEM_BG_ON or ITEM_BG_OFF
+			r.Item.BackgroundTransparency = sel and 0.85 or 0.95
+			r.Checkbox.BackgroundColor3 = sel and C.TrackOn or C.TrackOff
+			r.Check.Text = sel and "+" or ""
+		end
+	end
+
+	for i, opt in ipairs(WeaponOptions) do
+		local on = (opt.Key == AutoFarm.Config.Weapon)
+		local item = Instance.new("Frame")
+		item.Size = UDim2.new(1, 0, 0, ITEM_H)
+		item.LayoutOrder = i
+		item.BackgroundColor3 = on and ITEM_BG_ON or ITEM_BG_OFF
+		item.BackgroundTransparency = on and 0.85 or 0.95
+		item.BorderSizePixel = 0
+		item.ZIndex = 52
+		item.Parent = scroll
+		Instance.new("UICorner", item).CornerRadius = UDim.new(0, 6)
+
+		local checkbox = Instance.new("Frame")
+		checkbox.Size = UDim2.new(0, 18, 0, 18)
+		checkbox.Position = UDim2.new(0, 10, 0.5, -9)
+		checkbox.BackgroundColor3 = on and C.TrackOn or C.TrackOff
+		checkbox.BorderSizePixel = 0
+		checkbox.ZIndex = 53
+		checkbox.Parent = item
+		Instance.new("UICorner", checkbox).CornerRadius = UDim.new(0, 4)
+
+		local check = Instance.new("TextLabel")
+		check.Size = UDim2.new(1, 0, 1, 0)
+		check.BackgroundTransparency = 1
+		check.Text = on and "+" or ""
+		check.TextColor3 = Color3.new(1, 1, 1)
+		check.Font = Enum.Font.GothamBold
+		check.TextSize = 12
+		check.ZIndex = 54
+		check.Parent = checkbox
+
+		local label = Instance.new("TextLabel")
+		label.Size = UDim2.new(1, -40, 1, 0)
+		label.Position = UDim2.new(0, 36, 0, 0)
+		label.BackgroundTransparency = 1
+		label.Text = opt.Label
+		label.TextColor3 = C.Text
+		label.Font = Enum.Font.GothamMedium
+		label.TextSize = 13
+		label.TextXAlignment = Enum.TextXAlignment.Left
+		label.ZIndex = 53
+		label.Parent = item
+
+		local hitBtn = Instance.new("TextButton")
+		hitBtn.Size = UDim2.new(1, 0, 1, 0)
+		hitBtn.BackgroundTransparency = 1
+		hitBtn.Text = ""
+		hitBtn.ZIndex = 55
+		hitBtn.Parent = item
+
+		hitBtn.MouseButton1Click:Connect(function()
+			AutoFarm.Config.Weapon = opt.Key
+			refreshRows()
+			updateDisplay()
+			if _G.StatusLabel then _G.StatusLabel.Text = "Weapon: " .. opt.Key end
+			if expanded then toggleDropdown() end
+		end)
+
+		rows[#rows + 1] = { Item = item, Checkbox = checkbox, Check = check, Key = opt.Key }
+	end
+
+	toggleDropdown = function()
+		expanded = not expanded
+		dropFrame.Visible = expanded
+		arrow.Text = expanded and "^" or "v"
+		if expanded then
+			card.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+			holder.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+		else
+			card.Size = UDim2.new(1, 0, 1, 0)
+			holder.Size = UDim2.new(1, 0, 0, 48)
+		end
+	end
+
+	displayBtn.MouseButton1Click:Connect(toggleDropdown)
+
+	table.insert(pageCards[parent], {
+		Holder = holder, Card = card, CardShadow = cardShadow, Stroke = stroke, Title = titleLbl, Desc = nil,
+		Track = nil, TrackStroke = nil, Knob = nil, On = false,
+		Display = displayBtn, DisplayLabel = displayLabel, Arrow = arrow
+	})
+end
+
+-- UI_TAIL_IIFE_BEGIN: wrap UI tail so main chunk stays under Luau 200-local limit
+(function()
+-- ===================== PAGES SETUP =====================
+local InfoPage = CreatePage("Information")
+local FarmingPage = CreatePage("Farming")
+local SettingsPage = CreatePage("Settings")
+
+local function CreateInfoCard(parent, title, getFn)
+	local holder = Instance.new("Frame")
+	holder.Size = UDim2.new(1, 0, 0, 40)
+	holder.BackgroundTransparency = 1
+	holder.BorderSizePixel = 0
+	holder.ZIndex = 12
+	holder.Parent = parent
+
+	local cardShadow = Instance.new("Frame")
+	cardShadow.Size = UDim2.new(1, 0, 1, 0)
+	cardShadow.Position = UDim2.new(0, 0, 0, 2)
+	cardShadow.BackgroundColor3 = C.Shadow
+	cardShadow.BackgroundTransparency = 0.88
+	cardShadow.BorderSizePixel = 0
+	cardShadow.ZIndex = 11
+	cardShadow.Parent = holder
+	Instance.new("UICorner", cardShadow).CornerRadius = UDim.new(0, 12)
+
+	local card = Instance.new("Frame")
+	card.Size = UDim2.new(1, 0, 1, 0)
+	card.BackgroundColor3 = C.RowBG
+	card.BackgroundTransparency = 0.95
+	card.BorderSizePixel = 0
+	card.ZIndex = 12
+	card.Parent = holder
+	Instance.new("UICorner", card).CornerRadius = UDim.new(0, 12)
+
+	local stroke = Instance.new("UIStroke", card)
+	stroke.Color = C.Stroke
+	stroke.Thickness = 1
+	stroke.Transparency = 0.86
+
+	local titleLbl = Instance.new("TextLabel")
+	titleLbl.Size = UDim2.new(1, -170, 0, 20)
+	titleLbl.Position = UDim2.new(0, 14, 0, 10)
+	titleLbl.BackgroundTransparency = 1
+	titleLbl.Text = title
+	titleLbl.TextColor3 = C.TextMuted
+	titleLbl.Font = Enum.Font.GothamMedium
+	titleLbl.TextSize = 13
+	titleLbl.TextXAlignment = Enum.TextXAlignment.Left
+	titleLbl.ZIndex = 13
+	titleLbl.Parent = card
+
+	local valueLbl = Instance.new("TextLabel")
+	valueLbl.Size = UDim2.new(0, 150, 0, 20)
+	valueLbl.Position = UDim2.new(1, -164, 0, 10)
+	valueLbl.BackgroundTransparency = 1
+	valueLbl.Text = "-"
+	valueLbl.TextColor3 = C.Text
+	valueLbl.Font = Enum.Font.Gotham
+	valueLbl.TextSize = 13
+	valueLbl.TextXAlignment = Enum.TextXAlignment.Right
+	valueLbl.TextTruncate = Enum.TextTruncate.AtEnd
+	valueLbl.ZIndex = 13
+	valueLbl.Parent = card
+
+	local item = {
+		Holder = holder, Card = card, CardShadow = cardShadow, Stroke = stroke,
+		Title = titleLbl, Desc = nil, Track = nil, TrackStroke = nil, Knob = nil, On = false,
+		ValueLbl = valueLbl,
+	}
+	item.Set = function(v)
+		valueLbl.Text = (v == nil) and "-" or tostring(v)
+	end
+	item.Get = getFn
+	table.insert(pageCards[parent], item)
+	return item
+end
+
+local function dataVal(name)
+	local ok, v = pcall(function() return plr.Data[name].Value end)
+	if ok and v ~= nil then return v end
+	return nil
+end
+
+local function findIslandByName(names)
+	for _, n in ipairs(names) do
+		local m = workspace.Map and workspace.Map:FindFirstChild(n)
+		if m then return m end
+		local loc = workspace:FindFirstChild("_WorldOrigin")
+			and workspace._WorldOrigin:FindFirstChild("Locations")
+		local l = loc and loc:FindFirstChild(n)
+		if l then return l end
+	end
+	return nil
+end
+
+local infoItems = {}
+local function addInfo(title, getFn)
+	infoItems[#infoItems + 1] = CreateInfoCard(InfoPage, title, getFn)
+end
+
+addInfo("Player", function() return plr.Name end)
+addInfo("Level", function() return dataVal("Level") or "?" end)
+addInfo("Experience", function() return dataVal("Exp") or dataVal("Experience") or "?" end)
+addInfo("Beli", function() local v = dataVal("Beli") return v and string.format("%.0f", v) or "?" end)
+addInfo("Fragments", function() local v = dataVal("Fragments") return v and string.format("%.0f", v) or "?" end)
+addInfo("Stat Points", function() return dataVal("Points") or "?" end)
+addInfo("Race", function() return dataVal("Race") or "?" end)
+addInfo("Sea", function() return "Sea" .. SeaIndex end)
+addInfo("Server Uptime", function()
+	-- game-time property cua workspace ben client chi dem thoi gian MINH ket noi (sai) -> khong dung
+	-- nguon 1: tick() - min(TimeIn) cua _WorldOrigin.Locations (3nn_main:1816/1834 dung cai nay lam reference server)
+	-- nguon 2: time() (docs Roblox goi thay cho game-time property)
+	local session = workspace.DistributedGameTime or 0
+	local age = 0
+	local loc = workspace:FindFirstChild("_WorldOrigin")
+	loc = loc and loc:FindFirstChild("Locations")
+	if loc then
+		local minT = math.huge
+		for _, l in ipairs(loc:GetChildren()) do
+			local v = l:GetAttribute("TimeIn")
+			if type(v) == "number" and v > 1000000000 and v < minT then minT = v end
+		end
+		if minT < math.huge then
+			local a = tick() - minT
+			if a >= 0 and a < 2592000 then age = a end -- hop le: < 30 ngay
+		end
+	end
+	local okT, tval = pcall(time)
+	tval = (okT and type(tval) == "number") and tval or 0
+	if age > 0 and age >= session then
+		-- TimeIn truoc khi minh vao -> chinh la server start
+	elseif tval >= session + 60 then
+		age = tval -- time() lon hon session ro rang -> server uptime
+	else
+		age = -1 -- khong du du lieu -> hien "?"
+	end
+	if age < 0 then return "?" end
+	return string.format("%.0fh %.0fm %.0fs",
+		math.floor(age / 3600), math.floor(age / 60 % 60), math.floor(age % 60))
+end)
+addInfo("Island", function()
+	local root = getRoot()
+	return root and getIslandName(root.Position) or "?"
+end)
+addInfo("Quest", function()
+	if NameMon then return tostring(NameMon) .. " (" .. tostring(NameQuest) .. ")" end
+	return "not accepted"
+end)
+addInfo("Equipped Weapon", function()
+	local c = plr.Character
+	local t = c and c:FindFirstChildOfClass("Tool")
+	return t and t.Name or "-"
+end)
+addInfo("Mirage", function()
+	return findIslandByName({ "MysticIsland", "Mirage Island" }) and "SPAWNED" or "not spawned"
+end)
+addInfo("Kitsune", function()
+	return findIslandByName({ "KitsuneIsland", "Kitsune Island" }) and "SPAWNED" or "not spawned"
+end)
+addInfo("Farm Status", function()
+	return tostring(AutoFarm.Status) .. " | mode=" .. tostring(AutoFarm.Mode)
+		.. (AutoFarm.Enabled and " | ON" or " | OFF")
+end)
+
+task.spawn(function()
+	while ScreenGui and ScreenGui.Parent do
+		for _, item in ipairs(infoItems) do
+			local ok, v = pcall(item.Get)
+			if ok then item.Set(v) end
+		end
+		task.wait(1)
+	end
+end)
+
+-- ==== FARMING: 3 che do (chi 1 ON cung luc) ====
+local modeToggles = {}
+local function setMode(mode, v)
+	if v then
+		for m, t in pairs(modeToggles) do
+			if m ~= mode and t.On then t.Set(false, true) end
+		end
+		AutoFarm.Mode = mode
+		if not AutoFarm.Enabled then AutoFarm.Start() end
+		if _G.StatusLabel then _G.StatusLabel.Text = "Farm " .. mode .. " ON" end
+	else
+		if AutoFarm.Enabled and AutoFarm.Mode == mode then
+			AutoFarm.Stop()
+			if _G.StatusLabel then _G.StatusLabel.Text = "Idle" end
+		end
+	end
+end
+
+modeToggles["Normal"] = CreateToggle(FarmingPage, "Farm Levels", "Farm level quests by level (Normal mode)", function(v)
+	setMode("Normal", v)
+end)
+modeToggles["Nearest"] = CreateToggle(FarmingPage, "Farm Nearest", "Attack nearest monsters (range " .. tostring(AutoFarm.Config.NearestRange) .. " studs)", function(v)
+	setMode("Nearest", v)
+end)
+modeToggles["Material"] = CreateToggle(FarmingPage, "Farm Material", "Farm the material selected in the dropdown", function(v)
+	setMode("Material", v)
+end)
+
+CreateMaterialDropdown(FarmingPage)
+
+InfoPage.Visible = true
+-- ==== AUTO MASTERY (Mode Mastery): bay toi dao + farm mastery (khong quest) ====
+	modeToggles["Mastery"] = CreateToggle(FarmingPage, "Auto Mastery", "Fly to selected island + farm mastery (no level quest)", function(v)
+	setMode("Mastery", v)
+end)
+
+local methodToggles = {}
+local function setMethod(m, v)
+	if v then
+		for mm, t in pairs(methodToggles) do
+			if mm ~= m and t.On then t.Set(false, true) end
+		end
+		AutoFarm.Config.Method = m
+		if _G.StatusLabel then _G.StatusLabel.Text = "Mastery: " .. m end
+	else
+		if AutoFarm.Config.Method == m then methodToggles[m].Set(true, true) end
+	end
+end
+	methodToggles["Fruit"] = CreateToggle(FarmingPage, "Mastery: Fruit", "Build mastery with Blox Fruit (skills Z X C V F)", function(v)
+	setMethod("Fruit", v)
+end)
+	methodToggles["Gun"] = CreateToggle(FarmingPage, "Mastery: Gun", "Shoot + skills (Z/X only)", function(v)
+	setMethod("Gun", v)
+end)
+methodToggles[AutoFarm.Config.Method].Set(true, true)
+
+CreateIslandDropdown(FarmingPage)
+CreateSkillDropdown(FarmingPage)
+-- ===================== SETTINGS: weapon picker + toggles =====================
+CreateWeaponDropdown(SettingsPage)
+
+local hakiToggle = CreateToggle(SettingsPage, "Auto Haki", "Automatically turn on Aura (Buso) on join/respawn", function(v)
+	AutoFarm.Config.AutoHaki = v
+	if _G.StatusLabel then _G.StatusLabel.Text = v and "Auto Haki ON" or "Auto Haki OFF" end
+end)
+hakiToggle.Set(AutoFarm.Config.AutoHaki, true)
+
+local m1Toggle = CreateToggle(SettingsPage, "Auto M1", "Auto attack: LeftClickRemote if fruit, register if melee", function(v)
+	AutoFarm.Config.AutoM1 = v
+	if _G.StatusLabel then _G.StatusLabel.Text = v and "Auto M1 ON" or "Auto M1 OFF" end
+end)
+m1Toggle.Set(AutoFarm.Config.AutoM1, true)
+
+-- ===================== AUTO TURN ON RACE V3/V4 (remote, khong dung VIM key) =====================
+-- source 3nn:4524 -> CommE ActivateAbility (V3 ability, fire moi 3s)
+local autoV3 = false
+local v3Toggle = CreateToggle(SettingsPage, "Auto Turn On V3", "Fire CommE ActivateAbility every 3s (turn on race V3 ability)", function(v)
+	autoV3 = v
+	if _G.StatusLabel then _G.StatusLabel.Text = v and "Race V3 ON" or "Race V3 OFF" end
+	if v then
+		task.spawn(function()
+			while autoV3 do
+				pcall(function()
+					game:GetService("ReplicatedStorage").Remotes.CommE:FireServer("ActivateAbility")
+				end)
+				task.wait(3)
+			end
+		end)
+	end
+end)
+v3Toggle.Set(false, true)
+
+-- source 3nn:4500 TurnOnV4 -> tool Awakening awaken remote
+local function turnOnV4()
+	local c = plr.Character
+	local e = c and c:FindFirstChild("RaceEnergy")
+	local tr = c and c:FindFirstChild("RaceTransformed")
+	if not e or e.Value < 1 or not tr or tr.Value then return end
+	local aw = plr.Backpack:FindFirstChild("Awakening") or c:FindFirstChild("Awakening")
+	if aw then
+		aw.RemoteFunction:InvokeServer(true)
+	end
+end
+local autoV4 = false
+local v4Toggle = CreateToggle(SettingsPage, "Auto Turn On V4", "Auto awaken race V4 when RaceEnergy is ready", function(v)
+	autoV4 = v
+	if _G.StatusLabel then _G.StatusLabel.Text = v and "Race V4 ON" or "Race V4 OFF" end
+	if v then
+		task.spawn(function()
+			while autoV4 do
+				pcall(turnOnV4)
+				task.wait(1)
+			end
+		end)
+	end
+end)
+v4Toggle.Set(false, true)
+
+-- ===================== REDEEM ALL CODES =====================
+-- source: message31:359 / 3nn:273 -> game.ReplicatedStorage.Remotes.Redeem:InvokeServer(code)
+-- list active T10/2026 (wiki codes + dexerto/digitalcitizen/driffle + pcgamesn 09-25). Gom ca 3 code Stat Reset.
+local REDEEM_CODES = {
+	"EASTEREXP", "SUB2GAMERROBOT_EXP1", "AXIORE", "BLUXXY", "BIGNEWS", "CHANDLER",
+	"ENYU_IS_PRO", "FUDD10", "FUDD10_V2", "JCWK", "KITTGAMING", "MAGICBUS",
+	"STARCODEHEO", "STRAWHATMAINE", "SUB2CAPTAINMAUI", "SUB2DAIGROCK", "SUB2FER999",
+	"SUB2NOOBMASTER123", "SUB2OFFICIALNOOBIE", "TANTAIGAMING", "THEGREATACE",
+	"1lostadmin", "PLEASEZAKINEEDTHIS",
+	"KITT_RESET", "SUB2GAMERROBOT_RESET1", "Sub2UncleKizaru",
+}
+
+local function CreateActionButton(parent, title, desc, onRun, btnLabel)
+	local holder = Instance.new("Frame")
+	holder.Size = UDim2.new(1, 0, 0, 58)
+	holder.BackgroundTransparency = 1
+	holder.BorderSizePixel = 0
+	holder.ZIndex = 12
+	holder.Parent = parent
+
+	local cardShadow = Instance.new("Frame")
+	cardShadow.Size = UDim2.new(1, 0, 1, 0)
+	cardShadow.Position = UDim2.new(0, 0, 0, 2)
+	cardShadow.BackgroundColor3 = C.Shadow
+	cardShadow.BackgroundTransparency = 0.88
+	cardShadow.BorderSizePixel = 0
+	cardShadow.ZIndex = 11
+	cardShadow.Parent = holder
+	Instance.new("UICorner", cardShadow).CornerRadius = UDim.new(0, 12)
+
+	local card = Instance.new("Frame")
+	card.Size = UDim2.new(1, 0, 1, 0)
+	card.BackgroundColor3 = C.RowBG
+	card.BackgroundTransparency = 0.95
+	card.BorderSizePixel = 0
+	card.ZIndex = 12
+	card.Parent = holder
+	Instance.new("UICorner", card).CornerRadius = UDim.new(0, 12)
+
+	local stroke = Instance.new("UIStroke", card)
+	stroke.Color = C.Stroke
+	stroke.Thickness = 1
+	stroke.Transparency = 0.86
+
+	local titleLbl = Instance.new("TextLabel")
+	titleLbl.Size = UDim2.new(1, -132, 0, 20)
+	titleLbl.Position = UDim2.new(0, 14, 0, 9)
+	titleLbl.BackgroundTransparency = 1
+	titleLbl.Text = title
+	titleLbl.TextColor3 = C.Text
+	titleLbl.Font = Enum.Font.GothamMedium
+	titleLbl.TextSize = 14
+	titleLbl.TextXAlignment = Enum.TextXAlignment.Left
+	titleLbl.ZIndex = 13
+	titleLbl.Parent = card
+
+	local descLbl = Instance.new("TextLabel")
+	descLbl.Size = UDim2.new(1, -132, 0, 16)
+	descLbl.Position = UDim2.new(0, 14, 0, 31)
+	descLbl.BackgroundTransparency = 1
+	descLbl.Text = desc
+	descLbl.TextColor3 = C.TextMuted
+	descLbl.Font = Enum.Font.Gotham
+	descLbl.TextSize = 12
+	descLbl.TextXAlignment = Enum.TextXAlignment.Left
+	descLbl.ZIndex = 13
+	descLbl.Parent = card
+
+	local btn = Instance.new("TextButton")
+	btn.Size = UDim2.new(0, 110, 0, 30)
+	btn.Position = UDim2.new(1, -120, 0.5, -15)
+	btn.BackgroundColor3 = C.BtnBG
+	btn.BackgroundTransparency = 0.15
+	btn.BorderSizePixel = 0
+	btn.Text = btnLabel or "Redeem All"
+	btn.TextColor3 = Color3.fromRGB(28, 40, 62)
+	btn.Font = Enum.Font.GothamMedium
+	btn.TextSize = 13
+	btn.ZIndex = 14
+	btn.Parent = card
+	Instance.new("UICorner", btn).CornerRadius = UDim.new(0, 8)
+	local btnStroke = Instance.new("UIStroke", btn)
+	btnStroke.Color = C.Stroke
+	btnStroke.Thickness = 1
+	btnStroke.Transparency = 0.75
+
+	btn.MouseEnter:Connect(function()
+		TweenService:Create(btn, TWEEN, {BackgroundTransparency = 0}):Play()
+	end)
+	btn.MouseLeave:Connect(function()
+		TweenService:Create(btn, TWEEN, {BackgroundTransparency = 0.15}):Play()
+	end)
+	btn.MouseButton1Click:Connect(function()
+		if onRun then onRun() end
+	end)
+
+	table.insert(pageCards[parent], {
+		Holder = holder, Card = card, CardShadow = cardShadow, Stroke = stroke,
+		Title = titleLbl, Desc = descLbl, Track = nil, TrackStroke = nil, Knob = nil, On = false,
+		Btn = btn, BtnStroke = btnStroke,
+	})
+
+	return {
+		Btn = btn,
+		SetStatus = function(t)
+			descLbl.Text = t
+		end,
+	}
+end
+
+local redeemBtn
+local redeeming = false
+local function runRedeem()
+	if redeeming then return end
+	redeeming = true
+	redeemBtn.Btn.Text = "..."
+	task.spawn(function()
+		local okN, badN = 0, 0
+		for i, code in ipairs(REDEEM_CODES) do
+			redeemBtn.SetStatus("Redeeming (" .. i .. "/" .. #REDEEM_CODES .. "): " .. code)
+			local ok, res = pcall(function()
+				return game.ReplicatedStorage.Remotes.Redeem:InvokeServer(code)
+			end)
+			local s = ok and tostring(res or "") or ""
+			if res == true or (s ~= "" and string.find(string.upper(s), "SUCC")) then
+				okN = okN + 1
+			else
+				badN = badN + 1
+			end
+			task.wait(0.2)
+		end
+		redeemBtn.SetStatus("Done: " .. okN .. " success, " .. badN .. " failed/already redeemed")
+		redeemBtn.Btn.Text = "Redeem All"
+		redeeming = false
+	end)
+end
+redeemBtn = CreateActionButton(SettingsPage, "Redeem All Codes", "Redeem all active codes (2x EXP, Beli, title)", runRedeem)
+
+-- ===================== MAX FPS (strip VFX + anti respawn) =====================
+local FPS_VFX = {
+	ParticleEmitter = true, Beam = true, Trail = true,
+	PointLight = true, SpotLight = true, Fire = true,
+	Smoke = true, Sparkles = true,
+}
+
+local fpsAnti = false
+local fpsConns = {}
+local fpsBtn
+local fpsAntiToggle
+
+local function fpsIsTarget(d)
+	return FPS_VFX[d.ClassName] == true or d:IsA("BillboardGui")
+end
+
+local function fpsStrip(root)
+	if not root then return end
+	for _, d in ipairs(root:GetDescendants()) do
+		if fpsIsTarget(d) then
+			pcall(function() d:Destroy() end)
+		end
+	end
+end
+
+local function fpsStripChar(char)
+	if not char then return end
+	task.defer(function()
+		pcall(fpsStrip, char)
+	end)
+end
+
+local function fpsBoostRun()
+	local n0 = 0
+	pcall(function()
+		for _, d in ipairs(workspace:GetDescendants()) do
+			if fpsIsTarget(d) then n0 = n0 + 1 end
+		end
+	end)
+	pcall(fpsStrip, workspace)
+	local RS = game.ReplicatedStorage
+	pcall(fpsStrip, RS:FindFirstChild("Assets"))
+	pcall(fpsStrip, RS:FindFirstChild("Controllers"))
+	pcall(function()
+		for _, c in ipairs(game.Lighting:GetChildren()) do
+			if c:IsA("PostEffect") or c:IsA("Atmosphere") then
+				pcall(function() c:Destroy() end)
+			end
+		end
+	end)
+	pcall(function()
+		workspace.WaterWaveSize = 0
+		workspace.WaterReflectance = 0
+	end)
+	return n0
+end
+
+local function fpsHookIfFirst()
+	if #fpsConns > 0 then return end
+	fpsConns[#fpsConns + 1] = workspace.DescendantAdded:Connect(function(d)
+		if fpsAnti and fpsIsTarget(d) then
+			task.defer(function() pcall(function() d:Destroy() end) end)
+		end
+	end)
+	local function hookPlayer(p)
+		p.CharacterAdded:Connect(function(char)
+			if fpsAnti then fpsStripChar(char) end
+		end)
+	end
+	for _, p in ipairs(game.Players:GetPlayers()) do
+		pcall(hookPlayer, p)
+	end
+	fpsConns[#fpsConns + 1] = game.Players.PlayerAdded:Connect(hookPlayer)
+	pcall(hookPlayer, game.Players.LocalPlayer)
+end
+
+fpsBtn = CreateActionButton(SettingsPage, "Max FPS (strip VFX)", "Xoa het VFX/PostFX/billboard + hook chong respawn. Rejoin de hoi", function()
+	fpsBtn.Btn.Text = "..."
+	fpsBtn.SetStatus("Dang strip VFX ...")
+	task.spawn(function()
+		local n = fpsBoostRun()
+		fpsHookIfFirst()
+		fpsAnti = true
+		fpsAntiToggle.Set(true, true)
+		for _, p in ipairs(game.Players:GetPlayers()) do
+			pcall(function() fpsStripChar(p.Character) end)
+		end
+		fpsBtn.Btn.Text = "Max FPS"
+		fpsBtn.SetStatus("Da xoa " .. tostring(n) .. " object + anti-respawn ON (rejoin de hoi)")
+	end)
+end, "Enable")
+
+fpsAntiToggle = CreateToggle(SettingsPage, "Anti Effect Respawn", "Hook tu xoa VFX/billboard moi sinh ra (bat sau khi nhan Max FPS)", function(v)
+	fpsAnti = v
+	if v and #fpsConns == 0 then
+		fpsBtn.SetStatus("Nhan Max FPS truoc de strip lan dau + setup hook")
+	end
+end)
+
+-- ===================== MAX FPS PRO (stealth + sweep + flatten) =====================
+local fpsStealthOn = false
+local fpsUiOff = false
+
+local function fpsStealthModel(model)
+	if not model then return end
+	pcall(function()
+		for _, d in ipairs(model:GetDescendants()) do
+			local cn = d.ClassName
+			if cn == "Accessory" or d:IsA("Clothing") or d:IsA("ShirtGraphic") or d:IsA("ForceField") then
+				pcall(function() d:Destroy() end)
+			elseif d:IsA("BasePart") then
+				pcall(function()
+					d.Transparency = 1
+					d.LocalTransparencyModifier = 1
+				end)
+			elseif d:IsA("Decal") or d:IsA("Texture") or cn == "ParticleEmitter" or cn == "Trail"
+				or cn == "Beam" or cn == "Sound" or cn == "Highlight" or d:IsA("BillboardGui")
+				or cn == "PointLight" or cn == "SpotLight" then
+				pcall(function() d:Destroy() end)
+			elseif d:IsA("Animator") then
+				pcall(function() d:Destroy() end)
+			end
+		end
+	end)
+end
+
+local function fpsStealthAll()
+	for _, p in ipairs(game.Players:GetPlayers()) do
+		if p ~= plr then
+			pcall(fpsStealthModel, p.Character)
+		end
+	end
+	for _, folderName in ipairs({ "Enemies", "NPCs", "SeaEvents", "SeaBeasts", "Boats" }) do
+		local f = workspace:FindFirstChild(folderName)
+		if f then
+			for _, c in ipairs(f:GetChildren()) do
+				pcall(fpsStealthModel, c)
+			end
+		end
+	end
+end
+
+local function fpsStripExtras()
+	pcall(function()
+		for _, d in ipairs(workspace:GetDescendants()) do
+			local cn = d.ClassName
+			if cn == "Sound" or cn == "Highlight" or d:IsA("BillboardGui") or d:IsA("Decal")
+				or d:IsA("Texture") or cn == "ParticleEmitter" or cn == "Beam" or cn == "Trail" then
+				pcall(function() d:Destroy() end)
+			end
+		end
+	end)
+end
+
+local function fpsFlattenMap()
+	pcall(function()
+		local map = workspace:FindFirstChild("Map")
+		if map then
+			for _, d in ipairs(map:GetDescendants()) do
+				if d:IsA("BasePart") then
+					pcall(function() d.Material = Enum.Material.SmoothPlastic end)
+				elseif d:IsA("Decal") or d:IsA("Texture") then
+					pcall(function() d:Destroy() end)
+				end
+			end
+		end
+	end)
+	pcall(function()
+		game.Lighting.EnvironmentDiffuseScale = 0
+		game.Lighting.EnvironmentSpecularScale = 0
+		settings().Rendering.QualityLevel = Enum.QualityLevel.Level01
+	end)
+end
+
+local function fpsHideGameUI()
+	pcall(function()
+		local main = plr.PlayerGui:FindFirstChild("Main")
+		if main and main.Enabled then main.Enabled = false end
+	end)
+end
+
+-- hooks luon cai, co flag moi chay
+local function stealthHookPlayer(p)
+	p.CharacterAdded:Connect(function(char)
+		if fpsStealthOn then
+			task.defer(function()
+				task.wait(0.8)
+				pcall(fpsStealthModel, char)
+			end)
+		end
+	end)
+end
+for _, p in ipairs(game.Players:GetPlayers()) do
+	pcall(stealthHookPlayer, p)
+end
+game.Players.PlayerAdded:Connect(stealthHookPlayer)
+
+local function stealthHookFolder(name)
+	local f = workspace:FindFirstChild(name)
+	if f then
+		f.ChildAdded:Connect(function(m)
+			if fpsStealthOn then
+				task.defer(function()
+					task.wait(0.5)
+					pcall(fpsStealthModel, m)
+				end)
+			end
+		end)
+	end
+end
+for _, name in ipairs({ "Enemies", "NPCs", "SeaEvents", "SeaBeasts", "Boats" }) do
+	pcall(stealthHookFolder, name)
+end
+
+local fpsProBtn
+fpsProBtn = CreateActionButton(SettingsPage, "Max FPS Pro", "Flatten map + stealth mob/player + env=0. Manh hon Max FPS", function()
+	fpsProBtn.Btn.Text = "..."
+	fpsProBtn.SetStatus("Dang trien khai ...")
+	task.spawn(function()
+		pcall(fpsFlattenMap)
+		pcall(fpsStealthAll)
+		pcall(fpsStripExtras)
+		fpsProBtn.Btn.Text = "Max FPS Pro"
+		fpsProBtn.SetStatus("Xong. Bat Stealth Loop + Hide Game UI de giu hieu qua")
+	end)
+end, "Run")
+
+CreateToggle(SettingsPage, "FPS: Stealth Loop", "Moi 5s: an mob/player + xoa VFX/decals/sound/billboard moi", function(v)
+	fpsStealthOn = v
+	if v then
+		task.spawn(function()
+			while fpsStealthOn and ScreenGui and ScreenGui.Parent do
+				pcall(fpsStealthAll)
+				pcall(fpsStripExtras)
+				if fpsUiOff then fpsHideGameUI() end
+				task.wait(5)
+			end
+		end)
+	end
+end)
+
+CreateToggle(SettingsPage, "FPS: Hide Game UI", "Tat UI game (PlayerGui.Main) - chi giu hub. Rejoin de hoi", function(v)
+	fpsUiOff = v
+	if v then
+		fpsHideGameUI()
+	else
+		pcall(function()
+			local main = plr.PlayerGui:FindFirstChild("Main")
+			if main then main.Enabled = true end
+		end)
+	end
+end)
+-- ===================== AUTO FARM PAGE (BananaCat farming modules) =====================
+local Farm2Page = CreatePage("AutoFarm")
+
+local function CreatePickDropdown(parent, title, items, initial, onPick)
+	local current = initial or (items and items[1]) or ""
+	local holder = Instance.new("Frame")
+	holder.Size = UDim2.new(1, 0, 0, 48)
+	holder.BackgroundTransparency = 1
+	holder.ClipsDescendants = false
+	holder.ZIndex = 12
+	holder.Parent = parent
+
+	local cardShadow = Instance.new("Frame")
+	cardShadow.Size = UDim2.new(1, 0, 1, 0)
+	cardShadow.Position = UDim2.new(0, 0, 0, 2)
+	cardShadow.BackgroundColor3 = C.Shadow
+	cardShadow.BackgroundTransparency = 0.88
+	cardShadow.BorderSizePixel = 0
+	cardShadow.ZIndex = 11
+	cardShadow.Parent = holder
+	Instance.new("UICorner", cardShadow).CornerRadius = UDim.new(0, 12)
+
+	local card = Instance.new("Frame")
+	card.Size = UDim2.new(1, 0, 1, 0)
+	card.BackgroundColor3 = C.RowBG
+	card.BackgroundTransparency = 0.95
+	card.BorderSizePixel = 0
+	card.ZIndex = 12
+	card.Parent = holder
+	Instance.new("UICorner", card).CornerRadius = UDim.new(0, 12)
+
+	local stroke = Instance.new("UIStroke", card)
+	stroke.Color = C.Stroke
+	stroke.Thickness = 1
+	stroke.Transparency = 0.86
+
+	local titleLbl = Instance.new("TextLabel")
+	titleLbl.Size = UDim2.new(1, -20, 0, 18)
+	titleLbl.Position = UDim2.new(0, 14, 0, 6)
+	titleLbl.BackgroundTransparency = 1
+	titleLbl.Text = title
+	titleLbl.TextColor3 = C.Text
+	titleLbl.Font = Enum.Font.GothamMedium
+	titleLbl.TextSize = 13
+	titleLbl.TextXAlignment = Enum.TextXAlignment.Left
+	titleLbl.ZIndex = 13
+	titleLbl.Parent = card
+
+	local displayBtn = Instance.new("TextButton")
+	displayBtn.Size = UDim2.new(1, -28, 0, 24)
+	displayBtn.Position = UDim2.new(0, 14, 0, 26)
+	displayBtn.BackgroundColor3 = C.Glass
+	displayBtn.BackgroundTransparency = 0.3
+	displayBtn.Text = ""
+	displayBtn.Font = Enum.Font.Gotham
+	displayBtn.TextSize = 12
+	displayBtn.TextColor3 = C.Text
+	displayBtn.TextXAlignment = Enum.TextXAlignment.Left
+	displayBtn.ZIndex = 13
+	displayBtn.Parent = card
+	Instance.new("UICorner", displayBtn).CornerRadius = UDim.new(0, 6)
+
+	local displayLabel = Instance.new("TextLabel")
+	displayLabel.Size = UDim2.new(1, -24, 1, 0)
+	displayLabel.Position = UDim2.new(0, 10, 0, 0)
+	displayLabel.BackgroundTransparency = 1
+	displayLabel.Text = current
+	displayLabel.TextColor3 = C.Text
+	displayLabel.Font = Enum.Font.Gotham
+	displayLabel.TextSize = 12
+	displayLabel.TextXAlignment = Enum.TextXAlignment.Left
+	displayLabel.TextTruncate = Enum.TextTruncate.AtEnd
+	displayLabel.ZIndex = 14
+	displayLabel.Parent = displayBtn
+
+	local arrow = Instance.new("TextLabel")
+	arrow.Size = UDim2.new(0, 16, 0, 16)
+	arrow.Position = UDim2.new(1, -22, 0.5, -8)
+	arrow.BackgroundTransparency = 1
+	arrow.Text = "v"
+	arrow.TextColor3 = C.TextMuted
+	arrow.Font = Enum.Font.GothamBold
+	arrow.TextSize = 10
+	arrow.ZIndex = 14
+	arrow.Parent = displayBtn
+
+	local expanded = false
+	local ITEM_H = 32
+	local MAX_VISIBLE = 5
+	local DROP_H = MAX_VISIBLE * ITEM_H + 8
+
+	local dropFrame = Instance.new("Frame")
+	dropFrame.Size = UDim2.new(1, -28, 0, DROP_H)
+	dropFrame.Position = UDim2.new(0, 14, 0, 54)
+	dropFrame.BackgroundColor3 = C.Glass
+	dropFrame.BackgroundTransparency = 0.15
+	dropFrame.BorderSizePixel = 0
+	dropFrame.ClipsDescendants = true
+	dropFrame.Visible = false
+	dropFrame.ZIndex = 50
+	dropFrame.Parent = card
+	Instance.new("UICorner", dropFrame).CornerRadius = UDim.new(0, 8)
+
+	local scroll = Instance.new("ScrollingFrame")
+	scroll.Size = UDim2.new(1, 0, 1, 0)
+	scroll.BackgroundTransparency = 1
+	scroll.BorderSizePixel = 0
+	scroll.ScrollBarThickness = 3
+	scroll.ScrollBarImageColor3 = C.Scroll
+	scroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+	scroll.ZIndex = 51
+	scroll.Parent = dropFrame
+	Instance.new("UIPadding", scroll).PaddingTop = UDim.new(0, 4)
+	Instance.new("UIListLayout", scroll).Padding = UDim.new(0, 2)
+
+	local function updateDisplay()
+		displayLabel.Text = current
+	end
+
+	local toggleDropdown
+	local rows = {}
+	local ITEM_BG_ON = Color3.fromRGB(102, 199, 176)
+	local ITEM_BG_OFF = Color3.fromRGB(255, 255, 255)
+
+	local function refreshRows()
+		for _, r in ipairs(rows) do
+			local sel = (r.Key == current)
+			r.Item.BackgroundColor3 = sel and ITEM_BG_ON or ITEM_BG_OFF
+			r.Item.BackgroundTransparency = sel and 0.85 or 0.95
+			r.Checkbox.BackgroundColor3 = sel and C.TrackOn or C.TrackOff
+			r.Check.Text = sel and "+" or ""
+		end
+	end
+
+	if #items == 0 then items = { "(none)" } end
+	for i, opt in ipairs(items) do
+		local on = (opt == current)
+		local item = Instance.new("Frame")
+		item.Size = UDim2.new(1, 0, 0, ITEM_H)
+		item.LayoutOrder = i
+		item.BackgroundColor3 = on and ITEM_BG_ON or ITEM_BG_OFF
+		item.BackgroundTransparency = on and 0.85 or 0.95
+		item.BorderSizePixel = 0
+		item.ZIndex = 52
+		item.Parent = scroll
+		Instance.new("UICorner", item).CornerRadius = UDim.new(0, 6)
+
+		local checkbox = Instance.new("Frame")
+		checkbox.Size = UDim2.new(0, 18, 0, 18)
+		checkbox.Position = UDim2.new(0, 10, 0.5, -9)
+		checkbox.BackgroundColor3 = on and C.TrackOn or C.TrackOff
+		checkbox.BorderSizePixel = 0
+		checkbox.ZIndex = 53
+		checkbox.Parent = item
+		Instance.new("UICorner", checkbox).CornerRadius = UDim.new(0, 4)
+
+		local check = Instance.new("TextLabel")
+		check.Size = UDim2.new(1, 0, 1, 0)
+		check.BackgroundTransparency = 1
+		check.Text = on and "+" or ""
+		check.TextColor3 = Color3.new(1, 1, 1)
+		check.Font = Enum.Font.GothamBold
+		check.TextSize = 12
+		check.ZIndex = 54
+		check.Parent = checkbox
+
+		local label = Instance.new("TextLabel")
+		label.Size = UDim2.new(1, -40, 1, 0)
+		label.Position = UDim2.new(0, 36, 0, 0)
+		label.BackgroundTransparency = 1
+		label.Text = opt
+		label.TextColor3 = C.Text
+		label.Font = Enum.Font.GothamMedium
+		label.TextSize = 13
+		label.TextXAlignment = Enum.TextXAlignment.Left
+		label.ZIndex = 53
+		label.Parent = item
+
+		local hitBtn = Instance.new("TextButton")
+		hitBtn.Size = UDim2.new(1, 0, 1, 0)
+		hitBtn.BackgroundTransparency = 1
+		hitBtn.Text = ""
+		hitBtn.ZIndex = 55
+		hitBtn.Parent = item
+
+		hitBtn.MouseButton1Click:Connect(function()
+			if opt ~= "(none)" then
+				current = opt
+				refreshRows()
+				updateDisplay()
+				pcall(function() onPick(opt) end)
+				if _G.StatusLabel then _G.StatusLabel.Text = title .. ": " .. opt end
+			end
+			if expanded then toggleDropdown() end
+		end)
+
+		rows[#rows + 1] = { Item = item, Checkbox = checkbox, Check = check, Key = opt }
+	end
+
+	toggleDropdown = function()
+		expanded = not expanded
+		dropFrame.Visible = expanded
+		arrow.Text = expanded and "^" or "v"
+		if expanded then
+			card.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+			holder.Size = UDim2.new(1, 0, 0, 48 + DROP_H + 8)
+		else
+			card.Size = UDim2.new(1, 0, 1, 0)
+			holder.Size = UDim2.new(1, 0, 0, 48)
+		end
+	end
+
+	displayBtn.MouseButton1Click:Connect(toggleDropdown)
+
+	if pageCards[parent] then
+		table.insert(pageCards[parent], {
+			Holder = holder, Card = card, CardShadow = cardShadow, Stroke = stroke, Title = titleLbl, Desc = nil,
+			Track = nil, TrackStroke = nil, Knob = nil, On = false,
+			Display = displayBtn, DisplayLabel = displayLabel, Arrow = arrow
+		})
+	end
+	return holder
+end
+
+local okF2, errF2 = pcall(function()
+
+-- ===== Auto Elite =====
+local aeToggle = CreateToggle(Farm2Page, "Auto Elite Hunter", "Find + kill elite (Diablo/Urban/Deandre/Tyrant) in RS + world", function(v)
+	if v then _G.AutoElite.Start() else _G.AutoElite.Stop() end
+end)
+FARM2_TOGGLES["AutoElite"] = aeToggle
+
+CreateToggle(Farm2Page, "Elite: Hop If No Quest", "Server hop when Elite Hunter has no quest for you", function(v)
+	_G.AutoElite.Config.Hop = v
+end)
+
+-- ===== Fishing =====
+local fishToggle = CreateToggle(Farm2Page, "Auto Fishing", "Equip rod, cast, wait and catch automatically", function(v)
+	if v then _G.AutoFishing.Start() else _G.AutoFishing.Stop() end
+end)
+FARM2_TOGGLES["AutoFishing"] = fishToggle
+
+local fishReelToggle = CreateToggle(Farm2Page, "Fishing: Change Reel", "Auto pick the reel size during the minigame", function(v)
+	_G.AutoFishing.Config.ChangeReel = v
+end)
+fishReelToggle.Set(true, true)
+
+CreateToggle(Farm2Page, "Fishing: Auto Spot", "Move to a better spot when the cast misses water", function(v)
+	_G.AutoFishing.Config.AutoSpot = v
+end)
+
+-- ===== Chest =====
+local chestToggle = CreateToggle(Farm2Page, "Auto Chest", "Teleport to the nearest chests", function(v)
+	if v then _G.AutoChest.Start() else _G.AutoChest.Stop() end
+end)
+FARM2_TOGGLES["AutoChest"] = chestToggle
+
+local chestStopToggle = CreateToggle(Farm2Page, "Chest: Stop If Has Item", "Stop after picking a special chest item", function(v)
+	_G.AutoChest.Config.StopIfHasItem = v
+end)
+chestStopToggle.Set(true, true)
+
+-- ===== Observation (Haki V1) =====
+local obsToggle = CreateToggle(Farm2Page, "Farm Observation", "Train Observation Haki on Marine mobs", function(v)
+	if v then _G.FarmObservation.Start() else _G.FarmObservation.Stop() end
+end)
+FARM2_TOGGLES["FarmObservation"] = obsToggle
+
+CreateToggle(Farm2Page, "Observation: Hop Server", "Server hop when no Observation targets are found", function(v)
+	_G.FarmObservation.Config.Hop = v
+end)
+
+hubFarmStopped = function()
+	for _, t in pairs(modeToggles) do
+		if t.On and t.Set then t.Set(false, true) end
+	end
+end
+end)
+if not okF2 then warn("[HUB] Auto Farm page build failed: " .. tostring(errF2)) end
+-- ===================== RAID PAGE (BananaCat AutoRaid) =====================
+local RaidPage = CreatePage("Raid")
+local okR2, errR2 = pcall(function()
+
+local arToggle = CreateToggle(RaidPage, "Auto Raid", "Buy chip, summon the altar and clear raid islands 5..1", function(v)
+	if v then _G.AutoRaid.Start() else _G.AutoRaid.Stop() end
+end)
+FARM2_TOGGLES["AutoRaid"] = arToggle
+
+local arBuyToggle = CreateToggle(RaidPage, "Raid: Auto Buy Chip", "Buy the raid chip with Beli when you do not have one", function(v)
+	_G.AutoRaid.Config.AutoBuy = v
+end)
+arBuyToggle.Set(true, true)
+
+CreateToggle(RaidPage, "Raid: Buy Chip With Fruit", "Pay with a stored fruit under 1M Beli when Beli cannot buy the chip", function(v)
+	_G.AutoRaid.Config.BuyChipWithFruit = v
+end)
+
+CreatePickDropdown(RaidPage, "Raid: Chip Element", { "Flame", "Ice", "Quake", "Light", "Dark", "String", "Rubber", "Magma", "Human", "Dragon" }, (_G.AutoRaid and _G.AutoRaid.Config.Chip) or "Dark", function(v)
+	if _G.AutoRaid then _G.AutoRaid.Config.Chip = v end
+end)
+
+end)
+if not okR2 then warn("[HUB] Raid page build failed: " .. tostring(errR2)) end
+-- ===================== DEVIL FRUIT PAGE (BananaCat DevilFruit + Stock/Gacha/Store) =====================
+local FruitPage = CreatePage("Fruit")
+local okP2, errP2 = pcall(function()
+
+local dfToggle = CreateToggle(FruitPage, "Auto Devil Fruit", "Store / teleport to spawned devil fruits", function(v)
+	if v then _G.DevilFruit.Start() else _G.DevilFruit.Stop() end
+end)
+FARM2_TOGGLES["DevilFruit"] = dfToggle
+
+local dfStoreToggle = CreateToggle(FruitPage, "Fruit: Auto Store", "Store spawned fruits into inventory", function(v)
+	_G.DevilFruit.Config.Store = v
+end)
+dfStoreToggle.Set(true, true)
+
+local dfTpToggle = CreateToggle(FruitPage, "Fruit: Teleport To Fruit", "Fly to the spawned fruit in the world", function(v)
+	_G.DevilFruit.Config.TeleportFruit = v
+end)
+dfTpToggle.Set(true, true)
+
+CreateToggle(FruitPage, "Fruit: Hop If No Fruit", "Server hop when no fruit is found", function(v)
+	_G.DevilFruit.Config.HopIfNoFruit = v
+end)
+
+-- ===================== FRUIT DEALER STOCK (nut bam -> UI stock) =====================
+local RS = game.ReplicatedStorage
+local CommF_ = RS.Remotes.CommF_
+
+local function fmtBeli(n)
+	n = tonumber(n) or 0
+	if n >= 1000000 then return string.format("%.1fM", n / 1000000) end
+	if n >= 1000 then return string.format("%.0fk", n / 1000) end
+	return tostring(math.floor(n))
+end
+
+local function restockLeft(interval)
+	local rem = math.ceil(os.time() / interval) * interval - os.time()
+	local h = math.floor(rem / 3600)
+	local m = math.floor(rem / 60) % 60
+	if h > 0 then return string.format("%dh%02dm", h, m) end
+	return string.format("%dm%02ds", m, math.floor(rem % 60))
+end
+
+local stockHolder = Instance.new("Frame")
+stockHolder.Size = UDim2.new(1, 0, 0, 48)
+stockHolder.BackgroundTransparency = 1
+stockHolder.BorderSizePixel = 0
+stockHolder.ClipsDescendants = false
+stockHolder.ZIndex = 12
+stockHolder.Parent = FruitPage
+
+local stockShadow = Instance.new("Frame")
+stockShadow.Size = UDim2.new(1, 0, 1, 0)
+stockShadow.Position = UDim2.new(0, 0, 0, 2)
+stockShadow.BackgroundColor3 = C.Shadow
+stockShadow.BackgroundTransparency = 0.88
+stockShadow.BorderSizePixel = 0
+stockShadow.ZIndex = 11
+stockShadow.Parent = stockHolder
+Instance.new("UICorner", stockShadow).CornerRadius = UDim.new(0, 12)
+
+local stockCard = Instance.new("Frame")
+stockCard.Size = UDim2.new(1, 0, 1, 0)
+stockCard.BackgroundColor3 = C.RowBG
+stockCard.BackgroundTransparency = 0.95
+stockCard.BorderSizePixel = 0
+stockCard.ZIndex = 12
+stockCard.Parent = stockHolder
+Instance.new("UICorner", stockCard).CornerRadius = UDim.new(0, 12)
+
+local stockStroke = Instance.new("UIStroke", stockCard)
+stockStroke.Color = C.Stroke
+stockStroke.Thickness = 1
+stockStroke.Transparency = 0.86
+
+local stockTitle = Instance.new("TextLabel")
+stockTitle.Size = UDim2.new(1, -20, 0, 18)
+stockTitle.Position = UDim2.new(0, 14, 0, 6)
+stockTitle.BackgroundTransparency = 1
+stockTitle.Text = "Fruit Dealer Stock"
+stockTitle.TextColor3 = C.Text
+stockTitle.Font = Enum.Font.GothamMedium
+stockTitle.TextSize = 13
+stockTitle.TextXAlignment = Enum.TextXAlignment.Left
+stockTitle.ZIndex = 13
+stockTitle.Parent = stockCard
+
+local stockBtn = Instance.new("TextButton")
+stockBtn.Size = UDim2.new(1, -28, 0, 24)
+stockBtn.Position = UDim2.new(0, 14, 0, 26)
+stockBtn.BackgroundColor3 = C.Glass
+stockBtn.BackgroundTransparency = 0.3
+stockBtn.Text = ""
+stockBtn.Font = Enum.Font.Gotham
+stockBtn.TextSize = 12
+stockBtn.TextColor3 = C.Text
+stockBtn.TextXAlignment = Enum.TextXAlignment.Left
+stockBtn.ZIndex = 13
+stockBtn.Parent = stockCard
+Instance.new("UICorner", stockBtn).CornerRadius = UDim.new(0, 6)
+
+local stockBtnLabel = Instance.new("TextLabel")
+stockBtnLabel.Size = UDim2.new(1, -24, 1, 0)
+stockBtnLabel.Position = UDim2.new(0, 10, 0, 0)
+stockBtnLabel.BackgroundTransparency = 1
+stockBtnLabel.Text = "  Tap to open stock"
+stockBtnLabel.TextColor3 = C.Text
+stockBtnLabel.Font = Enum.Font.Gotham
+stockBtnLabel.TextSize = 12
+stockBtnLabel.TextXAlignment = Enum.TextXAlignment.Left
+stockBtnLabel.TextTruncate = Enum.TextTruncate.AtEnd
+stockBtnLabel.ZIndex = 14
+stockBtnLabel.Parent = stockBtn
+
+local stockArrow = Instance.new("TextLabel")
+stockArrow.Size = UDim2.new(0, 16, 0, 16)
+stockArrow.Position = UDim2.new(1, -22, 0.5, -8)
+stockArrow.BackgroundTransparency = 1
+stockArrow.Text = "v"
+stockArrow.TextColor3 = C.TextMuted
+stockArrow.Font = Enum.Font.GothamBold
+stockArrow.TextSize = 10
+stockArrow.ZIndex = 14
+stockArrow.Parent = stockBtn
+
+local stockDrop = Instance.new("Frame")
+stockDrop.Size = UDim2.new(1, -28, 0, 296)
+stockDrop.Position = UDim2.new(0, 14, 0, 54)
+stockDrop.BackgroundColor3 = C.Glass
+stockDrop.BackgroundTransparency = 0.15
+stockDrop.BorderSizePixel = 0
+stockDrop.ClipsDescendants = true
+stockDrop.Visible = false
+stockDrop.ZIndex = 50
+stockDrop.Parent = stockCard
+Instance.new("UICorner", stockDrop).CornerRadius = UDim.new(0, 8)
+
+local stockScroll = Instance.new("ScrollingFrame")
+stockScroll.Size = UDim2.new(1, 0, 1, 0)
+stockScroll.BackgroundTransparency = 1
+stockScroll.BorderSizePixel = 0
+stockScroll.ScrollBarThickness = 3
+stockScroll.ScrollBarImageColor3 = C.Scroll
+stockScroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+stockScroll.CanvasSize = UDim2.new(0, 0, 0, 0)
+stockScroll.ZIndex = 51
+stockScroll.Parent = stockDrop
+Instance.new("UIPadding", stockScroll).PaddingTop = UDim.new(0, 4)
+local stockLayout = Instance.new("UIListLayout", stockScroll)
+stockLayout.Padding = UDim.new(0, 2)
+stockLayout.SortOrder = Enum.SortOrder.LayoutOrder
+
+local stockOpen = false
+local stockRowOrder = 0
+
+local function addStockRow(text, isHeader)
+	stockRowOrder = stockRowOrder + 1
+	local lbl = Instance.new("TextLabel")
+	lbl.Size = UDim2.new(1, -8, 0, isHeader and 24 or 20)
+	lbl.LayoutOrder = stockRowOrder
+	lbl.BackgroundTransparency = 1
+	lbl.Text = (isHeader and "  " or "      ") .. text
+	lbl.TextColor3 = isHeader and C.Text or C.TextMuted
+	lbl.Font = isHeader and Enum.Font.GothamMedium or Enum.Font.Gotham
+	lbl.TextSize = isHeader and 13 or 12
+	lbl.TextXAlignment = Enum.TextXAlignment.Left
+	lbl.TextTruncate = Enum.TextTruncate.AtEnd
+	lbl.ZIndex = 52
+	lbl.Parent = stockScroll
+end
+
+local function clearStockRows()
+	for _, ch in ipairs(stockScroll:GetChildren()) do
+		if ch:IsA("TextLabel") then ch:Destroy() end
+	end
+end
+
+local function refreshStock()
+	stockRowOrder = 0
+	clearStockRows()
+	local okN, stockN = pcall(function() return CommF_:InvokeServer("GetFruits", false) end)
+	local okA, stockA = pcall(function() return CommF_:InvokeServer("GetFruits", true) end)
+	local function addSection(name, ok, stock, interval)
+		if not ok or type(stock) ~= "table" then
+			addStockRow(name .. ": loi ket noi server", true)
+			return
+		end
+		local sale = {}
+		for _, f in pairs(stock) do
+			if type(f) == "table" and f.OnSale then sale[#sale + 1] = f end
+		end
+		table.sort(sale, function(a, b) return (tonumber(a.Price) or 0) < (tonumber(b.Price) or 0) end)
+		addStockRow(string.format("%s - ban %d - restock sau %s", name, #sale, restockLeft(interval)), true)
+		if #sale == 0 then
+			addStockRow("(khong co fruit nao dang ban)", false)
+		else
+			for _, f in ipairs(sale) do
+				addStockRow(string.format("%s - $%s", tostring(f.Name), fmtBeli(f.Price)), false)
+			end
+		end
+	end
+	addSection("NORMAL (4h)", okN, stockN, 14400)
+	addSection("ADVANCED (2h)", okA, stockA, 7200)
+end
+
+local function setStockOpen(v)
+	stockOpen = v
+	stockDrop.Visible = v
+	stockBtnLabel.Text = v and "  Tap to close" or "  Tap to open stock"
+	if v then
+		task.spawn(function()
+			while stockOpen and ScreenGui and ScreenGui.Parent do
+				local ok = pcall(refreshStock)
+				if not ok then
+					clearStockRows()
+					addStockRow("Loi khi load stock", true)
+				end
+				task.wait(5)
+			end
+		end)
+	end
+end
+
+stockBtn.MouseButton1Click:Connect(function()
+	setStockOpen(not stockOpen)
+end)
+
+table.insert(pageCards[FruitPage], {
+	Holder = stockHolder, Card = stockCard, CardShadow = stockShadow, Stroke = stockStroke, Title = stockTitle,
+})
+
+-- ===================== GACHA (1 nut goi roll + auto roll) =====================
+local GachaBoxName = "GachaData"
+local GachaRF = nil
+pcall(function()
+	GachaRF = require(RS.Modules.Net):RemoteFunction("GachaNetworkRF")
+end)
+
+local gachaBusy = false
+local gachaAuto = false
+local gachaBtn
+local gachaAutoToggle = nil
+
+local function gachaStatus(msg)
+	if gachaBtn then gachaBtn.SetStatus(msg) end
+end
+
+local function gachaInvoke(context)
+	if not GachaRF then error("GachaRF khong load duoc") end
+	return GachaRF:InvokeServer({ Context = context, BoxName = GachaBoxName })
+end
+
+local function gachaRollOnce()
+	if not GachaRF then
+		gachaStatus("GachaRF khong load duoc")
+		return 0
+	end
+	if gachaBusy then return 2 end
+	gachaBusy = true
+	local okC, res = pcall(gachaInvoke, "Check")
+	if not okC or type(res) ~= "table" then
+		gachaStatus("Gacha check loi: " .. tostring(res))
+		gachaBusy = false
+		return 3
+	end
+	local isDisabled = res.Status == "GachaDisabled"
+		or (type(res.ErrorMessage) == "string" and string.find(string.lower(res.ErrorMessage), "disabled", 1, true) ~= nil)
+	if isDisabled then
+		gachaStatus("Gacha dang TAT (server chua mo event)")
+		gachaAuto = false
+		if gachaAutoToggle then gachaAutoToggle.Set(false, true) end
+		gachaBusy = false
+		return 0
+	end
+	if type(res.Cooldown) == "table" and res.Cooldown.TimeEnds then
+		local waitS = math.max(1, (tonumber(res.Cooldown.TimeEnds) or 0) - os.time())
+		gachaStatus("Cooldown, doi " .. waitS .. "s")
+		gachaBusy = false
+		return math.min(waitS, 120)
+	end
+	if res.RequirementsMet == false then
+		local need, have = "?", "?"
+		if type(res.Price) == "table" then
+			need = tostring(res.Price.DisplayName or "token") .. " x" .. tostring(res.Price.Value or "?")
+			have = tostring(res.Price.Current or 0)
+		end
+		if type(res.Requirements) == "table" then
+			local k, v = next(res.Requirements)
+			if k ~= nil then need = tostring(k) .. " x" .. tostring(v) end
+		end
+		if type(res.CurrentCounts) == "table" then
+			local k, v = next(res.CurrentCounts)
+			if k ~= nil then have = tostring(k) .. " x" .. tostring(v) end
+		end
+		gachaStatus("Thieu " .. need .. " (hien co " .. have .. ")")
+		gachaAuto = false
+		if gachaAutoToggle then gachaAutoToggle.Set(false, true) end
+		gachaBusy = false
+		return 0
+	end
+	local okP, res2 = pcall(gachaInvoke, "Purchase")
+	if not okP or type(res2) ~= "table" then
+		gachaStatus("Gacha purchase loi: " .. tostring(res2))
+		gachaBusy = false
+		return 3
+	end
+	if res2.Status == "Success" then
+		local itemName = "?"
+		if type(res2.Item) == "table" then
+			itemName = tostring(res2.Item.Name or res2.Item.Id or "?")
+		end
+		gachaStatus("ROLL THANH CONG: " .. itemName)
+	else
+		gachaStatus("Roll loi: " .. tostring(res2.Status))
+		if res2.Status == "CannotAfford" or res2.Status == "GachaDisabled" then
+			gachaAuto = false
+			if gachaAutoToggle then gachaAutoToggle.Set(false, true) end
+			gachaBusy = false
+			return 0
+		end
+	end
+	gachaBusy = false
+	return 2
+end
+
+gachaBtn = CreateActionButton(FruitPage, "Gacha x1", "Roll once from box GachaData (nhan khi muon gacha)", function()
+	gachaRollOnce()
+end, "Roll x1")
+
+gachaAutoToggle = CreateToggle(FruitPage, "Gacha: Auto Roll", "Tu roll lien tuc khi con token, dung khi het/ bi tat", function(v)
+	gachaAuto = v
+	if v then
+		task.spawn(function()
+			while gachaAuto and ScreenGui and ScreenGui.Parent do
+				local w = gachaRollOnce()
+				task.wait(math.max(w, 1))
+			end
+		end)
+	end
+end)
+
+-- ===================== STORE FRUIT (gui trai vao kho cho khong bi mat) =====================
+local function getHeldFruitTool()
+	local c = plr.Character
+	local t = c and c:FindFirstChildOfClass("Tool")
+	if not t or t.ToolTip ~= "Blox Fruit" then return nil end
+	return t
+end
+
+local function storeHeldFruit(t)
+	local original = t:GetAttribute("OriginalName") or t.Name
+	local ok, res = pcall(function()
+		return CommF_:InvokeServer("StoreFruit", original, t)
+	end)
+	if not ok then return false, "Loi ket noi: " .. tostring(res) end
+	if res == true then return true, nil end
+	if type(res) == "number" then
+		return false, "Storage DAY (capacity " .. tostring(res) .. ") - mua +1 Fruit Storage"
+	end
+	return false, "Store thath bai"
+end
+
+local storeBtn = CreateActionButton(FruitPage, "Store Held Fruit", "Gui Blox Fruit dang cam vao inventory (khong bi mat khi chet)", function()
+	local t = getHeldFruitTool()
+	if not t then
+		storeBtn.SetStatus("Dang khong cam Blox Fruit - equip trai ra tay truoc")
+		return
+	end
+	storeBtn.SetStatus("Dang store " .. t.Name .. " ...")
+	task.spawn(function()
+		local ok, msg = storeHeldFruit(t)
+		if ok then
+			storeBtn.SetStatus("Da store " .. t.Name .. " vao kho!")
+		else
+			storeBtn.SetStatus(msg or "Store thath bai")
+		end
+	end)
+end, "Store")
+
+local autoStoreHeld = false
+local lastStoreTry = nil
+local autoStoreToggle = nil
+autoStoreToggle = CreateToggle(FruitPage, "Fruit: Auto Store Held", "Tu store trai dang cam vao kho (1 lan moi trai)", function(v)
+	autoStoreHeld = v
+	if v then
+		task.spawn(function()
+			while autoStoreHeld and ScreenGui and ScreenGui.Parent do
+				local t = getHeldFruitTool()
+				if t and t ~= lastStoreTry then
+					local ok, msg = storeHeldFruit(t)
+					if ok or (msg and string.find(msg, "DAY", 1, true)) then
+						lastStoreTry = t
+					end
+					if not ok and msg and string.find(msg, "DAY", 1, true) then
+						autoStoreHeld = false
+						autoStoreToggle.Set(false, true)
+						storeBtn.SetStatus(msg)
+					end
+				end
+				task.wait(1.5)
+			end
+		end)
+	end
+end)
+
+end)
+if not okP2 then warn("[HUB] Devil Fruit page build failed: " .. tostring(errP2)) end
+-- ===================== TELEPORT PAGE (bypass respawn TP + FlySys) =====================
+local TeleportPage = CreatePage("Teleport")
+local okT2, errT2 = pcall(function()
+
+local tpCfg = { Bypass = false, MinBypassDist = 100 }
+local tpDest = nil
+-- portal fallback (message 10:2043 CheckNearestTeleporter) khi Locations trong game rong
+local TP_PORTALS = {
+	[1] = {
+		["Sky Island 1"] = Vector3.new(-4652, 873, -1754),
+		["Sky Island 2"] = Vector3.new(-7895, 5547, -380),
+		["Under Water Island"] = Vector3.new(61164, 5, 1820),
+		["Under Water Island Entrance"] = Vector3.new(3865, 5, -1926),
+	},
+	[2] = {
+		["Flamingo Mansion"] = Vector3.new(-317, 331, 597),
+		["Flamingo Room"] = Vector3.new(2283, 15, 867),
+		["Cursed Ship"] = Vector3.new(923, 125, 32853),
+		["Zombie Island"] = Vector3.new(-6509, 83, -133),
+	},
+	[3] = {
+		["Mansion"] = Vector3.new(-12471, 374, -7551),
+		["Hydra"] = Vector3.new(5659, 1013, -341),
+		["Castle On The Sea"] = Vector3.new(-5092, 315, -3130),
+		["Floating Turtle"] = Vector3.new(-12001, 332, -8861),
+		["Beautiful Pirate"] = Vector3.new(5319, 23, -93),
+		["Temple Of Time"] = Vector3.new(28286, 14897, 103),
+	},
+}
+
+-- DATABASE DAO (islands_db.txt - wiki + source + dex dump 02/10/2026)
+-- dien ten dao Locations chua co; KHONG gom Trial/event khong co toa do
+local TP_ISLANDS = {
+	[1] = {
+		["Start Island"] = Vector3.new(1071.3, 16.3, 1426.9),
+		["Marine Start"] = Vector3.new(-2573.3, 6.9, 2047),
+		["Middle Town"] = Vector3.new(-655.8, 7.9, 1436.7),
+		["Jungle"] = Vector3.new(-1249.8, 11.9, 341.4),
+		["Pirate Village"] = Vector3.new(-1122.3, 4.8, 3855.9),
+		["Desert"] = Vector3.new(1094.1, 6.5, 4192.9),
+		["Frozen Village"] = Vector3.new(1198, 27, -1211.7),
+		["Marine Fortress"] = Vector3.new(-4505.4, 20.7, 4260.6),
+		["Sky Island 1"] = Vector3.new(-4970.2, 717.7, -2622.4),
+		["Sky Island 2"] = Vector3.new(-4813, 903.7, -1912.7),
+		["Upper Skylands"] = Vector3.new(-7952.3, 5545.5, -320.7),
+		["Prison"] = Vector3.new(4854.2, 5.7, 740.2),
+		["Colosseum"] = Vector3.new(-1428.4, 7.4, -3014.4),
+		["Magma Village"] = Vector3.new(-5231.8, 8.6, 8467.9),
+		["Underwater City"] = Vector3.new(61163.9, 11.8, 1819.8),
+		["Fountain City"] = Vector3.new(5132.7, 4.5, 4037.9),
+		["Mob Island"] = Vector3.new(-2850.2, 7.4, 5355),
+		["Cyborg House"] = Vector3.new(6262.7, 71.3, 3998.2),
+		["Shank's Room"] = Vector3.new(-1442.2, 29.9, -28.4),
+	},
+	[2] = {
+		["First Spot"] = Vector3.new(82.9, 18.1, 2835),
+		["Cafe"] = Vector3.new(-385.3, 73, 297.4),
+		["Don Swan's Mansion"] = Vector3.new(-494, 339, 593),
+		["Green Zone"] = Vector3.new(-2372.1, 73, -3166.5),
+		["Factory"] = Vector3.new(430.4, 210, -432.5),
+		["Colosseum"] = Vector3.new(-1836.6, 44.6, 1360.3),
+		["Graveyard Island"] = Vector3.new(-5571.8, 195.2, -795.4),
+		["Graveyard Shore"] = Vector3.new(-5931.8, 5.2, -1189.7),
+		["Snow Mountain"] = Vector3.new(1384.7, 453.6, -4990.1),
+		["Hot and Cold"] = Vector3.new(-6027, 14.7, -5072),
+		["Magma Side"] = Vector3.new(-5478.4, 16, -5246.9),
+		["Cursed Ship"] = Vector3.new(902.1, 124.8, 33071.8),
+		["Ice Castle"] = Vector3.new(5400.4, 28.2, -6237),
+		["Forgotten Island"] = Vector3.new(-3043.3, 238.9, -10191.6),
+		["Dark Arena"] = Vector3.new(3948, 13, -3479),
+		["Remote Island"] = Vector3.new(4748.8, 8.4, 2849.6),
+		["Mini Sky"] = Vector3.new(-260.4, 49325.7, -35259.3),
+	},
+	[3] = {
+		["Chocolate Land"] = Vector3.new(379.1, 130.2, -12720.8),
+		["Ice Cream Land"] = Vector3.new(-917.5, 63.4, -10858.7),
+		["Peanut Land"] = Vector3.new(-2037.8, 13.7, -9948.2),
+		["Cake Land"] = Vector3.new(-2098.97, 76.4, -12128.4),
+		["Candy Cane"] = Vector3.new(-1007.3, 25.8, -14179),
+		["Pineapple Town"] = Vector3.new(-11352.4, 333.4, -10369.3),
+		["Turtle Center"] = Vector3.new(-12008, 339.2, -9178.6),
+		["Turtle Entrance"] = Vector3.new(-10164, 340.3, -8320.8),
+		["Turtle Mountain"] = Vector3.new(-12856.6, 852.8, -10715.2),
+		["Hydra Town"] = Vector3.new(5288.6, 1011.7, 392.4),
+		["Hydra Arena"] = Vector3.new(5020.9, 174.1, -2011.2),
+	},
+}
+
+local function tpWorldOrigin()
+	return workspace:FindFirstChild("_WorldOrigin")
+end
+
+local function tpCollect()
+	local map = {}
+	local origin = tpWorldOrigin()
+	local loc = origin and origin:FindFirstChild("Locations")
+	if loc then
+		for _, v in ipairs(loc:GetChildren()) do
+			local okP, pos = pcall(function()
+				if v:IsA("Model") then return v:GetModelCFrame().Position end
+				return v.Position
+			end)
+			if okP and pos and not map[v.Name] then map[v.Name] = pos end
+		end
+	end
+	-- bo dia diem khong teleport duoc: Trial (chi vao qua Ancient Clock) + "Sea" (muc nuoc)
+	for k in pairs(map) do
+		if k == "Sea" or string.find(k, "Trial", 1, true) then map[k] = nil end
+	end
+	-- them database dao cua sea hien tai (dien ten Locations chua co)
+	local db = TP_ISLANDS[SeaIndex]
+	if db then
+		for k, v in pairs(db) do
+			if not map[k] then map[k] = v end
+		end
+	end
+	if not next(map) then
+		local fb = TP_PORTALS[SeaIndex] or TP_PORTALS[1]
+		for k, v in pairs(fb) do map[k] = v end
+	end
+	local names = {}
+	for k in pairs(map) do names[#names + 1] = k end
+	table.sort(names)
+	return names, map
+end
+
+-- ===== Bypass phap: doc Data.SpawnPoint, chet de server dat char (test 02/10/2026) =====
+local function tpSpawnFolder()
+	local origin = tpWorldOrigin()
+	return origin and origin:FindFirstChild("PlayerSpawns")
+end
+
+local function tpFindSpawnCF(name)
+	local folder = tpSpawnFolder()
+	if not folder or not name then return nil end
+	for _, v in ipairs(folder:GetDescendants()) do
+		if v:IsA("Model") and v.Name == name then
+			local okC, cf = pcall(function() return v:GetModelCFrame() end)
+			if okC and cf then return cf end
+		end
+	end
+	return nil
+end
+
+local function tpGetHome()
+	local okS, sv = pcall(function() return plr.Data.SpawnPoint.Value end)
+	if okS and sv and sv ~= "" then return sv end
+	local okL, lv = pcall(function() return plr.Data.LastSpawnPoint.Value end)
+	if okL and lv and lv ~= "" then return lv end
+	return nil
+end
+
+local function tpField(field)
+	local ok, v = pcall(function()
+		local f = plr.Data:FindFirstChild(field)
+		return f and f.Value
+	end)
+	if ok then return v end
+	return nil
+end
+
+local function tpNearestSpawnName(pos)
+	local folder = tpSpawnFolder()
+	if not folder then return nil end
+	local best, bestD = nil, math.huge
+	for _, v in ipairs(folder:GetDescendants()) do
+		if v:IsA("Model") then
+			local okC, cf = pcall(function() return v:GetModelCFrame() end)
+			if okC and cf then
+				local d = (cf.Position - pos).Magnitude
+				if d < bestD then best, bestD = v.Name, d end
+			end
+		end
+	end
+	return best, bestD
+end
+
+local function tpRegisterSpawn()
+	local rem = game:GetService("ReplicatedStorage"):WaitForChild("Remotes", 10)
+	local rf = rem and rem:WaitForChild("CommF_", 10)
+	if not rf then
+		print("[HUB] teleport: CommF_ not found")
+		return false
+	end
+	local root = getRoot()
+	if not root then return false end
+	local want, wantD = tpNearestSpawnName(root.Position)
+	if not want or wantD > 300 then
+		print("[HUB] teleport: no spawn point found near char")
+		return false
+	end
+	local s0 = tpField("SpawnPoint")
+	local l0 = tpField("LastSpawnPoint")
+	if s0 == want and l0 == want then
+		print("[HUB] teleport: spawn already " .. want)
+		return true
+	end
+	local lastRet
+	for i = 1, 5 do
+		local okI, ret = pcall(function() return rf:InvokeServer("SetSpawnPoint") end)
+		if okI then lastRet = ret end
+		task.wait(0.5)
+		local s1 = tpField("SpawnPoint")
+		local l1 = tpField("LastSpawnPoint")
+		if s1 == want or l1 == want then
+			print(string.format("[HUB] teleport: spawn set ok %s S=%s L=%s (ret=%s, lan %d)", tostring(want), tostring(s1), tostring(l1), tostring(ret), i))
+			return true
+		end
+		task.wait(1.5)
+	end
+	print(string.format("[HUB] teleport: server rejected spawn %s, ret=%s S=%s L=%s", tostring(want), tostring(lastRet), tostring(s0), tostring(l0)))
+	dbg(string.format("teleport: server rejected spawn %s (S=%s L=%s)", tostring(want), tostring(s0), tostring(l0)))
+	return false
+end
+
+local tpArriveGen = 0
+local function tpWatchArrive(targetPos)
+	if not tpCfg.Bypass then return end
+	tpArriveGen = tpArriveGen + 1
+	local myGen = tpArriveGen
+	task.spawn(function()
+		local t = 0
+		while t < 300 do
+			task.wait(1)
+			t = t + 1
+			if tpArriveGen ~= myGen then return end
+			local r = getRoot()
+			if r and (r.Position - targetPos).Magnitude <= 200 then
+				task.wait(2)
+				if tpArriveGen ~= myGen then return end
+				dbg("teleport: toi dich, dang ky spawn tai day cho lan sau")
+				tpRegisterSpawn()
+				return
+			end
+		end
+	end)
+end
+
+local function tpStatus(txt)
+	if _G.StatusLabel then _G.StatusLabel.Text = txt end
+end
+
+local function tpBypass(targetPos)
+	local root = getRoot()
+	if not root then return false end
+	local curD = (root.Position - targetPos).Magnitude
+	if curD < tpCfg.MinBypassDist then return false end
+	local home = tpGetHome()
+	local spawnCF = home and tpFindSpawnCF(home)
+	if not spawnCF then
+		print("[HUB] teleport: no spawn point found (home=" .. tostring(home) .. ")")
+		dbg("teleport: khong co home spawn -> bay thang")
+		return false
+	end
+	local spawnD = (spawnCF.Position - targetPos).Magnitude
+	if spawnD >= curD - 300 then
+		print(string.format("[HUB] teleport: home %s (%.0f) khong gan dich hon (%.0f) -> bay", tostring(home), spawnD, curD))
+		dbg(string.format("teleport: home %s (%.0f) khong gan dich hon -> bay", tostring(home), spawnD))
+		return false
+	end
+	local c = plr.Character
+	local hum = c and c:FindFirstChildOfClass("Humanoid")
+	if not hum then return false end
+	local oldChar = c
+	tpStatus("Teleport: respawning at " .. tostring(home))
+	local sv0 = tpField("SpawnPoint")
+	local lv0 = tpField("LastSpawnPoint")
+	pcall(function()
+		local rem = game:GetService("ReplicatedStorage"):WaitForChild("Remotes", 10)
+		local rf = rem and rem:WaitForChild("CommF_", 10)
+		if rf then rf:InvokeServer("SetLastSpawnPoint", home) end
+	end)
+	task.wait(0.3)
+	print(string.format("[HUB] teleport: pre-die S=%s L=%s L1=%s", tostring(sv0), tostring(lv0), tostring(tpField("LastSpawnPoint"))))
+	pcall(function() hum.Health = 0 end)
+	local t, died = 0, false
+	while t < 15 do
+		task.wait(0.25)
+		t = t + 0.25
+		if plr.Character and plr.Character ~= oldChar then died = true break end
+	end
+	if not died then
+		dbg("teleport: respawn timeout, goi LoadCharacter")
+		pcall(function() plr:LoadCharacter() end)
+		t = 0
+		while t < 10 do
+			task.wait(0.25)
+			t = t + 0.25
+			if plr.Character and plr.Character ~= oldChar then died = true break end
+		end
+	end
+	if not died then
+		print("[HUB] teleport: respawn timeout -> bay")
+		dbg("teleport: respawn timeout -> bay tu vi tri cu")
+		return false
+	end
+	-- test 03/10: KHONG tat LS - do vi tri 8s sau respawn (placement co the cham T+2-4s)
+	local nr = getRoot()
+	if not nr then return false end
+	local firstL, minL, lastL, newD
+	for i = 1, 16 do
+		nr = getRoot()
+		if nr then
+			local l = (nr.Position - spawnCF.Position).Magnitude
+			if not firstL then firstL = l end
+			if not minL or l < minL then minL = l end
+			lastL = l
+			newD = (nr.Position - targetPos).Magnitude
+		end
+		task.wait(0.5)
+	end
+	if not lastL then return false end
+	local okS, sv = pcall(function() return plr.Data.SpawnPoint.Value end)
+	local okL, lv = pcall(function()
+		local f = plr.Data:FindFirstChild("LastSpawnPoint")
+		return f and f.Value
+	end)
+	print(string.format("[HUB] teleport: die-hop S=%s L=%s spawnD=%.0f first=%.0f min=%.0f final=%.0f after=%.0f",
+		tostring(sv), tostring(lv), spawnD, firstL, minL, lastL, newD))
+	if minL > 300 then
+		print("[HUB] teleport: khong ve duoc home spawn (min " .. math.floor(minL) .. ") -> bay")
+		dbg(string.format("teleport: respawn khong tai home (min %.0f) -> bay", minL))
+		return false
+	end
+	if newD <= 150 then
+		tpStatus("Teleport: arrived - " .. tpDest)
+		return true
+	end
+	dbg(string.format("teleport: die-hop xong (%.0f studs), bay tiep", newD))
+	tpStatus("Flying: " .. tpDest)
+	FlySys.Cancel()
+	FlySys.To(CFrame.new(targetPos + Vector3.new(0, 40, 0)))
+	return true
+end
+
+local function tpRun()
+	if not tpDest then
+		dbg("teleport: chua chon dia diem")
+		return
+	end
+	local names, map = tpCollect()
+	local pos = map[tpDest]
+	if not pos then
+		dbg("teleport: khong co toa do " .. tostring(tpDest))
+		return
+	end
+	local root = getRoot()
+	if not root then return end
+	local d = (root.Position - pos).Magnitude
+	if d < 10 then
+		tpStatus("Teleport: already close")
+		return
+	end
+	pcall(hubStopMovement)
+	dbg(string.format("teleport: %s (%.0f studs, bypass=%s)", tpDest, d, tostring(tpCfg.Bypass)))
+	print(string.format("[HUB] teleport: start S=%s L=%s", tostring(tpField("SpawnPoint")), tostring(tpField("LastSpawnPoint"))))
+	tpStatus("Teleporting: " .. tpDest)
+	local wentBypass = false
+	if tpCfg.Bypass and d > tpCfg.MinBypassDist then
+		pcall(FlySys.Cancel)
+		local okB, res = pcall(tpBypass, pos)
+		wentBypass = okB and res
+		if not wentBypass then
+			local why = okB and "false" or tostring(res)
+			dbg("teleport: bypass that bai (" .. why .. ") -> bay thang")
+			print("[HUB] teleport: bypass failed (" .. why .. ") -> flying")
+		end
+	end
+	if not wentBypass then
+		FlySys.Cancel()
+		FlySys.To(CFrame.new(pos + Vector3.new(0, 40, 0)))
+		tpStatus("Flying: " .. tpDest)
+	end
+	tpWatchArrive(pos)
+end
+
+CreateToggle(TeleportPage, "Teleport: Bypass", "Over 100 studs: die and respawn at your home spawn (no force), fly the rest; auto-sets spawn at arrival", function(v)
+	tpCfg.Bypass = v
+end)
+
+local tpNames0 = tpCollect()
+tpDest = tpNames0[1]
+CreatePickDropdown(TeleportPage, "Teleport: Destination", tpNames0, tpNames0[1], function(v)
+	tpDest = v
+end)
+
+CreateActionButton(TeleportPage, "Teleport", "Fly or respawn-teleport to the selected place", tpRun, "Teleport")
+
+CreateActionButton(TeleportPage, "Hop Server Low Player", "Hop to the fewest-player server (3nn ServerHopFewest API)", function()
+	if _G.HubHop then
+		_G.HubHop("lowplayer", 3)
+	else
+		warn("[Hop] _G.HubHop khong ton tai")
+	end
+end, "Hop")
+
+end)
+if not okT2 then warn("[HUB] Teleport page build failed: " .. tostring(errT2)) end
+-- ===================== BUY PAGE (frag shop: BlackbeardReward) =====================
+local BuyPage = CreatePage("Buy")
+local okB2, errB2 = pcall(function()
+
+-- source: 3nn SectionShopMisc Reset Stats/Reroll Race/Cyborg/Ghoul + AAAAAA prices (2500/3000 Frag)
+local function buySay(txt)
+	print("[HUB] buy: " .. txt)
+end
+
+CreateActionButton(BuyPage, "Buy Reset Stats (2500 Frag)", "Refund ALL stat points back - costs 2500 fragments", function()
+	buySay("reset stats: calling Refund...")
+	local ok1, r1 = pcall(function() return game.ReplicatedStorage.Remotes.CommF_:InvokeServer("BlackbeardReward", "Refund", "1") end)
+	buySay("refund 1: " .. (ok1 and tostring(r1) or tostring(r1)))
+	local ok2, r2 = pcall(function() return game.ReplicatedStorage.Remotes.CommF_:InvokeServer("BlackbeardReward", "Refund", "2") end)
+	buySay("refund 2: " .. (ok2 and tostring(r2) or tostring(r2)))
+end, "Buy")
+
+CreateActionButton(BuyPage, "Buy Reroll Race (3000 Frag)", "Randomize your race - costs 3000 fragments", function()
+	buySay("reroll race: calling Reroll...")
+	local ok1, r1 = pcall(function() return game.ReplicatedStorage.Remotes.CommF_:InvokeServer("BlackbeardReward", "Reroll", "2") end)
+	buySay("reroll: " .. (ok1 and tostring(r1) or tostring(r1)))
+end, "Buy")
+
+CreateActionButton(BuyPage, "Buy Race Cyborg", "Cyborg trainer (Sea 2) - server response printed in console", function()
+	local ok1, r1 = pcall(function() return game.ReplicatedStorage.Remotes.CommF_:InvokeServer("CyborgTrainer", "Buy") end)
+	buySay("cyborg: " .. (ok1 and tostring(r1) or tostring(r1)))
+end, "Buy")
+
+CreateActionButton(BuyPage, "Buy Race Ghoul", "Ectoplasm shop BuyCheck + Change (Sea 2) - response in console", function()
+	pcall(function() game.ReplicatedStorage.Remotes.CommF_:InvokeServer("Ectoplasm", "BuyCheck", 4) end)
+	local ok2, r2 = pcall(function() return game.ReplicatedStorage.Remotes.CommF_:InvokeServer("Ectoplasm", "Change", 4) end)
+	buySay("ghoul: " .. (ok2 and tostring(r2) or tostring(r2)))
+end, "Buy")
+
+end)
+if not okB2 then warn("[HUB] Buy page build failed: " .. tostring(errB2)) end
+-- ===================== RACE PAGE (Auto Race V2 -> V3; V4 research only) =====================
+local RacePage = CreatePage("Race")
+local okR2, errR2 = pcall(function()
+
+local rv2Toggle = CreateToggle(RacePage, "Auto Race V2 + V3", "Auto accept + complete quest: V2 Alchemist (flowers) -> V3 Wenlocktoad (Sea 2, needs 500k / 2M Beli)", function(v)
+	if v then _G.RaceQuest.Start() else _G.RaceQuest.Stop() end
+end)
+FARM2_TOGGLES["RaceQuest"] = rv2Toggle
+
+CreateActionButton(RacePage, "Check Race Status", "Print race + stage V1/V2/V3/V4 to console (V4 trial not automated yet)", function()
+	pcall(function()
+		local plr = game.Players.LocalPlayer
+		local CommF = game.ReplicatedStorage:WaitForChild("Remotes"):WaitForChild("CommF_")
+		local a, w = nil, nil
+		pcall(function() a = CommF:InvokeServer("Alchemist", "1") end)
+		pcall(function() w = CommF:InvokeServer("Wenlocktoad", "1") end)
+		local stage = "V1"
+		if plr.Character and plr.Character:FindFirstChild("RaceTransformed") then stage = "V4"
+		elseif w == -2 then stage = "V3"
+		elseif a == -2 then stage = "V2" end
+		local race, beli = "?", 0
+		pcall(function() race = tostring(plr.Data.Race.Value) end)
+		pcall(function() beli = plr.Data.Beli.Value end)
+		local msg = string.format("race=%s stage=%s Alchemist=%s Wenlocktoad=%s beli=%d", race, stage, tostring(a), tostring(w), beli)
+		print("[HUB] race: " .. msg)
+		if _G.StatusLabel then _G.StatusLabel.Text = "Race: " .. stage .. " " .. race end
+	end)
+end, "Check")
+
+end)
+if not okR2 then warn("[HUB] Race page build failed: " .. tostring(errR2)) end
+print("[HUB] ck9: banana autofarm page OK")
+
+-- ===================== BOUNTY PAGE =====================
+local BountyPage = CreatePage("Bounty")
+local okB2, errB2 = pcall(function()
+
+local BPlayers = game:GetService("Players")
+local BRunService = game:GetService("RunService")
+local BPlr = BPlayers.LocalPlayer
+
+local bountyCfg = {
+	TargetName = "Random",  -- "Random" | "Nearest" | ten player
+	MinDist = 10,
+	MaxDist = 20,
+	Height = 5,
+	OrbitSpeed = 2.0,
+	RetreatHP = 0.35,       -- duoi 35% mau -> bay len + xa
+	RetreatHeight = 40,     -- do cao thot
+	WaterSafeY = 3,         -- Y toi thieu (duoi moi = nuoc -> chet duoi)
+	AutoAim = false,        -- aim skill: luon nhin target
+	Debug = false,
+}
+
+local bountyActive = false
+local bountyAngle = 0
+local bountyTarget = nil
+local bountyConn = nil
+local bountyHuntToggle = nil
+local bountyAimToggle = nil
+local orbitStep -- forward declare (dung trong startBounty)
+
+local function bountyRoot()
+	local c = BPlr.Character
+	return c and c:FindFirstChild("HumanoidRootPart")
+end
+
+local function bountyHum()
+	local c = BPlr.Character
+	return c and c:FindFirstChildOfClass("Humanoid")
+end
+
+local function targetRoot()
+	local t = bountyTarget
+	if not t then return nil end
+	local c = t.Character
+	if not c then return nil end
+	local h = c:FindFirstChildOfClass("Humanoid")
+	if h and h.Health <= 0 then return nil end
+	return c:FindFirstChild("HumanoidRootPart")
+end
+
+local function bountyDbg(msg)
+	if not bountyCfg.Debug then return end
+	print(string.format("[Bounty] %s | %s", os.date("%H:%M:%S"), msg))
+end
+
+local function bountyStatus(txt)
+	if _G.StatusLabel then _G.StatusLabel.Text = "Bounty: " .. txt end
+end
+
+local function getPlayerNames()
+	local names = { "Random", "Nearest" }
+	for _, p in ipairs(BPlayers:GetPlayers()) do
+		if p ~= BPlr then
+			table.insert(names, p.Name)
+		end
+	end
+	return names
+end
+
+-- lay player gan nhat co character
+local function nearestPlayer()
+	local myRoot = bountyRoot()
+	if not myRoot then return nil end
+	local best, bestD = nil, 9e9
+	for _, p in ipairs(BPlayers:GetPlayers()) do
+		if p ~= BPlr and p.Character and p.Character:FindFirstChild("HumanoidRootPart") then
+			local h = p.Character:FindFirstChildOfClass("Humanoid")
+			if not h or h.Health > 0 then
+				local d = (p.Character.HumanoidRootPart.Position - myRoot.Position).Magnitude
+				if d < bestD then best, bestD = p, d end
+			end
+		end
+	end
+	return best
+end
+
+local function resolveTarget()
+	local mode = bountyCfg.TargetName
+	if mode == "Nearest" then
+		return nearestPlayer()
+	elseif mode == "Random" or mode == "" or mode == "(none)" then
+		local pool = {}
+		for _, p in ipairs(BPlayers:GetPlayers()) do
+			if p ~= BPlr and p.Character and p.Character:FindFirstChild("HumanoidRootPart") then
+				table.insert(pool, p)
+			end
+		end
+		if #pool == 0 then return nil end
+		return pool[math.random(1, #pool)]
+	end
+	local p = BPlayers:FindFirstChild(mode)
+	if p and p ~= BPlr then return p end
+	return nil
+end
+
+local function stopBounty()
+	bountyActive = false
+	if bountyConn then bountyConn:Disconnect() bountyConn = nil end
+	bountyTarget = nil
+	pcall(function()
+		local f = _G.FlySystem
+		-- Stop() vi du: Cancel() chi restoreFloat khi AutoFarm.Enabled=false
+		-- -> AutoFarm dang bat thi BodyClip/eltrul/con troi, Stop() luon restore
+		if f and f.Stop then f.Stop() elseif f and f.Cancel then f.Cancel() end
+	end)
+	-- cleanup explicit: zero velocity + PlatformStand + xoa BodyVelocity con sot
+	pcall(function()
+		local c = BPlr.Character
+		if not c then return end
+		local r = c:FindFirstChild("HumanoidRootPart")
+		if r then
+			r.AssemblyLinearVelocity = Vector3.zero
+			r.AssemblyAngularVelocity = Vector3.zero
+			for _, n in ipairs({ "FloatForce", "BodyVelocity", "BodyPosition", "BodyGyro" }) do
+				local b = r:FindFirstChild(n)
+				if b then b:Destroy() end
+			end
+		end
+		local h = c:FindFirstChildOfClass("Humanoid")
+		if h then
+			if h.PlatformStand then h.PlatformStand = false end
+			if h.JumpPower == 0 then
+				h.JumpPower = _G.AutoFarmSavedJP or 50
+				_G.AutoFarmSavedJP = nil
+			end
+		end
+		local head = c:FindFirstChild("Head")
+		if head then
+			for _, n in ipairs({ "BodyClip", "eltrul" }) do
+				local b = head:FindFirstChild(n)
+				if b then b:Destroy() end
+			end
+		end
+	end)
+	if bountyHuntToggle then bountyHuntToggle.Set(false, true) end
+	bountyStatus("idle")
+	bountyDbg("STOP")
+end
+
+local function startBounty()
+	if bountyActive then return end
+	local target = resolveTarget()
+	if not target then
+		bountyStatus("khong co player")
+		if bountyHuntToggle then bountyHuntToggle.Set(false, true) end
+		return
+	end
+	bountyTarget = target
+	bountyActive = true
+	bountyAngle = 0
+	bountyStatus("hunt: " .. target.Name)
+	bountyDbg("START -> " .. target.Name)
+
+	-- bay gan truoc neu qua xa
+	local tRoot = targetRoot()
+	local myRoot = bountyRoot()
+	if tRoot and myRoot then
+		local tPos = tRoot.Position
+		local myPos = myRoot.Position
+		if (tPos - myPos).Magnitude > 80 and _G.FlySystem then
+			local off = myPos - tPos
+			if off.Magnitude < 1 then off = Vector3.new(0, 0, 1) end
+			off = off.Unit
+			local approach = tPos + off * 16 + Vector3.new(0, bountyCfg.Height, 0)
+			_G.FlySystem.To(CFrame.new(approach, tPos))
+		end
+	end
+
+	bountyConn = BRunService.Heartbeat:Connect(function(dt)
+		pcall(orbitStep, dt)
+	end)
+end
+
+-- Orbit + retreat + aim
+orbitStep = function(dt)
+	if not bountyActive then return end
+	local myRoot = bountyRoot()
+	local tRoot = targetRoot()
+	if not myRoot then return end
+	if not tRoot then
+		-- target mat: Random/Nearest -> re-pick, ten cu -> stop
+		local mode = bountyCfg.TargetName
+		if mode == "Random" or mode == "Nearest" then
+			local nt = resolveTarget()
+			if nt then
+				bountyTarget = nt
+				bountyAngle = 0
+				bountyStatus("hunt: " .. nt.Name)
+				bountyDbg("re-target -> " .. nt.Name)
+				return
+			end
+		end
+		stopBounty()
+		bountyStatus("target lost")
+		return
+	end
+
+	local tPos = tRoot.Position
+	local myPos = myRoot.Position
+	local dist = (tPos - myPos).Magnitude
+	local hum = bountyHum()
+
+	-- ===== RETREAT: mau thap -> bay LEN + XA, luon Y duong =====
+	if hum and hum.MaxHealth > 0 and hum.Health / hum.MaxHealth < bountyCfg.RetreatHP then
+		local away = myPos - tPos
+		if away.Magnitude < 1 then away = Vector3.new(0, 0, 1) end
+		away = away.Unit
+		-- retreat: XA horizontal + LEN Y (Y duong, tranh nuoc)
+		local retreatPos = myPos + away * 50 + Vector3.new(0, bountyCfg.RetreatHeight, 0)
+		-- dam bao Y retreat > WaterSafeY (khong buoc nuoc)
+		if retreatPos.Y < bountyCfg.WaterSafeY then
+			retreatPos = Vector3.new(retreatPos.X, bountyCfg.WaterSafeY + 20, retreatPos.Z)
+		end
+		if _G.FlySystem then
+			_G.FlySystem.To(CFrame.new(retreatPos, tPos)) -- van nhin target de aim
+		end
+		bountyStatus(string.format("RETREAT %.0f%% HP", hum.Health / hum.MaxHealth * 100))
+		bountyDbg("retreat - low hp")
+		return
+	end
+
+	-- ===== ORBIT 10-20 studs =====
+	local midR = (bountyCfg.MinDist + bountyCfg.MaxDist) / 2
+	local ampR = (bountyCfg.MaxDist - bountyCfg.MinDist) / 2
+
+	bountyAngle = bountyAngle + bountyCfg.OrbitSpeed * dt
+	local desiredR = midR + math.sin(bountyAngle * 0.5) * ampR * 0.6
+
+	local flat = Vector3.new(myPos.X - tPos.X, 0, myPos.Z - tPos.Z)
+	local dir
+	if flat.Magnitude > 0.5 then
+		dir = flat.Unit
+	else
+		dir = Vector3.new(math.cos(bountyAngle), 0, math.sin(bountyAngle))
+	end
+
+	local a = bountyCfg.OrbitSpeed * dt
+	local cosA, sinA = math.cos(a), math.sin(a)
+	local newDir = Vector3.new(
+		dir.X * cosA - dir.Z * sinA,
+		0,
+		dir.X * sinA + dir.Z * cosA
+	)
+
+	-- Y goal: luon max(Height, WaterSafeY) de khong buoc nuoc
+	local goalY = math.max(bountyCfg.Height, bountyCfg.WaterSafeY)
+	local goalPos = tPos + newDir * desiredR + Vector3.new(0, goalY, 0)
+	-- neu target duoi nuoc (Y am) -> van giu minh tren Y duong
+	if goalPos.Y < bountyCfg.WaterSafeY then
+		goalPos = Vector3.new(goalPos.X, bountyCfg.WaterSafeY, goalPos.Z)
+	end
+
+	-- ===== AUTO AIM: luon CFrame look target =====
+	local lookCF = CFrame.new(goalPos, tPos) -- mac dinh da nhin target
+
+	if dist > 45 then
+		if _G.FlySystem then
+			_G.FlySystem.To(lookCF)
+		end
+		bountyDbg(string.format("far %.0f -> approach", dist))
+		return
+	end
+
+	pcall(function()
+		local f = _G.FlySystem
+		if f and f.IsFlying and f.IsFlying() then f.Cancel() end
+	end)
+
+	local alpha = math.min(dt * 14, 1)
+	if bountyCfg.AutoAim then
+		-- aim: nhanh hon, dung LookVector day du
+		myRoot.CFrame = myRoot.CFrame:Lerp(lookCF, math.min(dt * 20, 1))
+	else
+		myRoot.CFrame = myRoot.CFrame:Lerp(lookCF, alpha)
+	end
+	myRoot.AssemblyLinearVelocity = Vector3.zero
+	myRoot.AssemblyAngularVelocity = Vector3.zero
+end
+
+-- dropdown attach truc tiep page (khong dung container fixed height)
+local playerDropHolder = nil
+
+local function rebuildPlayerDropdown()
+	if playerDropHolder then
+		pcall(function() playerDropHolder:Destroy() end)
+		playerDropHolder = nil
+	end
+	playerDropHolder = CreatePickDropdown(BountyPage, "Target Player (Random / Nearest / ten)", getPlayerNames(), bountyCfg.TargetName, function(v)
+		bountyCfg.TargetName = v
+	end)
+end
+rebuildPlayerDropdown()
+
+-- Teleport to Player = TOGGLE (bat = hunt, tat = stop ngay)
+bountyHuntToggle = CreateToggle(BountyPage, "Teleport to Player", "Bat: bay den target + orbit 10-20 studs. Tat: dung ngay.", function(v)
+	if v then
+		startBounty()
+	else
+		stopBounty()
+	end
+end)
+
+-- Auto Aim Skill = TOGGLE
+bountyAimToggle = CreateToggle(BountyPage, "Auto Aim Skill", "Luon CFrame look target de skill trung. Tat: bo aim.", function(v)
+	bountyCfg.AutoAim = v
+end)
+
+CreateActionButton(BountyPage, "Refresh Player List", "Cap nhat lai danh sach player trong server", function()
+	rebuildPlayerDropdown()
+end, "Refresh")
+
+CreateToggle(BountyPage, "Bounty: Debug", "Log chi tiet orbit/retreat len console", function(v)
+	bountyCfg.Debug = v
+end)
+
+end)
+if not okB2 then warn("[HUB] Bounty page build failed: " .. tostring(errB2)) end
+
+-- ===================== GET ITEM PAGE (Yama + Tushita) =====================
+local GetItemPage = CreatePage("Get Item")
+local okGI, errGI = pcall(function()
+
+-- ===== Yama =====
+local yamaToggle = CreateToggle(GetItemPage, "Auto Yama", "Farm elite to 30/30, fly to Hydra waterfall, kill Ghost then click Sealed Katana", function(v)
+	if v then _G.AutoYama.Start() else _G.AutoYama.Stop() end
+end)
+FARM2_TOGGLES["AutoYama"] = yamaToggle
+
+local yamaFarmToggle = CreateToggle(GetItemPage, "Yama: Farm Elite Inline", "Auto accept quest + kill elite when progress < 30 (no need to turn on Auto Elite Hunter)", function(v)
+	_G.AutoYama.Config.FarmElite = v
+end)
+yamaFarmToggle.Set(true, true)
+
+CreateToggle(GetItemPage, "Yama: Debug", "Print detailed Yama steps to console", function(v)
+	_G.AutoYama.Config.Debug = v
+end)
+
+-- ===== Tushita =====
+local tushToggle = CreateToggle(GetItemPage, "Auto Tushita", "Enter the waterfall gate (need rip_indra alive), light 5 torches and kill Longma", function(v)
+	if v then _G.AutoTushita.Start() else _G.AutoTushita.Stop() end
+end)
+FARM2_TOGGLES["AutoTushita"] = tushToggle
+
+local tushRemoteToggle = CreateToggle(GetItemPage, "Tushita: Remote Torch", "Light torches via remote (fast, method 3nn/vxeze)", function(v)
+	_G.AutoTushita.Config.UseRemoteTorch = v
+end)
+tushRemoteToggle.Set(true, true)
+
+CreateToggle(GetItemPage, "Tushita: Physical Torch", "Fly through the Holy Torch path first, then fire the remote (slow, mimics real walk)", function(v)
+	_G.AutoTushita.Config.UsePhysicalTorch = v
+end)
+
+local tushHintToggle = CreateToggle(GetItemPage, "Tushita: Hint Rip Indra", "Warn when rip_indra is not spawned (need God's Chalice + Summon Rip Indra)", function(v)
+	_G.AutoTushita.Config.HintRipIndra = v
+end)
+tushHintToggle.Set(true, true)
+
+CreateToggle(GetItemPage, "Tushita: Debug", "Print detailed Tushita steps to console", function(v)
+	_G.AutoTushita.Config.Debug = v
+end)
+
+end)
+if not okGI then warn("[HUB] Get Item page build failed: " .. tostring(errGI)) end
+
+-- ===================== TABS =====================
+local tabs = {
+{Name = "Information", Page = InfoPage, Color = C.TabFarm},
+{Name = "Farming", Page = FarmingPage, Color = C.TabSettings},
+{Name = "Auto Farm", Page = Farm2Page, Color = C.TabAuto},
+{Name = "Raid", Page = RaidPage, Color = C.TabRaid},
+{Name = "Devil Fruit", Page = FruitPage, Color = C.TabFruit},
+{Name = "Teleport", Page = TeleportPage, Color = C.TabTeleport},
+{Name = "Buy", Page = BuyPage, Color = C.TabBuy},
+{Name = "Race", Page = RacePage, Color = C.TabRace},
+{Name = "Bounty", Page = BountyPage, Color = C.TabBounty},
+{Name = "Get Item", Page = GetItemPage, Color = C.TabItems},
+{Name = "Settings", Page = SettingsPage, Color = C.TabMisc},
+}
+print("[HUB] ck8: tabs OK")
+
+local tabBtns = {}
+local currentTabIndex = 1
+
+for i, tab in ipairs(tabs) do
+	local btnHolder = Instance.new("Frame")
+	btnHolder.Size = UDim2.new(1, 0, 0, BTN_H)
+	btnHolder.BackgroundTransparency = 1
+	btnHolder.LayoutOrder = i
+	btnHolder.Parent = TabsHolder
+
+	local btnShadow = Instance.new("Frame")
+	btnShadow.Size = UDim2.new(1, 0, 1, 0)
+	btnShadow.Position = UDim2.new(0, 0, 0, 2)
+	btnShadow.BackgroundColor3 = C.Shadow
+	btnShadow.BackgroundTransparency = 0.88
+	btnShadow.BorderSizePixel = 0
+	btnShadow.ZIndex = 11
+	btnShadow.Parent = btnHolder
+	Instance.new("UICorner", btnShadow).CornerRadius = UDim.new(0, 10)
+
+	local btn = Instance.new("TextButton")
+	btn.Size = UDim2.new(1, 0, 1, 0)
+	btn.BackgroundColor3 = C.RowBG
+	btn.BackgroundTransparency = i == 1 and 0.86 or 0.95
+	btn.Text = ""
+	btn.ZIndex = 12
+	btn.Parent = btnHolder
+	Instance.new("UICorner", btn).CornerRadius = UDim.new(0, 10)
+
+	local btnStroke = Instance.new("UIStroke", btn)
+	btnStroke.Color = C.Stroke
+	btnStroke.Thickness = 1
+	btnStroke.Transparency = i == 1 and 0.7 or 0.9
+
+	local lbl = Instance.new("TextLabel")
+	lbl.Size = UDim2.new(1, -18, 1, 0)
+	lbl.Position = UDim2.new(0, 14, 0, 0)
+	lbl.BackgroundTransparency = 1
+	lbl.Text = tab.Name
+	lbl.TextColor3 = C.Text
+	lbl.Font = Enum.Font.GothamMedium
+	lbl.TextSize = 14
+	lbl.TextXAlignment = Enum.TextXAlignment.Left
+	lbl.ZIndex = 13
+	lbl.Parent = btn
+
+	tabBtns[i] = {Btn = btn, Stroke = btnStroke, Tab = tab}
+
+	btn.MouseButton1Click:Connect(function()
+		if currentTabIndex == i then return end
+		currentTabIndex = i
+		for _, p in ipairs(Pages:GetChildren()) do p.Visible = false end
+		tab.Page.Visible = true
+		ContentTitle.Text = tab.Name
+		SearchBox.Text = ""
+		FilterCards(tab.Page, "")
+		for _, t in ipairs(tabBtns) do
+			TweenService:Create(t.Btn, TWEEN, {BackgroundTransparency = 0.95}):Play()
+			TweenService:Create(t.Stroke, TWEEN, {Transparency = 0.9}):Play()
+		end
+		TweenService:Create(btn, TWEEN, {BackgroundTransparency = 0.86}):Play()
+		TweenService:Create(btnStroke, TWEEN, {Transparency = 0.7}):Play()
+		MoveIndicatorTo(i, tab.Color)
+		PlayPageAnimation(tab.Page)
+	end)
+
+	btn.MouseEnter:Connect(function()
+		if currentTabIndex ~= i then TweenService:Create(btn, TWEEN, {BackgroundTransparency = 0.88}):Play() end
+	end)
+	btn.MouseLeave:Connect(function()
+		if currentTabIndex ~= i then TweenService:Create(btn, TWEEN, {BackgroundTransparency = 0.95}):Play() end
+	end)
+end
+
+TabIndicator.Position = UDim2.new(0, 0, 0, IndicatorY(1))
+TabIndicator.BackgroundColor3 = tabs[1].Color
+
+-- ===================== EXECUTE ANIMATION =====================
+local executeTween = TweenInfo.new(0.55, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+TweenService:Create(MainScale, executeTween, {Scale = 1}):Play()
+TweenService:Create(ShadowScale, executeTween, {Scale = 1}):Play()
+
+task.delay(0.12, function()
+	PlayPageAnimation(InfoPage)
+end)
+
+-- ===================== DRAG SYSTEM =====================
+local dragging = false
+local dragStart, startMain, startShadow, dragInput
+
+local function EnableDragOn(guiObject)
+	guiObject.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			local mouseObj = UserInputService:GetMouseLocation()
+			local guiObjects = {}
+			pcall(function() guiObjects = CoreGui:GetGuiObjectsAtPosition(mouseObj.X, mouseObj.Y) end)
+			if #guiObjects == 0 then
+				pcall(function() guiObjects = LocalPlayer:WaitForChild("PlayerGui"):GetGuiObjectsAtPosition(mouseObj.X, mouseObj.Y) end)
+			end
+			
+			for _, obj in ipairs(guiObjects) do
+				if obj:IsA("TextButton") or obj:IsA("TextBox") or obj.Name == "Card" or obj.Name == "Holder" then
+					return
+				end
+			end
+
+			dragging = true
+			dragStart = input.Position
+			startMain = Main.Position
+			startShadow = ShadowHolder.Position
+
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then dragging = false end
+			end)
+		end
+	end)
+
+	guiObject.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then dragInput = input end
+	end)
+end
+
+EnableDragOn(Main)
+EnableDragOn(Sidebar)
+EnableDragOn(Logo)
+EnableDragOn(Content)
+EnableDragOn(ContentTitle)
+
+UserInputService.InputChanged:Connect(function(input)
+	if input == dragInput and dragging then
+		local d = input.Position - dragStart
+		Main.Position = UDim2.new(startMain.X.Scale, startMain.X.Offset + d.X, startMain.Y.Scale, startMain.Y.Offset + d.Y)
+		ShadowHolder.Position = UDim2.new(startShadow.X.Scale, startShadow.X.Offset + d.X, startShadow.Y.Scale, startShadow.Y.Offset + d.Y)
+	end
+end)
+
+-- ===================== RESIZE SYSTEM =====================
+local BORDER = 8
+local resizeHandles = {
+	Right = {Anchor = Vector2.new(1, 0.5), Pos = UDim2.new(1, 0, 0.5, 0), Size = UDim2.new(0, BORDER, 1, -BORDER*2), Dir = Vector2.new(1, 0)},
+	Left = {Anchor = Vector2.new(0, 0.5), Pos = UDim2.new(0, 0, 0.5, 0), Size = UDim2.new(0, BORDER, 1, -BORDER*2), Dir = Vector2.new(-1, 0)},
+	Bottom = {Anchor = Vector2.new(0.5, 1), Pos = UDim2.new(0.5, 0, 1, 0), Size = UDim2.new(1, -BORDER*2, 0, BORDER), Dir = Vector2.new(0, 1)},
+	Top = {Anchor = Vector2.new(0.5, 0), Pos = UDim2.new(0.5, 0, 0, 0), Size = UDim2.new(1, -BORDER*2, 0, BORDER), Dir = Vector2.new(0, -1)},
+	BottomRight = {Anchor = Vector2.new(1, 1), Pos = UDim2.new(1, 0, 1, 0), Size = UDim2.new(0, BORDER, 0, BORDER), Dir = Vector2.new(1, 1)},
+	BottomLeft = {Anchor = Vector2.new(0, 1), Pos = UDim2.new(0, 0, 1, 0), Size = UDim2.new(0, BORDER, 0, BORDER), Dir = Vector2.new(-1, 1)},
+	TopRight = {Anchor = Vector2.new(1, 0), Pos = UDim2.new(1, 0, 0, 0), Size = UDim2.new(0, BORDER, 0, BORDER), Dir = Vector2.new(1, -1)},
+	TopLeft = {Anchor = Vector2.new(0, 0), Pos = UDim2.new(0, 0, 0, 0), Size = UDim2.new(0, BORDER, 0, BORDER), Dir = Vector2.new(-1, -1)},
+}
+
+for name, info in pairs(resizeHandles) do
+	local handle = Instance.new("Frame")
+	handle.Name = "Resize_" .. name
+	handle.AnchorPoint = info.Anchor
+	handle.Position = info.Pos
+	handle.Size = info.Size
+	handle.BackgroundTransparency = 1
+	handle.ZIndex = 100
+	handle.Parent = Main
+
+	local resizing = false
+	local rStartMouse, rStartSize, rStartPos, rInput
+
+	handle.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			resizing = true
+			rStartMouse = input.Position
+			rStartSize = Main.Size
+			rStartPos = Main.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then resizing = false end
+			end)
+		end
+	end)
+	handle.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then rInput = input end
+	end)
+	UserInputService.InputChanged:Connect(function(input)
+		if resizing and (input == rInput or input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+			local delta = input.Position - rStartMouse
+			local newW, newH = rStartSize.X.Offset, rStartSize.Y.Offset
+			local posX, posY = rStartPos.X.Offset, rStartPos.Y.Offset
+			if info.Dir.X ~= 0 then
+				newW = math.max(MIN_SIZE.X, rStartSize.X.Offset + (delta.X * info.Dir.X))
+				posX = rStartPos.X.Offset + ((newW - rStartSize.X.Offset) / 2 * info.Dir.X)
+			end
+			if info.Dir.Y ~= 0 then
+				newH = math.max(MIN_SIZE.Y, rStartSize.Y.Offset + (delta.Y * info.Dir.Y))
+				posY = rStartPos.Y.Offset + ((newH - rStartSize.Y.Offset) / 2 * info.Dir.Y)
+			end
+			Main.Size = UDim2.new(0, newW, 0, newH)
+			Main.Position = UDim2.new(rStartPos.X.Scale, posX, rStartPos.Y.Scale, posY)
+			ShadowHolder.Size = Main.Size
+			ShadowHolder.Position = Main.Position
+		end
+	end)
+end
+
+end)()
+-- UI_TAIL_IIFE_END
+print("[SCRIPT HUB N] Loaded | tabs: Information + Farming + Auto Farm + Raid + Devil Fruit + Teleport + Buy + Race + Bounty + Get Item + Settings | _G.AutoFarmNM / _G.FlySystem / BananaCat x11")
